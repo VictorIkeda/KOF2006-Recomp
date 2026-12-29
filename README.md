@@ -158,6 +158,6 @@ O primeiro monta o tradutor (`recomp`). O segundo traduz e compila o jogo em `bu
 - [ps2-native-recomp](https://github.com/exoteric33/ps2-native-recomp), de exoteric33 e colaboradores, a partir de [ps2-web-recomp](https://github.com/snuri00/ps2-web-recomp), de Samir Nuri
 - Renderizador: PCSX2 Dev Team
 - Patch widescreen: nemesis2000
-- Launcher, tradução e novos recursos: GodVictor
+- Launcher, tradução e novos recursos: GodVictor, com ajuda do Claude (Anthropic)
 
 Licença GPL-3.0-or-later (veja `LICENSE`, `NOTICE.txt` e `LICENCAS.md`). Projeto de fã, gratuito e sem ligação com a SNK. *The King of Fighters* é marca da SNK.
