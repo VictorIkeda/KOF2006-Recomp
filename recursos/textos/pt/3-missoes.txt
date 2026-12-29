@@ -1,0 +1,2173 @@
+﻿
+;;;;;;;; Título das missões (tela de resultado) ;;;;;;;;
+[30001] máx. 30 letras
+Vença em 15 segundos!
+
+[30002] máx. 30 letras
+A Barra de Poder não para de
+cair. Vença em 30 segundos.
+
+[30003] máx. 30 letras
+Vença em 30 segundos depois
+de usar a Provocação.
+
+[30004] máx. 30 letras
+Quebre a defesa do inimigo
+em 10 segundos enquanto
+satélites disparam lasers.
+
+[30005] máx. 30 letras
+Você não pode se defender.
+Vença em 30 segundos.
+
+[30006] máx. 30 letras
+Caem medalhas quando o
+inimigo é atingido. Ganhe
+$5.000 em 10 segundos!
+
+[30007] máx. 30 letras
+Finalize o inimigo com
+um arremesso normal em
+10 segundos.
+
+[30008] máx. 30 letras
+Derrote o inimigo com
+uma série de combos!
+
+[30009] máx. 30 letras
+A Barra de Poder do
+inimigo fica sempre no
+MAX. Vença em 30 segundos!
+
+[30010] máx. 30 letras
+Objetivos desconhecidos.
+Descubra e cumpra os objetivos
+para completar a missão!
+
+[30011] máx. 30 letras
+Sua energia vital cai.
+Vença em 30 segundos.
+
+[30012] máx. 30 letras
+Vença em 30 segundos sem
+ser derrubado 3 vezes.
+
+[30013] máx. 30 letras
+Jogue o inimigo contra a
+parede em 10 segundos!
+
+[30014] máx. 30 letras
+Você não pode pular.
+Vença em 30 segundos!
+
+[30015] máx. 30 letras
+Caem medalhas na arena.
+Pegue 10 ou mais em 30
+segundos e vença!
+
+[30016] máx. 30 letras
+Bombas-relógio explodem
+a cada 10 segundos.
+Vença nessa condição!
+
+[30017] máx. 30 letras
+Acerte 30 golpes no
+inimigo em 20 segundos!
+
+[30018] máx. 30 letras
+O ataque do inimigo aumenta.
+Vença em 30 segundos.
+
+[30019] máx. 30 letras
+Defender quebra a sua defesa.
+Vença em 20 segundos!
+
+[30020] máx. 30 letras
+Derrube o inimigo 5 vezes
+e vença em 20 segundos!
+
+[30021] máx. 30 letras
+Há minas na arena.
+Sobreviva por 30 segundos.
+
+[30022] máx. 30 letras
+Só Super Especiais ferem o
+inimigo. Vença em 30 segundos!
+
+[30023] máx. 30 letras
+Itens misteriosos caem na
+arena. Vença em 30 segundos!
+
+[30024] máx. 30 letras
+Pisar nas minas causa
+dano. Derrote o inimigo
+invisível em 30 segundos.
+
+[30025] máx. 30 letras
+Só combos de 2 golpes
+ou mais causam dano.
+Vença em 30 segundos!
+
+[30026] máx. 30 letras
+A energia do inimigo
+não para de voltar.
+Vença em 30 segundos!
+
+[30027] máx. 30 letras
+Seu ataque não para de
+cair. Vença em 30 segundos!
+
+[30028] máx. 30 letras
+Vença em 30 segundos com
+a Barra de Poder no MAX!
+
+[30029] máx. 30 letras
+Seja o primeiro a derrubar
+3 vezes em 20 segundos!
+
+[30030] máx. 30 letras
+Super Especiais bloqueados.
+Vença em 20 segundos!
+
+[30031] máx. 30 letras
+Finalize o inimigo com o golpe
+da Trindade em 20 segundos!
+
+[30032] máx. 30 letras
+Acerte mais golpes que o
+inimigo em 20 segundos!
+
+[30033] máx. 30 letras
+A defesa do inimigo é
+forte. Quebre a defesa
+e vença em 20 segundos!
+
+[30034] máx. 30 letras
+Faça um combo de
+9 golpes ou mais!
+
+[30035] máx. 30 letras
+Faça um combo de
+15 golpes ou mais!
+
+[30036] máx. 30 letras
+Faça um combo de
+35 golpes ou mais!
+
+[30037] máx. 30 letras
+Faça um combo de
+21 golpes ou mais!
+
+[30038] máx. 30 letras
+Faça um combo de
+16 golpes ou mais!
+
+[30039] máx. 30 letras
+Faça um combo de
+8 golpes ou mais!
+
+[30040] máx. 30 letras
+Faça um combo de
+19 golpes ou mais!
+
+[30041] máx. 30 letras
+Faça um combo de
+10 golpes ou mais!
+
+[30042] máx. 30 letras
+Sua energia vital cai.
+Vença em 30 segundos!
+
+[30043] máx. 30 letras
+Derrote o inimigo sem
+atacar mais de 10 vezes!
+
+[30044] máx. 30 letras
+Especiais e Super
+Especiais não causam dano.
+Vença em 20 segundos!
+
+[30045] máx. 30 letras
+Caem medalhas na arena.
+Pegue 10 ou mais em 30
+segundos para vencer!
+
+[30046] máx. 30 letras
+Vença em 30 segundos sem
+pisar em nenhuma mina!
+
+[30047] máx. 30 letras
+Todo ataque do inimigo
+conta como counter.
+Vença nessa condição!
+
+[30048] máx. 30 letras
+Você só tem 5% de energia
+vital. Vença em 30 segundos!
+
+[30049] máx. 30 letras
+Apare 5 ataques e depois
+vença em 30 segundos!
+
+[30050] máx. 30 letras
+Acerte 3 combos seguidos
+em 30 segundos!
+
+[30051] máx. 30 letras
+Só dá para ferir o inimigo
+caído. Vença em 30 segundos!
+
+[30052] máx. 30 letras
+Finalize o inimigo com um
+Super Cancel em 30 segundos!
+
+[30053] máx. 30 letras
+Vença em 30 segundos sem fazer
+combos de 3 golpes ou mais!
+
+[30054] máx. 30 letras
+Derrote um inimigo muito
+resistente em 30 segundos!
+
+[30055] máx. 30 letras
+O dano que você sofre
+vira energia do inimigo.
+Vença em 30 segundos!
+
+[30056] máx. 30 letras
+Acerte 3 ou mais
+Super Especiais em
+30 segundos e vença!
+
+[30057] máx. 30 letras
+Satélites disparam lasers.
+Sobreviva por 30 segundos.
+
+[30058] máx. 30 letras
+Você não pode usar ataques
+normais. Vença em 30 segundos!
+
+[30059] máx. 30 letras
+Caem medalhas quando o
+inimigo é atingido. Ganhe
+$5.000 em 15 segundos!
+
+[30060] máx. 30 letras
+Satélites disparam lasers.
+Vença em 30 segundos!
+
+[30061] máx. 30 letras
+Derrote o inimigo com
+uma série de combos
+em 20 segundos!
+
+[30062] máx. 30 letras
+O ataque e a defesa do
+inimigo não param de subir.
+Vença em 30 segundos!
+
+[30063] máx. 30 letras
+Seu estado muda a
+cada 5 segundos.
+Vença em 30 segundos!
+
+[30064] máx. 30 letras
+Vença em 30 segundos
+sem derrubar o
+inimigo nenhuma vez!
+
+[30065] máx. 30 letras
+Sua Barra de Poder cai. Junte
+3 barras em 30 segundos.
+
+[30066] máx. 30 letras
+Você não pode cancelar
+golpes. Vença em 30 segundos!
+
+[30067] máx. 30 letras
+Consiga uma vitória
+PERFECT em 30 segundos!
+
+[30068] máx. 30 letras
+Só combos de 3 golpes
+ou mais causam dano.
+Vença em 30 segundos!
+
+[30069] máx. 30 letras
+Ferir o inimigo recupera a sua
+energia. Vença em 30 segundos!
+
+[30070] máx. 30 letras
+Derrote Nagase com
+tudo contra você!
+
+[30071] máx. 30 letras
+Derrote Kyo Kusanagi CLASSIC
+com tudo contra você!
+
+[30072] máx. 30 letras
+Derrote Billy Kane
+com tudo contra você!
+
+[30073] máx. 30 letras
+Derrote Kim com
+tudo contra você!
+
+[30074] máx. 30 letras
+Derrote Hanzo Hattori
+com tudo contra você!
+
+[30075] máx. 30 letras
+Derrote Wild Wolf com
+tudo contra você!
+
+[30076] máx. 30 letras
+Derrote Iori Yagami
+com tudo contra você!
+
+[30077] máx. 30 letras
+Derrote Duke com
+tudo contra você!
+
+[30078] máx. 30 letras
+Derrote Jivatma com
+tudo contra você!
+
+[30079] máx. 30 letras
+Derrote Nightmare Geese
+com tudo contra você!
+
+
+;;;;;;;; Título das missões ;;;;;;;;
+[30080] máx. 30 letras
+Acerte 10 golpes!
+
+[30081] máx. 30 letras
+Quebre a defesa do inimigo!
+
+[30082] máx. 30 letras
+Jogue o inimigo
+contra a parede!
+
+[30083] máx. 30 letras
+Acerte 3 ataques de
+Esquiva Lateral!
+
+[30084] máx. 30 letras
+Acerte um ataque
+de Guard Cancel!
+
+[30085] máx. 30 letras
+Use o Contragolpe 3 vezes
+contra ataques do inimigo.
+
+[30086] máx. 30 letras
+Escape do arremesso
+do inimigo!
+
+[30087] máx. 30 letras
+Acerte um ataque
+com Super Cancel!
+
+[30088] máx. 30 letras
+Objetivos desconhecidos.
+Descubra e cumpra os objetivos
+para completar a missão!
+
+[30089] máx. 30 letras
+Derrote Billy Kane
+com tudo contra você!
+
+[30090] máx. 30 letras
+Vença com só 50%
+de energia vital.
+
+[30091] máx. 30 letras
+Defender quebra a sua defesa.
+Vença nessa condição!
+
+[30092] máx. 30 letras
+Sua defesa está mais fraca.
+Vença nessa condição!
+
+[30093] máx. 30 letras
+A Barra de Poder só cai.
+Vença nessa condição!
+
+[30094] máx. 30 letras
+A energia vital só cai.
+Vença nessa condição!
+
+[30095] máx. 30 letras
+Seu ataque está mais fraco.
+Vença nessa condição!
+
+[30096] máx. 30 letras
+O dano que você sofre
+vira energia do inimigo.
+Vença nessa condição!
+
+[30097] máx. 30 letras
+Seu estado muda a
+cada 5 segundos.
+Vença nessa condição!
+
+[30098] máx. 30 letras
+Derrote Kula Diamond
+com tudo contra você!
+
+[30099] máx. 30 letras
+Faça 2 ou mais Provocações
+e depois derrote o inimigo!
+
+[30100] máx. 30 letras
+Vença sem ser
+derrubado 3 vezes.
+
+[30101] máx. 30 letras
+Derrube o inimigo 3
+vezes e depois vença.
+
+[30102] máx. 30 letras
+Vença com a Barra
+de Poder no MAX!
+
+[30103] máx. 30 letras
+Vença sem acertar
+15 golpes ou mais!
+
+[30104] máx. 30 letras
+Apare 3 ataques e depois
+derrote o inimigo!
+
+[30105] máx. 30 letras
+Acerte 2 ou mais Super
+Especiais e depois
+derrote o inimigo!
+
+[30106] máx. 30 letras
+Vença sem ser
+derrubado nenhuma vez!
+
+[30107] máx. 30 letras
+Derrote Athena Asamiya
+com tudo contra você!
+
+[30108] máx. 30 letras
+Quebre a defesa do
+inimigo em 15 segundos!
+
+[30109] máx. 30 letras
+Seja o primeiro a derrubar
+o inimigo 3 vezes!
+
+[30110] máx. 30 letras
+Você não pode bloquear.
+Sobreviva por 20 segundos!
+
+[30111] máx. 30 letras
+Jogue o inimigo contra a
+parede em 15 segundos!
+
+[30112] máx. 30 letras
+A Barra de Poder do
+inimigo sobe. Encha a
+sua até o MAX primeiro.
+
+[30113] máx. 30 letras
+Você não pode atacar.
+Sobreviva por 20 segundos!
+
+[30114] máx. 30 letras
+Sua Barra de Poder só
+cai. Junte 5 barras.
+
+[30115] máx. 30 letras
+Derrote Soiree Meira
+com tudo contra você!
+
+[30116] máx. 30 letras
+Você não pode se defender.
+Vença em 30 segundos!
+
+[30117] máx. 30 letras
+Você não pode pular.
+Vença em 30 segundos!
+
+[30118] máx. 30 letras
+Só Super Especiais ferem o
+inimigo. Vença em 30 segundos!
+
+[30119] máx. 30 letras
+Você não pode usar ataques
+normais. Vença em 30 segundos!
+
+[30120] máx. 30 letras
+Só dá para ferir o inimigo
+no ar. Vença em 30 segundos!
+
+[30121] máx. 30 letras
+Só dá para ferir o inimigo
+caído. Vença em 30 segundos!
+
+[30122] máx. 30 letras
+Você não pode usar
+Super Especiais.
+Vença em 30 segundos!
+
+[30123] máx. 30 letras
+Você não pode cancelar
+golpes. Vença em 30 segundos!
+
+[30124] máx. 30 letras
+Derrote Ryo Sakazaki
+com tudo contra você!
+
+[30125] máx. 30 letras
+Caem medalhas quando o
+inimigo é atingido. Ganhe
+$10.000 em 30 segundos!
+
+[30126] máx. 30 letras
+Caem medalhas na arena.
+Pegue 10 ou mais e
+derrote o inimigo!
+
+[30127] máx. 30 letras
+Itens misteriosos caem na
+arena. Vença em 60 segundos!
+
+[30128] máx. 30 letras
+Caem medalhas na arena.
+Pegue 15 ou mais e
+derrote o inimigo!
+
+[30129] máx. 30 letras
+Itens misteriosos caem na
+arena. Vença em 30 segundos!
+
+[30130] máx. 30 letras
+Caem medalhas na arena.
+Pegue 20 ou mais e
+derrote o inimigo!
+
+[30131] máx. 30 letras
+Caem medalhas na arena.
+Pegue 10 ou mais e
+derrote Mai Shiranui.
+
+[30132] máx. 30 letras
+Finalize o inimigo com
+um arremesso normal!
+
+[30133] máx. 30 letras
+Derrote o inimigo invisível!
+
+[30134] máx. 30 letras
+Pisar em uma mina causa
+dano. Vença nessa condição!
+
+[30135] máx. 30 letras
+A Barra de Poder só cai. Use
+um Super Especial para vencer!
+
+[30136] máx. 30 letras
+Vença sem pisar
+em nenhuma mina!
+
+[30137] máx. 30 letras
+Consiga uma vitória PERFECT!
+
+[30138] máx. 30 letras
+O satélite dispara lasers do
+alto. Vença nessa condição!
+
+[30139] máx. 30 letras
+Bombas-relógio explodem
+a cada 10 segundos.
+Vença nessa condição!
+
+[30140] máx. 30 letras
+Derrote Ralf com
+tudo contra você!
+
+[30141] máx. 30 letras
+Faça um combo de
+5 golpes ou mais!
+
+[30142] máx. 30 letras
+Acerte 30 golpes no
+inimigo em 20 segundos!
+
+[30143] máx. 30 letras
+Só combos de 2 golpes
+ou mais causam dano.
+Vença nessa condição!
+
+[30144] máx. 30 letras
+Acerte mais golpes que o
+inimigo em 30 segundos!
+
+[30145] máx. 30 letras
+Faça um combo de
+20 golpes ou mais!
+
+[30146] máx. 30 letras
+Vença sem fazer combos
+de 4 golpes ou mais!
+
+[30147] máx. 30 letras
+Derrote o inimigo com
+uma série de combos.
+
+[30148] máx. 30 letras
+Só combos de 3 golpes
+ou mais causam dano.
+Vença nessa condição!
+
+[30149] máx. 30 letras
+Derrote Nagase com
+tudo contra você!
+
+[30150] máx. 30 letras
+A Barra de Poder do
+inimigo não para de subir.
+Vença nessa condição!
+
+[30151] máx. 30 letras
+O ataque do inimigo
+não para de subir.
+Vença nessa condição!
+
+[30152] máx. 30 letras
+A energia do inimigo
+não para de voltar.
+Vença nessa condição!
+
+[30153] máx. 30 letras
+A defesa do inimigo é forte.
+Vença em 40 segundos!
+
+[30154] máx. 30 letras
+Todo golpe que você sofre
+conta como counter. Vença
+nessa condição!
+
+[30155] máx. 30 letras
+Derrote o inimigo mais
+resistente de todos!
+
+[30156] máx. 30 letras
+O ataque e a defesa do
+inimigo não param de subir.
+Vença nessa condição!
+
+[30157] máx. 30 letras
+Ferir o inimigo recupera a sua
+energia. Vença nessa condição!
+
+[30158] máx. 30 letras
+Derrote Terry Bogard
+com tudo contra você!
+
+[30159] máx. 30 letras
+Sua energia cai e a do inimigo
+volta. Vença nessa condição!
+
+[30160] máx. 30 letras
+Cumpra as condições mostradas
+na tela em 99 segundos!
+
+[30161] máx. 30 letras
+Energia e tempo não voltam
+entre os rounds. Vença 2
+vezes em 60 segundos!
+
+[30162] máx. 30 letras
+Vença em 10 segundos!
+
+[30163] máx. 30 letras
+Vença 2 vezes em 30 segundos!
+
+[30164] máx. 30 letras
+Derrote Alba Meira
+com tudo contra você!
+
+
+;;;;;;;; Texto das missões ;;;;;;;;
+[30165] máx. 31 letras
+JOGADOR: ALBA MEIRA
+Barra de Poder: cai
+JOGADOR: LUISE MEYRINK
+PARA VENCER
+Derrote o inimigo.
+
+[30166] máx. 31 letras
+JOGADOR: TERRY BOGARD
+Barra de Poder: cai
+INIMIGO: LIEN NEVILLE
+PARA VENCER
+Derrote o inimigo.
+
+[30167] máx. 31 letras
+JOGADOR: LILLY KANE
+INIMIGO: ATHENA ASAMIYA
+PARA VENCER
+Derrote o inimigo depois de
+usar a Provocação.
+
+[30168] máx. 31 letras
+JOGADOR: FIO
+INIMIGO: YURI SAKAZAKI
+Energia: ∞
+PARA VENCER
+Quebre a defesa do inimigo.
+
+[30169] máx. 31 letras
+JOGADOR: CLARK STILL
+Bloqueado: defesa
+INIMIGO: SOIREE MEIRA
+PARA VENCER
+Derrote o inimigo.
+
+[30170] máx. 31 letras
+JOGADOR: SOIREE MEIRA
+INIMIGO: LEONA
+Energia: ∞
+PARA VENCER
+Ganhe $5.000.
+
+[30171] máx. 31 letras
+JOGADOR: MIGNON BEART
+Energia: 1%
+INIMIGO: CLARK STILL
+Energia: 1%
+PARA VENCER
+Derrote o inimigo com um
+arremesso normal.
+
+[30172] máx. 31 letras
+JOGADOR: RALF JONES
+INIMIGO: KYO KUSANAGI CLASSIC
+Energia: 70%
+Barra de Defesa: ∞
+PARA VENCER
+Derrote o inimigo com uma série
+de combos.
+
+[30173] máx. 31 letras
+JOGADOR: LUISE MEYRINK
+INIMIGO: KYO KUSANAGI
+Barra de Poder: ∞
+PARA VENCER
+Derrote o inimigo.
+
+[30174] máx. 31 letras
+JOGADOR: SETH
+INIMIGO: KULA DIAMOND
+PARA VENCER
+
+[30175] máx. 31 letras
+JOGADOR: LIEN NEVILLE
+Barra de Poder: cai
+INIMIGO: RICHARD MYER
+PARA VENCER
+Derrote o inimigo.
+
+[30176] máx. 31 letras
+JOGADOR: MAI SHIRANUI
+Energia: 25%
+INIMIGO: K'
+PARA VENCER
+Derrote o inimigo.
+
+[30177] máx. 31 letras
+JOGADOR: MAXIMA
+Bloqueado: amortecer queda
+INIMIGO: CHAE LIM
+PARA VENCER
+Vença sem ser derrubado 3 vezes
+ou mais.
+
+[30178] máx. por linha: 31, 31, 31, 31, 32
+JOGADOR: HANZO HATTORI
+INIMIGO: RALF JONES
+Energia: 10%
+PARA VENCER
+Jogue o inimigo contra a parede.
+
+[30179] máx. 31 letras
+JOGADOR: K'
+Bloqueado: pulo
+INIMIGO: RICHARD MYER
+PARA VENCER
+Derrote o inimigo.
+
+[30180] máx. 31 letras
+JOGADOR: ROCK HOWARD
+Energia: 50% e cai
+INIMIGO: FIO
+Energia: 10% e sobe
+PARA VENCER
+Pegue 10 ou mais medalhas e
+depois vença.
+
+[30181] máx. 31 letras
+JOGADOR: K'
+Há bombas-relógio.
+INIMIGO: KYO KUSANAGI
+Energia: 150%
+PARA VENCER
+Derrote o inimigo.
+
+[30182] máx. 31 letras
+JOGADOR: KYO KUSANAGI
+INIMIGO: B. JENET
+Energia: ∞
+PARA VENCER
+Acerte 30 golpes no inimigo.
+
+[30183] máx. 31 letras
+JOGADOR: RYO SAKAZAKI
+INIMIGO: MAI SHIRANUI
+Força de Ataque: 400%
+PARA VENCER
+Derrote o inimigo.
+
+[30184] máx. 31 letras
+JOGADOR: ATHENA ASAMIYA
+INIMIGO: MIGNON BEART
+PARA VENCER
+
+[30185] máx. 31 letras
+JOGADOR: KULA DIAMOND
+Barra de Poder: cai
+INIMIGO: LILLY KANE
+PARA VENCER
+Derrote o inimigo.
+
+[30186] máx. 31 letras
+JOGADOR: NINON BEART
+Barra de Defesa: 0%
+INIMIGO: WILD WOLF
+PARA VENCER
+Derrote o inimigo.
+
+[30187] máx. 31 letras
+JOGADOR: BILLY KANE
+INIMIGO: NINON BEART
+PARA VENCER
+Derrube o inimigo 5 vezes e
+depois vença.
+
+[30188] máx. 31 letras
+JOGADOR: WILD WOLF
+Energia: 25%
+Barra de Defesa: 0%
+INIMIGO: ALBA MEIRA
+Energia: ∞
+Barra de Poder: ∞
+PARA VENCER
+Aguente até o tempo acabar.
+
+[30189] máx. 31 letras
+JOGADOR: RICHARD MYER
+INIMIGO: BILLY KANE
+Só causa dano com
+Super Especiais.
+PARA VENCER
+Derrote o inimigo.
+
+[30190] máx. 31 letras
+JOGADOR: B. JENET
+INIMIGO: NAGASE
+PARA VENCER
+Derrote o inimigo.
+
+[30191] máx. 31 letras
+JOGADOR: LIEN NEVILLE
+INIMIGO: MAXIMA
+PARA VENCER
+Derrote o inimigo.
+
+[30192] máx. 31 letras
+JOGADOR: NAGASE
+INIMIGO: KIM
+Golpe único não causa dano.
+PARA VENCER
+Derrote o inimigo.
+
+[30193] máx. 31 letras
+JOGADOR: TERRY BOGARD
+INIMIGO: ROCK HOWARD
+Energia: sobe
+PARA VENCER
+Derrote o inimigo.
+
+[30194] máx. 31 letras
+JOGADOR: LEONA
+INIMIGO: HANZO HATTORI
+PARA VENCER
+
+[30195] máx. 31 letras
+JOGADOR: CHAE LIM
+Barra de Poder: cai
+INIMIGO: IORI YAGAMI
+PARA VENCER
+Derrote o inimigo.
+
+[30196] máx. 31 letras
+JOGADOR: MIGNON BEART
+Força de Ataque: 50%
+INIMIGO: K'
+PARA VENCER
+Derrote o inimigo.
+
+[30197] máx. 31 letras
+JOGADOR: ATHENA ASAMIYA
+Barra de Poder: cai
+INIMIGO: CLARK STILL
+Energia: 150%
+PARA VENCER
+Vença com a Barra de Poder no
+MAX.
+
+[30198] máx. 31 letras
+JOGADOR: LILLY KANE
+Bloqueado: amortecer queda
+INIMIGO: MIGNON BEART
+PARA VENCER
+Derrube o inimigo 3 vezes.
+
+[30199] máx. 31 letras
+JOGADOR: NIGHTMARE GEESE
+Bloqueado: Especiais
+INIMIGO: RYO SAKAZAKI
+Energia: sobe
+Força de Ataque: 150%
+PARA VENCER
+Derrote o inimigo.
+
+[30200] máx. 31 letras
+JOGADOR: LIEN NEVILLE
+Energia: ∞
+INIMIGO: KULA DIAMOND
+Energia: ∞
+PARA VENCER
+Ganhe $5.000.
+
+[30201] máx. 31 letras
+JOGADOR: IORI YAGAMI
+INIMIGO: LEONA
+PARA VENCER
+Finalize com o golpe Elemental
+Art of the Trinity.
+
+[30202] máx. 31 letras
+JOGADOR: SETH
+Bloqueado: defesa
+INIMIGO: CHAE LIM
+Energia: ∞
+Barra de Poder: ∞
+PARA VENCER
+Acerte mais golpes que o
+inimigo.
+
+[30203] máx. 31 letras
+JOGADOR: DUKE
+INIMIGO: KYO KUSANAGI
+Energia: 70%
+Só causa dano durante
+uma Quebra de Defesa.
+PARA VENCER
+Derrote o inimigo.
+
+[30204] máx. 31 letras
+JOGADOR: K'
+INIMIGO: ATHENA ASAMIYA
+PARA VENCER
+
+[30205] máx. 31 letras
+JOGADOR: MAXIMA
+INIMIGO: SETH
+Energia: ∞
+PARA VENCER
+Acerte um combo de 9 golpes ou
+mais.
+
+[30206] máx. 31 letras
+JOGADOR: LUISE MEYRINK
+INIMIGO: SOIREE MEIRA
+Energia: ∞
+PARA VENCER
+Acerte um combo de 15 golpes ou
+mais.
+
+[30207] máx. 31 letras
+JOGADOR: RYO SAKAZAKI
+INIMIGO: TERRY BOGARD
+Energia: ∞
+PARA VENCER
+Acerte um combo de 35 golpes ou
+mais.
+
+[30208] máx. 31 letras
+JOGADOR: KULA DIAMOND
+INIMIGO: LUISE MEYRINK
+Energia: ∞
+PARA VENCER
+Acerte um combo de 21 golpes ou
+mais.
+
+[30209] máx. 31 letras
+JOGADOR: YURI SAKAZAKI
+INIMIGO: FIO
+Energia: ∞
+PARA VENCER
+Acerte um combo de 21 golpes ou
+mais.
+
+[30210] máx. 31 letras
+JOGADOR: ROCK HOWARD
+INIMIGO: RYO SAKAZAKI
+Energia: ∞
+PARA VENCER
+Acerte um combo de 16 golpes ou
+mais.
+
+[30211] máx. 31 letras
+JOGADOR: CLARK STILL
+INIMIGO: YURI SAKAZAKI
+Energia: ∞
+PARA VENCER
+Acerte um combo de 8 golpes ou
+mais.
+
+[30212] máx. 31 letras
+JOGADOR: KIM
+INIMIGO: RALF JONES
+Energia: ∞
+PARA VENCER
+Acerte um combo de 19 golpes ou
+mais.
+
+[30213] máx. 31 letras
+JOGADOR: HANZO HATTORI
+INIMIGO: MAI SHIRANUI
+Energia: ∞
+PARA VENCER
+Acerte um combo de 10 golpes ou
+mais.
+
+[30214] máx. 31 letras
+JOGADOR: KYO KUSANAGI
+INIMIGO: KYO KUSANAGI CLASSIC
+Energia: ∞
+PARA VENCER
+Acerte um combo de 15 golpes ou
+mais.
+
+[30215] máx. 31 letras
+JOGADOR: SOIREE MEIRA
+Barra de Poder: cai
+INIMIGO: ALBA MEIRA
+PARA VENCER
+Derrote o inimigo.
+
+[30216] máx. 31 letras
+JOGADOR: LEONA
+Energia: cai
+INIMIGO: LIEN NEVILLE
+PARA VENCER
+Derrote o inimigo.
+
+[30217] máx. 31 letras
+JOGADOR: CHAE LIM
+Barra de Poder: cai
+INIMIGO: NINON BEART
+PARA VENCER
+Vença com 10 ataques ou menos.
+
+[30218] máx. 31 letras
+JOGADOR: KYO KUSANAGI CLASSIC
+Barra de Poder: cai
+INIMIGO: KIM
+Energia: 50%
+PARA VENCER
+Encha a Barra de Poder até o
+MAX e depois vença.
+
+[30219] máx. 31 letras
+JOGADOR: ALBA MEIRA
+INIMIGO: DUKE
+Só causa dano com golpes
+normais.
+PARA VENCER
+Derrote o inimigo.
+
+[30220] máx. 31 letras
+JOGADOR: WILD WOLF
+INIMIGO: RYO SAKAZAKI
+PARA VENCER
+Pegue 10 ou mais medalhas e
+depois vença.
+
+[30221] máx. 31 letras
+JOGADOR: NINON BEART
+INIMIGO: ROCK HOWARD
+PARA VENCER
+Vença sem pisar em nenhuma
+mina.
+
+[30222] máx. 31 letras
+JOGADOR: RALF JONES
+INIMIGO: LILLY KANE
+Energia: ∞
+PARA VENCER
+Acerte 30 golpes no inimigo.
+
+[30223] máx. 31 letras
+JOGADOR: MAI SHIRANUI
+Sempre leva counter.
+INIMIGO: MAXIMA
+PARA VENCER
+Derrote o inimigo.
+
+[30224] máx. 31 letras
+JOGADOR: RICHARD MYER
+INIMIGO: WILD WOLF
+PARA VENCER
+
+[30225] máx. 31 letras
+JOGADOR: TERRY BOGARD
+Barra de Poder: cai
+INIMIGO: NIGHTMARE GEESE
+PARA VENCER
+Derrote o inimigo.
+
+[30226] máx. 31 letras
+JOGADOR: ATHENA ASAMIYA
+Energia: 5%
+INIMIGO: CHAE LIM
+PARA VENCER
+Derrote o inimigo.
+
+[30227] máx. 31 letras
+JOGADOR: B. JENET
+INIMIGO: MAI SHIRANUI
+PARA VENCER
+Apare 5 ou mais ataques e
+depois vença.
+
+[30228] máx. 31 letras
+JOGADOR: NIGHTMARE GEESE
+INIMIGO: BILLY KANE
+Energia: ∞
+PARA VENCER
+Acerte 3 combos seguidos no
+inimigo.
+
+[30229] máx. 31 letras
+JOGADOR: IORI YAGAMI
+Força de Ataque: 200%
+INIMIGO: MIGNON BEART
+Só fere inimigo caído.
+PARA VENCER
+Derrote o inimigo.
+
+[30230] máx. 31 letras
+JOGADOR: SETH
+Energia: 10%
+INIMIGO: LUISE MEYRINK
+PARA VENCER
+Derrote o inimigo.
+
+[30231] máx. 31 letras
+JOGADOR: BILLY KANE
+Barra de Poder: cai
+INIMIGO: IORI YAGAMI
+PARA VENCER
+Finalize o inimigo com um golpe
+usando Super Cancel.
+
+[30232] máx. 31 letras
+JOGADOR: FIO
+INIMIGO: HANZO HATTORI
+PARA VENCER
+Vença sem usar combos de 3
+golpes ou mais.
+
+[30233] máx. 31 letras
+JOGADOR: LILLY KANE
+INIMIGO: TERRY BOGARD
+Energia: 150%
+PARA VENCER
+Derrote o inimigo.
+
+[30234] máx. 31 letras
+JOGADOR: DUKE
+INIMIGO: NAGASE
+PARA VENCER
+
+[30235] máx. 31 letras
+JOGADOR: RYO SAKAZAKI
+Barra de Poder: cai
+INIMIGO: YURI SAKAZAKI
+PARA VENCER
+Derrote o inimigo.
+
+[30236] máx. 31 letras
+JOGADOR: NINON BEART
+INIMIGO: ATHENA ASAMIYA
+Vida: sobe; Ataque: 150%
+Ferir o inimigo cura você.
+PARA VENCER
+Derrote o inimigo.
+
+[30237] máx. 31 letras
+JOGADOR: KIM
+INIMIGO: KULA DIAMOND
+PARA VENCER
+Acerte 3 Super Especiais e
+depois vença.
+
+[30238] máx. 31 letras
+JOGADOR: DUKE
+Barra de Poder: zero
+Bloqueado: pulo
+INIMIGO: SETH
+Energia: ∞
+Força de Ataque: 200%
+PARA VENCER
+Aguente até o tempo acabar.
+
+[30239] máx. 31 letras
+JOGADOR: BILLY KANE
+Bloqueado: ataques normais
+(Especiais liberados.)
+INIMIGO: LILLY KANE
+PARA VENCER
+Derrote o inimigo.
+
+[30240] máx. 31 letras
+JOGADOR: HANZO HATTORI
+INIMIGO: MAXIMA
+Energia: ∞
+PARA VENCER
+Ganhe $5.000.
+
+[30241] máx. 31 letras
+JOGADOR: CLARK STILL
+INIMIGO: FIO
+Energia: sobe
+PARA VENCER
+Derrote o inimigo.
+
+[30242] máx. 31 letras
+JOGADOR: LEONA
+INIMIGO: RALF JONES
+Energia: 40%
+PARA VENCER
+Derrote o inimigo com uma série
+de combos.
+
+[30243] máx. 31 letras
+JOGADOR: RALF JONES
+INIMIGO: CLARK STILL
+Força de Ataque: 200%
+Força de Defesa: 200%
+PARA VENCER
+Derrote o inimigo.
+
+[30244] máx. 31 letras
+JOGADOR: NAGASE
+INIMIGO: LEONA
+PARA VENCER
+
+[30245] máx. 31 letras
+JOGADOR: NIGHTMARE GEESE
+Barra de Poder: cai
+INIMIGO: DUKE
+PARA VENCER
+Derrote o inimigo.
+
+[30246] máx. 31 letras
+JOGADOR: MIGNON BEART
+O estado muda na ordem:
+Vida→Ataque→Poder
+INIMIGO: NINON BEART
+PARA VENCER
+Derrote o inimigo.
+
+[30247] máx. 31 letras
+JOGADOR: KULA DIAMOND
+INIMIGO: TERRY BOGARD
+PARA VENCER
+Vença sem derrubar o inimigo
+nenhuma vez.
+
+[30248] máx. 31 letras
+JOGADOR: WILD WOLF
+Barra de Poder: cai
+INIMIGO: B. JENET
+Energia: ∞
+PARA VENCER
+Junte 3 Barras de Poder.
+
+[30249] máx. 31 letras
+JOGADOR: B. JENET
+Bloqueado: cancelamentos
+INIMIGO: ROCK HOWARD
+Golpe único não causa dano.
+PARA VENCER
+Derrote o inimigo.
+
+[30250] máx. 31 letras
+JOGADOR: MAXIMA
+INIMIGO: K'
+Energia: 30%
+Força de Ataque: 150%
+PARA VENCER
+Pegue 10 ou mais medalhas e
+depois vença.
+
+[30251] máx. 31 letras
+JOGADOR: SOIREE MEIRA
+INIMIGO: LIEN NEVILLE
+PARA VENCER
+Consiga uma vitória PERFECT.
+
+[30252] máx. 31 letras
+JOGADOR: YURI SAKAZAKI
+INIMIGO: SETH
+Combos de até 2 golpes
+não causam dano.
+PARA VENCER
+Derrote o inimigo.
+
+[30253] máx. 31 letras
+JOGADOR: RICHARD MYER
+Energia: 10% e cai
+Ferir o inimigo cura você.
+INIMIGO: SOIREE MEIRA
+Energia: 150% e sobe
+PARA VENCER
+Derrote o inimigo.
+
+[30254] máx. 31 letras
+JOGADOR: KYO KUSANAGI CLASSIC
+INIMIGO: ALBA MEIRA
+PARA VENCER
+
+[30255] máx. 31 letras
+JOGADOR: MAI SHIRANUI
+Energia: cai
+INIMIGO: NAGASE
+Energia: sobe
+Barra de Poder: ∞
+PARA VENCER
+Derrote o inimigo.
+
+[30256] máx. 31 letras
+JOGADOR: IORI YAGAMI
+INIMIGO: KYO KUSANAGI CLASSIC
+Energia: 200%
+Barra de Poder: ∞
+PARA VENCER
+Derrote o inimigo.
+
+[30257] máx. 31 letras
+JOGADOR: TERRY BOGARD
+Barra de Poder: zero
+INIMIGO: BILLY KANE
+Energia: sobe
+Barra de Poder: sobe
+PARA VENCER
+Derrote o inimigo.
+
+[30258] máx. 31 letras
+JOGADOR: CHAE LIM
+INIMIGO: KIM
+Barra de Poder: ∞
+Golpe único não causa dano.
+PARA VENCER
+Derrote o inimigo.
+
+[30259] máx. 31 letras
+JOGADOR: NAGASE
+Força de Ataque: 50%
+INIMIGO: HANZO HATTORI
+Força de Ataque: 150%
+Barra de Poder: sobe
+PARA VENCER
+Derrote o inimigo.
+
+[30260] máx. 31 letras
+JOGADOR: ROCK HOWARD
+Barra de Poder: zero
+INIMIGO: WILD WOLF
+Vida: sobe; Ataque: 150%
+Barra de Poder: ∞
+PARA VENCER
+Derrote o inimigo.
+
+[30261] máx. 31 letras
+JOGADOR: KYO KUSANAGI
+Energia: cai
+Barra de Defesa: 0%
+INIMIGO: IORI YAGAMI
+Energia: cai
+Defesa: 0%; Poder: ∞
+PARA VENCER
+Derrote o inimigo.
+
+[30262] máx. 31 letras
+JOGADOR: LIEN NEVILLE
+Barra de Defesa: 0%
+INIMIGO: DUKE
+Vida: 150%; Ataque: 150%
+Barra de Poder: sobe
+PARA VENCER
+Derrote o inimigo.
+
+[30263] máx. 31 letras
+JOGADOR: LUISE MEYRINK
+INIMIGO: JIVATMA
+Energia: 200%
+Barra de Poder: ∞
+PARA VENCER
+Derrote o inimigo.
+
+[30264] máx. 31 letras
+JOGADOR: ALBA MEIRA
+INIMIGO: NIGHTMARE GEESE
+Vida: 150%; Ataque: 200%
+Barra de Poder: ∞
+Golpe único não causa dano.
+PARA VENCER
+Derrote o inimigo.
+
+[30265] máx. 31 letras
+JOGADOR
+INIMIGO: RYO SAKAZAKI
+Energia: ∞
+PARA VENCER
+Acerte 10 golpes.
+
+[30266] máx. 31 letras
+JOGADOR
+INIMIGO: ALBA MEIRA
+Energia: ∞
+PARA VENCER
+Quebre a defesa do inimigo.
+
+[30267] máx. por linha: 31, 31, 31, 31, 32
+JOGADOR
+INIMIGO: ROCK HOWARD
+Energia: ∞
+PARA VENCER
+Jogue o inimigo contra a parede.
+
+[30268] máx. 31 letras
+JOGADOR
+INIMIGO: YURI SAKAZAKI
+Energia: ∞
+PARA VENCER
+Acerte 3 ataques de Esquiva
+Lateral.
+
+[30269] máx. por linha: 31, 31, 31, 31, 31, 33
+JOGADOR
+Barra de Poder: MAX
+INIMIGO: ATHENA ASAMIYA
+Energia: ∞
+PARA VENCER
+Acerte um ataque de Guard Cancel.
+
+[30270] máx. 31 letras
+JOGADOR
+INIMIGO: RALF JONES
+Energia: ∞
+PARA VENCER
+Use o Contragolpe 3 vezes
+contra ataques do inimigo.
+
+[30271] máx. 31 letras
+JOGADOR
+INIMIGO: DUKE
+Energia: ∞
+PARA VENCER
+Escape do arremesso do inimigo.
+
+[30272] máx. 31 letras
+JOGADOR
+Barra de Poder: MAX
+INIMIGO: KULA DIAMOND
+Energia: ∞
+PARA VENCER
+Acerte um golpe usando Super
+Cancel.
+
+[30273] máx. 31 letras
+JOGADOR
+INIMIGO: TERRY BOGARD
+PARA VENCER
+
+[30274] máx. 31 letras
+JOGADOR
+INIMIGO: BILLY KANE
+Energia: sobe
+Barra de Defesa: MAX
+PARA VENCER
+Derrote o inimigo.
+
+[30275] máx. 31 letras
+JOGADOR
+Energia: 50%
+INIMIGO: MAI SHIRANUI
+PARA VENCER
+Derrote o inimigo.
+
+[30276] máx. 31 letras
+JOGADOR
+Barra de Defesa: 0%
+INIMIGO: NAGASE
+PARA VENCER
+Derrote o inimigo.
+
+[30277] máx. 31 letras
+JOGADOR
+Força de Defesa: 50%
+INIMIGO: KYO KUSANAGI
+PARA VENCER
+Derrote o inimigo.
+
+[30278] máx. 31 letras
+JOGADOR
+Barra de Poder: cai
+INIMIGO: LIEN NEVILLE
+PARA VENCER
+Derrote o inimigo.
+
+[30279] máx. 31 letras
+JOGADOR
+Energia: cai
+INIMIGO: LEONA
+PARA VENCER
+Derrote o inimigo.
+
+[30280] máx. 31 letras
+JOGADOR
+Força de Ataque: 75%
+INIMIGO: IORI YAGAMI
+PARA VENCER
+Derrote o inimigo.
+
+[30281] máx. 31 letras
+JOGADOR
+INIMIGO: LUISE MEYRINK
+Ferir o inimigo cura você.
+PARA VENCER
+Derrote o inimigo.
+
+[30282] máx. 31 letras
+JOGADOR
+O estado muda na ordem:
+Vida→Ataque→Poder
+INIMIGO: K'
+PARA VENCER
+Derrote o inimigo.
+
+[30283] máx. 31 letras
+JOGADOR
+INIMIGO: CHAE LIM
+PARA VENCER
+
+[30284] máx. 31 letras
+JOGADOR
+Força de Ataque: 75%
+Barra de Poder: cai
+INIMIGO: KULA DIAMOND
+Barra de Poder: ∞
+PARA VENCER
+Derrote o inimigo.
+
+[30285] máx. 31 letras
+JOGADOR
+INIMIGO: BILLY KANE
+PARA VENCER
+Use a Provocação 2 ou mais
+vezes e depois vença.
+
+[30286] máx. 31 letras
+JOGADOR
+Bloqueado: amortecer queda
+INIMIGO: SOIREE MEIRA
+PARA VENCER
+Vença sem ser derrubado 3
+vezes.
+
+[30287] máx. 31 letras
+JOGADOR
+INIMIGO: MIGNON BEART
+PARA VENCER
+Derrube o inimigo 3 ou mais
+vezes e depois vença.
+
+[30288] máx. 31 letras
+JOGADOR
+INIMIGO: MAXIMA
+PARA VENCER
+Vença com a Barra de Poder no
+MAX.
+
+[30289] máx. 31 letras
+JOGADOR
+INIMIGO: CLARK STILL
+PARA VENCER
+Vença sem acertar mais de 15
+golpes.
+
+[30290] máx. 31 letras
+JOGADOR
+INIMIGO: DUKE
+PARA VENCER
+Apare 3 ou mais ataques e
+depois vença.
+
+[30291] máx. 31 letras
+JOGADOR
+INIMIGO: SETH
+PARA VENCER
+Vença depois de acertar 2 Super
+Especiais.
+
+[30292] máx. 31 letras
+JOGADOR
+Bloqueado: amortecer queda
+INIMIGO: TERRY BOGARD
+PARA VENCER
+Vença sem ser derrubado.
+
+[30293] máx. 31 letras
+JOGADOR
+INIMIGO: YURI SAKAZAKI
+PARA VENCER
+
+[30294] máx. 31 letras
+JOGADOR
+Barra de Poder: zero
+INIMIGO: ATHENA ASAMIYA
+Energia: 150%
+Barra de Poder: ∞
+PARA VENCER
+Derrote o inimigo.
+
+[30295] máx. 31 letras
+JOGADOR
+INIMIGO: LEONA
+Energia: ∞
+Barra de Defesa: sobe
+PARA VENCER
+Quebre a defesa do inimigo.
+
+[30296] máx. 31 letras
+JOGADOR
+Bloqueado: amortecer queda
+INIMIGO: NAGASE
+Energia: ∞
+PARA VENCER
+Seja o primeiro a derrubar 3
+vezes.
+
+[30297] máx. 31 letras
+JOGADOR
+Barra de Poder: zero
+Bloqueado: defesa, contragolpe
+INIMIGO: K'
+Energia: ∞
+Força de Ataque: 200%
+PARA VENCER
+Aguente até o tempo acabar.
+
+[30298] máx. por linha: 31, 31, 31, 31, 32
+JOGADOR
+INIMIGO: ROCK HOWARD
+Energia: 30%
+PARA VENCER
+Jogue o inimigo contra a parede.
+
+[30299] máx. 31 letras
+JOGADOR
+INIMIGO: MIGNON BEART
+Energia: ∞
+Barra de Poder: sobe
+PARA VENCER
+Encha a Barra de Poder até o
+MAX antes do inimigo.
+
+[30300] máx. 31 letras
+JOGADOR
+Barra de Poder: zero
+Bloqueado: todos os ataques
+INIMIGO: MAI SHIRANUI
+Energia: ∞
+Força de Ataque: 250%
+PARA VENCER
+Aguente até o tempo acabar.
+
+[30301] máx. 31 letras
+JOGADOR
+Barra de Poder: cai
+INIMIGO: KULA DIAMOND
+Energia: ∞
+PARA VENCER
+Junte 5 Barras de Poder.
+
+[30302] máx. 31 letras
+JOGADOR
+INIMIGO: ALBA MEIRA
+PARA VENCER
+
+[30303] máx. 31 letras
+JOGADOR
+Bloqueado: defesa
+INIMIGO: SOIREE MEIRA
+Barra de Poder: ∞
+PARA VENCER
+Derrote o inimigo.
+
+[30304] máx. 31 letras
+JOGADOR
+Bloqueado: defesa
+INIMIGO: SETH
+PARA VENCER
+Derrote o inimigo.
+
+[30305] máx. 31 letras
+JOGADOR
+Bloqueado: pulo
+INIMIGO: LIEN NEVILLE
+PARA VENCER
+Derrote o inimigo.
+
+[30306] máx. 31 letras
+JOGADOR
+Força de Ataque: 200%
+INIMIGO: MAXIMA
+Só causa dano com
+Super Especiais.
+PARA VENCER
+Derrote o inimigo.
+
+[30307] máx. 31 letras
+JOGADOR
+Bloqueado: ataques normais
+INIMIGO: LUISE MEYRINK
+PARA VENCER
+Derrote o inimigo.
+
+[30308] máx. 31 letras
+JOGADOR
+INIMIGO: IORI YAGAMI
+Energia: 40%
+Só fere inimigo no ar.
+PARA VENCER
+Derrote o inimigo.
+
+[30309] máx. 31 letras
+JOGADOR
+Força de Ataque: 250%
+INIMIGO: BILLY KANE
+Só fere inimigo caído.
+PARA VENCER
+Derrote o inimigo.
+
+[30310] máx. 31 letras
+JOGADOR
+Bloqueado: Super Especiais
+INIMIGO: ATHENA ASAMIYA
+PARA VENCER
+Derrote o inimigo.
+
+[30311] máx. 31 letras
+JOGADOR
+Bloqueado: cancelamentos
+INIMIGO: CLARK STILL
+PARA VENCER
+Derrote o inimigo.
+
+[30312] máx. 31 letras
+JOGADOR
+INIMIGO: DUKE
+PARA VENCER
+
+[30313] máx. 31 letras
+JOGADOR
+Barra de Poder: zero
+Bloqueado: cancelamentos
+INIMIGO: RYO SAKAZAKI
+Energia: 150%
+Barra de Poder: ∞
+PARA VENCER
+Derrote o inimigo.
+
+[30314] máx. 31 letras
+JOGADOR
+INIMIGO: SOIREE MEIRA
+Energia: ∞
+PARA VENCER
+Ganhe $10.000.
+
+[30315] máx. 31 letras
+JOGADOR
+INIMIGO: CHAE LIM
+Energia: 50%
+PARA VENCER
+Pegue 10 ou mais medalhas e
+depois vença.
+
+[30316] máx. 31 letras
+JOGADOR
+INIMIGO: YURI SAKAZAKI
+PARA VENCER
+Derrote o inimigo.
+
+[30317] máx. 31 letras
+JOGADOR
+Bloqueado: Especiais e
+Super Especiais
+INIMIGO: KULA DIAMOND
+Energia: ∞
+PARA VENCER
+Ganhe $10.000.
+
+[30318] máx. 31 letras
+JOGADOR
+INIMIGO: KYO KUSANAGI
+Energia: 50%
+PARA VENCER
+Pegue 15 ou mais medalhas e
+depois vença.
+
+[30319] máx. 31 letras
+JOGADOR
+INIMIGO: ROCK HOWARD
+PARA VENCER
+Derrote o inimigo.
+
+[30320] máx. 31 letras
+JOGADOR
+Bloqueado: ataques normais
+INIMIGO: K'
+Energia: ∞
+PARA VENCER
+Ganhe $10.000.
+
+[30321] máx. 31 letras
+JOGADOR
+INIMIGO: LEONA
+Energia: 50%
+PARA VENCER
+Pegue 20 ou mais medalhas e
+depois vença.
+
+[30322] máx. 31 letras
+JOGADOR
+INIMIGO: MAI SHIRANUI
+Energia: 200%
+Barra de Poder: ∞
+PARA VENCER
+Pegue 10 ou mais medalhas e
+depois vença.
+
+[30323] máx. 31 letras
+JOGADOR
+INIMIGO: RYO SAKAZAKI
+PARA VENCER
+Derrote o inimigo com um
+arremesso normal.
+
+[30324] máx. 31 letras
+JOGADOR
+INIMIGO: BILLY KANE
+O inimigo é invisível.
+PARA VENCER
+Derrote o inimigo.
+
+[30325] máx. 31 letras
+JOGADOR
+INIMIGO: LUISE MEYRINK
+PARA VENCER
+Derrote o inimigo.
+
+[30326] máx. 31 letras
+JOGADOR
+Barra de Poder: cai
+INIMIGO: ATHENA ASAMIYA
+PARA VENCER
+Finalize com um Super Especial.
+
+[30327] máx. 31 letras
+JOGADOR
+INIMIGO: NAGASE
+PARA VENCER
+Vença sem pisar em nenhuma
+mina.
+
+[30328] máx. 31 letras
+JOGADOR
+Força de Ataque: 200%
+INIMIGO: IORI YAGAMI
+PARA VENCER
+Consiga uma vitória PERFECT.
+
+[30329] máx. 31 letras
+JOGADOR
+INIMIGO: MAXIMA
+PARA VENCER
+Derrote o inimigo.
+
+[30330] máx. 31 letras
+JOGADOR
+Há bombas-relógio.
+INIMIGO: LIEN NEVILLE
+Energia: 150%
+PARA VENCER
+Derrote o inimigo.
+
+[30331] máx. 31 letras
+JOGADOR
+INIMIGO: MIGNON BEART
+PARA VENCER
+
+[30332] máx. 31 letras
+JOGADOR
+Vida e Poder: caem
+Barra de Defesa: 0%
+INIMIGO: RALF JONES
+Energia: sobe
+Barra de Poder: ∞
+PARA VENCER
+Derrote o inimigo.
+
+[30333] máx. 31 letras
+JOGADOR
+Bloqueado: Especiais e
+Super Especiais.
+INIMIGO: SETH
+Energia: ∞
+Barra de Defesa: ∞
+PARA VENCER
+Acerte um combo de 5 golpes ou
+mais.
+
+[30334] máx. 31 letras
+JOGADOR
+Bloqueado: Super Especiais
+INIMIGO: LEONA
+Energia: ∞
+PARA VENCER
+Acerte 30 golpes no inimigo.
+
+[30335] máx. 31 letras
+JOGADOR
+INIMIGO: CLARK STILL
+Golpe único não causa dano.
+PARA VENCER
+Derrote o inimigo.
+
+[30336] máx. 31 letras
+JOGADOR
+INIMIGO: CHAE LIM
+Energia: ∞
+Barra de Poder: ∞
+PARA VENCER
+Acerte mais golpes que o
+inimigo.
+
+[30337] máx. 31 letras
+JOGADOR
+INIMIGO: YURI SAKAZAKI
+Energia: ∞
+Barra de Defesa: ∞
+PARA VENCER
+Acerte um combo de 20 golpes ou
+mais.
+
+[30338] máx. 31 letras
+JOGADOR
+INIMIGO: KYO KUSANAGI
+PARA VENCER
+Vença sem usar combos de 4
+golpes ou mais.
+
+[30339] máx. 31 letras
+JOGADOR
+Barra de Poder: zero
+INIMIGO: TERRY BOGARD
+Energia: 30%
+Barra de Defesa: ∞
+PARA VENCER
+Derrote o inimigo com uma série
+de combos.
+
+[30340] máx. 31 letras
+JOGADOR
+INIMIGO: LIEN NEVILLE
+Combos de até 2 golpes
+não causam dano.
+PARA VENCER
+Derrote o inimigo.
+
+[30341] máx. 31 letras
+JOGADOR
+INIMIGO: NAGASE
+Vida: 150%; Poder: ∞
+Golpe único não causa dano.
+PARA VENCER
+Derrote o inimigo.
+
+[30342] máx. 31 letras
+JOGADOR
+INIMIGO: MAI SHIRANUI
+Barra de Poder: sobe
+PARA VENCER
+Derrote o inimigo.
+
+[30343] máx. 31 letras
+JOGADOR
+INIMIGO: RYO SAKAZAKI
+Energia: 50%
+Força de Ataque: 400%
+PARA VENCER
+Derrote o inimigo.
+
+[30344] máx. 31 letras
+JOGADOR
+INIMIGO: ATHENA ASAMIYA
+Energia: sobe
+PARA VENCER
+Derrote o inimigo.
+
+[30345] máx. 31 letras
+JOGADOR
+INIMIGO: MAXIMA
+Só causa dano durante
+uma Quebra de Defesa.
+PARA VENCER
+Derrote o inimigo.
+
+[30346] máx. 31 letras
+JOGADOR
+Sempre leva counter.
+INIMIGO: ROCK HOWARD
+PARA VENCER
+Derrote o inimigo.
+
+[30347] máx. 31 letras
+JOGADOR
+INIMIGO: DUKE
+Energia: 250%
+PARA VENCER
+Derrote o inimigo.
+
+[30348] máx. 31 letras
+JOGADOR
+INIMIGO: RALF JONES
+Força de Ataque: 150%
+Força de Defesa: 150%
+PARA VENCER
+Derrote o inimigo.
+
+[30349] máx. 31 letras
+JOGADOR
+Vida: 10%, cai; Poder: zero
+Ferir o inimigo cura você.
+INIMIGO: SOIREE MEIRA
+Energia: 150% e sobe
+PARA VENCER
+Derrote o inimigo.
+
+[30350] máx. 31 letras
+JOGADOR
+INIMIGO: LUISE MEYRINK
+PARA VENCER
+
+[30351] máx. 31 letras
+JOGADOR
+Energia: cai
+INIMIGO: TERRY BOGARD
+Vida: 150%; Ataque: 150%
+Barra de Poder: ∞
+PARA VENCER
+Derrote o inimigo.
+
+[30352] máx. 31 letras
+JOGADOR
+Energia: cai
+INIMIGO: CLARK STILL
+Energia: sobe
+PARA VENCER
+Derrote o inimigo.
+
+[30353] máx. por linha: 31, 31, 31, 32
+JOGADOR
+INIMIGO: CHAE LIM
+PARA VENCER
+Cumpra todas as condições dadas.
+
+[30354] máx. por linha: 31, 31, 31, 31, 31, 31, 34
+JOGADOR
+Energia e tempo não
+voltam entre os rounds.
+INIMIGO: KULA DIAMOND
+Barra de Poder: ∞
+PARA VENCER
+Seja o primeiro a vencer 2 rounds.
+
+[30355] máx. por linha: 31, 31, 31, 32
+JOGADOR
+INIMIGO: BILLY KANE
+PARA VENCER
+Cumpra todas as condições dadas.
+
+[30356] máx. 31 letras
+JOGADOR
+Barra de Poder: ∞
+INIMIGO: MIGNON BEART
+PARA VENCER
+Derrote o inimigo.
+
+[30357] máx. por linha: 31, 31, 31, 32
+JOGADOR
+INIMIGO: IORI YAGAMI
+PARA VENCER
+Cumpra todas as condições dadas.
+
+[30358] máx. 31 letras
+JOGADOR
+Barra de Poder: sobe
+INIMIGO: K'
+PARA VENCER
+Vença 2 rounds.
+
+[30359] máx. por linha: 31, 31, 31, 32
+JOGADOR
+INIMIGO: KYO KUSANAGI
+PARA VENCER
+Cumpra todas as condições dadas.
+
+[30360] máx. 31 letras
+JOGADOR
+INIMIGO: SETH
+PARA VENCER
+
+[30361] máx. 31 letras
+JOGADOR
+INIMIGO: ALBA MEIRA
+Vida: 200%; Poder: ∞
+Golpe único não causa dano.
+PARA VENCER
+Derrote o inimigo.
+

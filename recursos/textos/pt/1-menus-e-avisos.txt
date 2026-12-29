@@ -1,0 +1,3130 @@
+﻿
+;;;;;;;; Avisos de item e personagem liberado ;;;;;;;;
+[10001] máx. 67 letras
+O personagem secreto "{1}Kim{2}" foi liberado.
+
+[10002] máx. 67 letras
+O personagem secreto "{1}Richard Myer{2}" foi liberado.
+
+[10003] máx. 67 letras
+O personagem secreto "{1}Fio{2}" foi liberado.
+
+[10004] máx. 67 letras
+O personagem secreto "{1}Hanzo Hattori{2}" foi liberado.
+
+[10005] máx. 67 letras
+O personagem secreto "{1}B. Jenet{2}" foi liberado.
+
+[10006] máx. 67 letras
+O personagem secreto "{1}Nightmare Geese{2}" foi liberado.
+
+[10007] máx. 67 letras
+O personagem secreto "{1}Lilly Kane{2}" foi liberado.
+
+[10008] máx. 67 letras
+O personagem secreto "{1}Ninon Beart{2}" foi liberado.
+
+[10009] máx. 67 letras
+O personagem secreto "{1}Wild Wolf{2}" foi liberado.
+
+[10010] máx. 67 letras
+O personagem secreto "{1}Kyo Kusanagi CLASSIC{2}" foi liberado.
+
+[10011] máx. 67 letras
+O personagem secreto "{1}Mr. Karate{2}" foi liberado.
+
+[10012] máx. 67 letras
+O personagem secreto "{1}Armor Ralf{2}" foi liberado.
+
+[10013] máx. 67 letras
+O personagem secreto "{1}Hyena{2}" foi liberado.
+
+[10014] máx. 67 letras
+O personagem secreto "{1}Jivatma{2}" foi liberado.
+
+[10015] máx. 67 letras
+O cenário secreto "{1}Grand Mosque{2}" foi liberado.
+
+[10016] máx. 67 letras
+O cenário secreto "{1}Dragon's Lair{2}" foi liberado.
+
+[10017] máx. 67 letras
+O cenário secreto "{1}Esaka{2}" foi liberado.
+
+[10018] máx. 67 letras
+O cenário secreto "{1}NEOGEO Land{2}" foi liberado.
+
+[10019] máx. 67 letras
+O cenário secreto "{1}Infernal Gate{2}" foi liberado.
+
+[10020] máx. 67 letras
+O cenário secreto "{1}Cyber Space{2}" foi liberado.
+
+[10021] máx. 67 letras
+O cenário secreto "{1}Emperor's Court{2}" foi liberado.
+
+[10022] máx. 67 letras
+O cenário secreto "{1}Mizuki{2}" foi liberado.
+
+[10023] máx. 67 letras
+Kyo Kusanagi (Normal)
+Cor E
+foi adicionada.
+
+[10024] máx. 67 letras
+Kyo Kusanagi (Normal)
+Cor F
+foi adicionada.
+
+[10025] máx. 67 letras
+Kyo Kusanagi (Normal)
+Cor G
+foi adicionada.
+
+[10026] máx. 67 letras
+Kyo Kusanagi (Normal)
+Cor H
+foi adicionada.
+
+[10027] máx. 67 letras
+Kyo Kusanagi (Another)
+Cor E
+foi adicionada.
+
+[10028] máx. 67 letras
+Kyo Kusanagi (Another)
+Cor F
+foi adicionada.
+
+[10029] máx. 67 letras
+Kyo Kusanagi (Another)
+Cor G
+foi adicionada.
+
+[10030] máx. 67 letras
+Kyo Kusanagi (Another)
+Cor H
+foi adicionada.
+
+[10031] máx. 67 letras
+Maxima (Normal)
+Cor E
+foi adicionada.
+
+[10032] máx. 67 letras
+Maxima (Normal)
+Cor F
+foi adicionada.
+
+[10033] máx. 67 letras
+Maxima (Normal)
+Cor G
+foi adicionada.
+
+[10034] máx. 67 letras
+Maxima (Normal)
+Cor H
+foi adicionada.
+
+[10035] máx. 67 letras
+Maxima (Another)
+Cor E
+foi adicionada.
+
+[10036] máx. 67 letras
+Maxima (Another)
+Cor F
+foi adicionada.
+
+[10037] máx. 67 letras
+Maxima (Another)
+Cor G
+foi adicionada.
+
+[10038] máx. 67 letras
+Maxima (Another)
+Cor H
+foi adicionada.
+
+[10039] máx. 67 letras
+K' (Normal)
+Cor E
+foi adicionada.
+
+[10040] máx. 67 letras
+K' (Normal)
+Cor F
+foi adicionada.
+
+[10041] máx. 67 letras
+K' (Normal)
+Cor G
+foi adicionada.
+
+[10042] máx. 67 letras
+K' (Normal)
+Cor H
+foi adicionada.
+
+[10043] máx. 67 letras
+K' (Another)
+Cor E
+foi adicionada.
+
+[10044] máx. 67 letras
+K' (Another)
+Cor F
+foi adicionada.
+
+[10045] máx. 67 letras
+K' (Another)
+Cor G
+foi adicionada.
+
+[10046] máx. 67 letras
+K' (Another)
+Cor H
+foi adicionada.
+
+[10047] máx. 67 letras
+Terry Bogard (Normal)
+Cor E
+foi adicionada.
+
+[10048] máx. 67 letras
+Terry Bogard (Normal)
+Cor F
+foi adicionada.
+
+[10049] máx. 67 letras
+Terry Bogard (Normal)
+Cor G
+foi adicionada.
+
+[10050] máx. 67 letras
+Terry Bogard (Normal)
+Cor H
+foi adicionada.
+
+[10051] máx. 67 letras
+Terry Bogard (Another)
+Cor E
+foi adicionada.
+
+[10052] máx. 67 letras
+Terry Bogard (Another)
+Cor F
+foi adicionada.
+
+[10053] máx. 67 letras
+Terry Bogard (Another)
+Cor G
+foi adicionada.
+
+[10054] máx. 67 letras
+Terry Bogard (Another)
+Cor H
+foi adicionada.
+
+[10055] máx. 67 letras
+Ryo Sakazaki (Normal)
+Cor E
+foi adicionada.
+
+[10056] máx. 67 letras
+Ryo Sakazaki (Normal)
+Cor F
+foi adicionada.
+
+[10057] máx. 67 letras
+Ryo Sakazaki (Normal)
+Cor G
+foi adicionada.
+
+[10058] máx. 67 letras
+Ryo Sakazaki (Normal)
+Cor H
+foi adicionada.
+
+[10059] máx. 67 letras
+Ryo Sakazaki (Another)
+Cor E
+foi adicionada.
+
+[10060] máx. 67 letras
+Ryo Sakazaki (Another)
+Cor F
+foi adicionada.
+
+[10061] máx. 67 letras
+Ryo Sakazaki (Another)
+Cor G
+foi adicionada.
+
+[10062] máx. 67 letras
+Ryo Sakazaki (Another)
+Cor H
+foi adicionada.
+
+[10063] máx. 67 letras
+Ralf Jones (Normal)
+Cor E
+foi adicionada.
+
+[10064] máx. 67 letras
+Ralf Jones (Normal)
+Cor F
+foi adicionada.
+
+[10065] máx. 67 letras
+Ralf Jones (Normal)
+Cor G
+foi adicionada.
+
+[10066] máx. 67 letras
+Ralf Jones (Normal)
+Cor H
+foi adicionada.
+
+[10067] máx. 67 letras
+Ralf Jones (Another)
+Cor E
+foi adicionada.
+
+[10068] máx. 67 letras
+Ralf Jones (Another)
+Cor F
+foi adicionada.
+
+[10069] máx. 67 letras
+Ralf Jones (Another)
+Cor G
+foi adicionada.
+
+[10070] máx. 67 letras
+Ralf Jones (Another)
+Cor H
+foi adicionada.
+
+[10071] máx. 67 letras
+Clark Still (Normal)
+Cor E
+foi adicionada.
+
+[10072] máx. 67 letras
+Clark Still (Normal)
+Cor F
+foi adicionada.
+
+[10073] máx. 67 letras
+Clark Still (Normal)
+Cor G
+foi adicionada.
+
+[10074] máx. 67 letras
+Clark Still (Normal)
+Cor H
+foi adicionada.
+
+[10075] máx. 67 letras
+Clark Still (Another)
+Cor E
+foi adicionada.
+
+[10076] máx. 67 letras
+Clark Still (Another)
+Cor F
+foi adicionada.
+
+[10077] máx. 67 letras
+Clark Still (Another)
+Cor G
+foi adicionada.
+
+[10078] máx. 67 letras
+Clark Still (Another)
+Cor H
+foi adicionada.
+
+[10079] máx. 67 letras
+Chae Lim (Normal)
+Cor E
+foi adicionada.
+
+[10080] máx. 67 letras
+Chae Lim (Normal)
+Cor F
+foi adicionada.
+
+[10081] máx. 67 letras
+Chae Lim (Normal)
+Cor G
+foi adicionada.
+
+[10082] máx. 67 letras
+Chae Lim (Normal)
+Cor H
+foi adicionada.
+
+[10083] máx. 67 letras
+Chae Lim (Another)
+Cor E
+foi adicionada.
+
+[10084] máx. 67 letras
+Chae Lim (Another)
+Cor F
+foi adicionada.
+
+[10085] máx. 67 letras
+Chae Lim (Another)
+Cor G
+foi adicionada.
+
+[10086] máx. 67 letras
+Chae Lim (Another)
+Cor H
+foi adicionada.
+
+[10087] máx. 67 letras
+Mai Shiranui (Normal)
+Cor E
+foi adicionada.
+
+[10088] máx. 67 letras
+Mai Shiranui (Normal)
+Cor F
+foi adicionada.
+
+[10089] máx. 67 letras
+Mai Shiranui (Normal)
+Cor G
+foi adicionada.
+
+[10090] máx. 67 letras
+Mai Shiranui (Normal)
+Cor H
+foi adicionada.
+
+[10091] máx. 67 letras
+Mai Shiranui (Another)
+Cor E
+foi adicionada.
+
+[10092] máx. 67 letras
+Mai Shiranui (Another)
+Cor F
+foi adicionada.
+
+[10093] máx. 67 letras
+Mai Shiranui (Another)
+Cor G
+foi adicionada.
+
+[10094] máx. 67 letras
+Mai Shiranui (Another)
+Cor H
+foi adicionada.
+
+[10095] máx. 67 letras
+Athena Asamiya (Normal)
+Cor E
+foi adicionada.
+
+[10096] máx. 67 letras
+Athena Asamiya (Normal)
+Cor F
+foi adicionada.
+
+[10097] máx. 67 letras
+Athena Asamiya (Normal)
+Cor G
+foi adicionada.
+
+[10098] máx. 67 letras
+Athena Asamiya (Normal)
+Cor H
+foi adicionada.
+
+[10099] máx. 67 letras
+Athena Asamiya (Another)
+Cor E
+foi adicionada.
+
+[10100] máx. 67 letras
+Athena Asamiya (Another)
+Cor F
+foi adicionada.
+
+[10101] máx. 67 letras
+Athena Asamiya (Another)
+Cor G
+foi adicionada.
+
+[10102] máx. 67 letras
+Athena Asamiya (Another)
+Cor H
+foi adicionada.
+
+[10103] máx. 67 letras
+Yuri Sakazaki (Normal)
+Cor E
+foi adicionada.
+
+[10104] máx. 67 letras
+Yuri Sakazaki (Normal)
+Cor F
+foi adicionada.
+
+[10105] máx. 67 letras
+Yuri Sakazaki (Normal)
+Cor G
+foi adicionada.
+
+[10106] máx. 67 letras
+Yuri Sakazaki (Normal)
+Cor H
+foi adicionada.
+
+[10107] máx. 67 letras
+Yuri Sakazaki (Another)
+Cor E
+foi adicionada.
+
+[10108] máx. 67 letras
+Yuri Sakazaki (Another)
+Cor F
+foi adicionada.
+
+[10109] máx. 67 letras
+Yuri Sakazaki (Another)
+Cor G
+foi adicionada.
+
+[10110] máx. 67 letras
+Yuri Sakazaki (Another)
+Cor H
+foi adicionada.
+
+[10111] máx. 67 letras
+Iori Yagami (Normal)
+Cor E
+foi adicionada.
+
+[10112] máx. 67 letras
+Iori Yagami (Normal)
+Cor F
+foi adicionada.
+
+[10113] máx. 67 letras
+Iori Yagami (Normal)
+Cor G
+foi adicionada.
+
+[10114] máx. 67 letras
+Iori Yagami (Normal)
+Cor H
+foi adicionada.
+
+[10115] máx. 67 letras
+Iori Yagami (Another)
+Cor E
+foi adicionada.
+
+[10116] máx. 67 letras
+Iori Yagami (Another)
+Cor F
+foi adicionada.
+
+[10117] máx. 67 letras
+Iori Yagami (Another)
+Cor G
+foi adicionada.
+
+[10118] máx. 67 letras
+Iori Yagami (Another)
+Cor H
+foi adicionada.
+
+[10119] máx. 67 letras
+Seth (Normal)
+Cor E
+foi adicionada.
+
+[10120] máx. 67 letras
+Seth (Normal)
+Cor F
+foi adicionada.
+
+[10121] máx. 67 letras
+Seth (Normal)
+Cor G
+foi adicionada.
+
+[10122] máx. 67 letras
+Seth (Normal)
+Cor H
+foi adicionada.
+
+[10123] máx. 67 letras
+Seth (Another)
+Cor E
+foi adicionada.
+
+[10124] máx. 67 letras
+Seth (Another)
+Cor F
+foi adicionada.
+
+[10125] máx. 67 letras
+Seth (Another)
+Cor G
+foi adicionada.
+
+[10126] máx. 67 letras
+Seth (Another)
+Cor H
+foi adicionada.
+
+[10127] máx. 67 letras
+Rock Howard (Normal)
+Cor E
+foi adicionada.
+
+[10128] máx. 67 letras
+Rock Howard (Normal)
+Cor F
+foi adicionada.
+
+[10129] máx. 67 letras
+Rock Howard (Normal)
+Cor G
+foi adicionada.
+
+[10130] máx. 67 letras
+Rock Howard (Normal)
+Cor H
+foi adicionada.
+
+[10131] máx. 67 letras
+Rock Howard (Another)
+Cor E
+foi adicionada.
+
+[10132] máx. 67 letras
+Rock Howard (Another)
+Cor F
+foi adicionada.
+
+[10133] máx. 67 letras
+Rock Howard (Another)
+Cor G
+foi adicionada.
+
+[10134] máx. 67 letras
+Rock Howard (Another)
+Cor H
+foi adicionada.
+
+[10135] máx. 67 letras
+Leona (Normal)
+Cor E
+foi adicionada.
+
+[10136] máx. 67 letras
+Leona (Normal)
+Cor F
+foi adicionada.
+
+[10137] máx. 67 letras
+Leona (Normal)
+Cor G
+foi adicionada.
+
+[10138] máx. 67 letras
+Leona (Normal)
+Cor H
+foi adicionada.
+
+[10139] máx. 67 letras
+Leona (Another)
+Cor E
+foi adicionada.
+
+[10140] máx. 67 letras
+Leona (Another)
+Cor F
+foi adicionada.
+
+[10141] máx. 67 letras
+Leona (Another)
+Cor G
+foi adicionada.
+
+[10142] máx. 67 letras
+Leona (Another)
+Cor H
+foi adicionada.
+
+[10143] máx. 67 letras
+Alba Meira (Normal)
+Cor E
+foi adicionada.
+
+[10144] máx. 67 letras
+Alba Meira (Normal)
+Cor F
+foi adicionada.
+
+[10145] máx. 67 letras
+Alba Meira (Normal)
+Cor G
+foi adicionada.
+
+[10146] máx. 67 letras
+Alba Meira (Normal)
+Cor H
+foi adicionada.
+
+[10147] máx. 67 letras
+Alba Meira (Another)
+Cor E
+foi adicionada.
+
+[10148] máx. 67 letras
+Alba Meira (Another)
+Cor F
+foi adicionada.
+
+[10149] máx. 67 letras
+Alba Meira (Another)
+Cor G
+foi adicionada.
+
+[10150] máx. 67 letras
+Alba Meira (Another)
+Cor H
+foi adicionada.
+
+[10151] máx. 67 letras
+Soiree Meira (Normal)
+Cor E
+foi adicionada.
+
+[10152] máx. 67 letras
+Soiree Meira (Normal)
+Cor F
+foi adicionada.
+
+[10153] máx. 67 letras
+Soiree Meira (Normal)
+Cor G
+foi adicionada.
+
+[10154] máx. 67 letras
+Soiree Meira (Normal)
+Cor H
+foi adicionada.
+
+[10155] máx. 67 letras
+Soiree Meira (Another)
+Cor E
+foi adicionada.
+
+[10156] máx. 67 letras
+Soiree Meira (Another)
+Cor F
+foi adicionada.
+
+[10157] máx. 67 letras
+Soiree Meira (Another)
+Cor G
+foi adicionada.
+
+[10158] máx. 67 letras
+Soiree Meira (Another)
+Cor H
+foi adicionada.
+
+[10159] máx. 67 letras
+Lien Neville (Normal)
+Cor E
+foi adicionada.
+
+[10160] máx. 67 letras
+Lien Neville (Normal)
+Cor F
+foi adicionada.
+
+[10161] máx. 67 letras
+Lien Neville (Normal)
+Cor G
+foi adicionada.
+
+[10162] máx. 67 letras
+Lien Neville (Normal)
+Cor H
+foi adicionada.
+
+[10163] máx. 67 letras
+Lien Neville (Another)
+Cor E
+foi adicionada.
+
+[10164] máx. 67 letras
+Lien Neville (Another)
+Cor F
+foi adicionada.
+
+[10165] máx. 67 letras
+Lien Neville (Another)
+Cor G
+foi adicionada.
+
+[10166] máx. 67 letras
+Lien Neville (Another)
+Cor H
+foi adicionada.
+
+[10167] máx. 67 letras
+Mignon Beart (Normal)
+Cor E
+foi adicionada.
+
+[10168] máx. 67 letras
+Mignon Beart (Normal)
+Cor F
+foi adicionada.
+
+[10169] máx. 67 letras
+Mignon Beart (Normal)
+Cor G
+foi adicionada.
+
+[10170] máx. 67 letras
+Mignon Beart (Normal)
+Cor H
+foi adicionada.
+
+[10171] máx. 67 letras
+Mignon Beart (Another)
+Cor E
+foi adicionada.
+
+[10172] máx. 67 letras
+Mignon Beart (Another)
+Cor F
+foi adicionada.
+
+[10173] máx. 67 letras
+Mignon Beart (Another)
+Cor G
+foi adicionada.
+
+[10174] máx. 67 letras
+Mignon Beart (Another)
+Cor H
+foi adicionada.
+
+[10175] máx. 67 letras
+Duke (Normal)
+Cor E
+foi adicionada.
+
+[10176] máx. 67 letras
+Duke (Normal)
+Cor F
+foi adicionada.
+
+[10177] máx. 67 letras
+Duke (Normal)
+Cor G
+foi adicionada.
+
+[10178] máx. 67 letras
+Duke (Normal)
+Cor H
+foi adicionada.
+
+[10179] máx. 67 letras
+Duke (Another)
+Cor E
+foi adicionada.
+
+[10180] máx. 67 letras
+Duke (Another)
+Cor F
+foi adicionada.
+
+[10181] máx. 67 letras
+Duke (Another)
+Cor G
+foi adicionada.
+
+[10182] máx. 67 letras
+Duke (Another)
+Cor H
+foi adicionada.
+
+[10183] máx. 67 letras
+Kula Diamond (Normal)
+Cor E
+foi adicionada.
+
+[10184] máx. 67 letras
+Kula Diamond (Normal)
+Cor F
+foi adicionada.
+
+[10185] máx. 67 letras
+Kula Diamond (Normal)
+Cor G
+foi adicionada.
+
+[10186] máx. 67 letras
+Kula Diamond (Normal)
+Cor H
+foi adicionada.
+
+[10187] máx. 67 letras
+Kula Diamond (Another)
+Cor E
+foi adicionada.
+
+[10188] máx. 67 letras
+Kula Diamond (Another)
+Cor F
+foi adicionada.
+
+[10189] máx. 67 letras
+Kula Diamond (Another)
+Cor G
+foi adicionada.
+
+[10190] máx. 67 letras
+Kula Diamond (Another)
+Cor H
+foi adicionada.
+
+[10191] máx. 67 letras
+Billy Kane (Normal)
+Cor E
+foi adicionada.
+
+[10192] máx. 67 letras
+Billy Kane (Normal)
+Cor F
+foi adicionada.
+
+[10193] máx. 67 letras
+Billy Kane (Normal)
+Cor G
+foi adicionada.
+
+[10194] máx. 67 letras
+Billy Kane (Normal)
+Cor H
+foi adicionada.
+
+[10195] máx. 67 letras
+Billy Kane (Another)
+Cor E
+foi adicionada.
+
+[10196] máx. 67 letras
+Billy Kane (Another)
+Cor F
+foi adicionada.
+
+[10197] máx. 67 letras
+Billy Kane (Another)
+Cor G
+foi adicionada.
+
+[10198] máx. 67 letras
+Billy Kane (Another)
+Cor H
+foi adicionada.
+
+[10199] máx. 67 letras
+Nagase (Normal)
+Cor E
+foi adicionada.
+
+[10200] máx. 67 letras
+Nagase (Normal)
+Cor F
+foi adicionada.
+
+[10201] máx. 67 letras
+Nagase (Normal)
+Cor G
+foi adicionada.
+
+[10202] máx. 67 letras
+Nagase (Normal)
+Cor H
+foi adicionada.
+
+[10203] máx. 67 letras
+Nagase (Another)
+Cor E
+foi adicionada.
+
+[10204] máx. 67 letras
+Nagase (Another)
+Cor F
+foi adicionada.
+
+[10205] máx. 67 letras
+Nagase (Another)
+Cor G
+foi adicionada.
+
+[10206] máx. 67 letras
+Nagase (Another)
+Cor H
+foi adicionada.
+
+[10207] máx. 67 letras
+Luise Meyrink (Normal)
+Cor E
+foi adicionada.
+
+[10208] máx. 67 letras
+Luise Meyrink (Normal)
+Cor F
+foi adicionada.
+
+[10209] máx. 67 letras
+Luise Meyrink (Normal)
+Cor G
+foi adicionada.
+
+[10210] máx. 67 letras
+Luise Meyrink (Normal)
+Cor H
+foi adicionada.
+
+[10211] máx. 67 letras
+Luise Meyrink (Another)
+Cor E
+foi adicionada.
+
+[10212] máx. 67 letras
+Luise Meyrink (Another)
+Cor F
+foi adicionada.
+
+[10213] máx. 67 letras
+Luise Meyrink (Another)
+Cor G
+foi adicionada.
+
+[10214] máx. 67 letras
+Luise Meyrink (Another)
+Cor H
+foi adicionada.
+
+[10215] máx. 67 letras
+Jivatma (Normal)
+Cor E
+foi adicionada.
+
+[10216] máx. 67 letras
+Jivatma (Normal)
+Cor F
+foi adicionada.
+
+[10217] máx. 67 letras
+Jivatma (Normal)
+Cor G
+foi adicionada.
+
+[10218] máx. 67 letras
+Jivatma (Normal)
+Cor H
+foi adicionada.
+
+[10219] máx. 67 letras
+Jivatma (Another)
+Cor E
+foi adicionada.
+
+[10220] máx. 67 letras
+Jivatma (Another)
+Cor F
+foi adicionada.
+
+[10221] máx. 67 letras
+Jivatma (Another)
+Cor G
+foi adicionada.
+
+[10222] máx. 67 letras
+Jivatma (Another)
+Cor H
+foi adicionada.
+
+[10223] máx. 67 letras
+Kim (Normal)
+Cor E
+foi adicionada.
+
+[10224] máx. 67 letras
+Kim (Normal)
+Cor F
+foi adicionada.
+
+[10225] máx. 67 letras
+Kim (Normal)
+Cor G
+foi adicionada.
+
+[10226] máx. 67 letras
+Kim (Normal)
+Cor H
+foi adicionada.
+
+[10227] máx. 67 letras
+Kim (Another)
+Cor E
+foi adicionada.
+
+[10228] máx. 67 letras
+Kim (Another)
+Cor F
+foi adicionada.
+
+[10229] máx. 67 letras
+Kim (Another)
+Cor G
+foi adicionada.
+
+[10230] máx. 67 letras
+Kim (Another)
+Cor H
+foi adicionada.
+
+[10231] máx. 67 letras
+Hanzo Hattori (Normal)
+Cor E
+foi adicionada.
+
+[10232] máx. 67 letras
+Hanzo Hattori (Normal)
+Cor F
+foi adicionada.
+
+[10233] máx. 67 letras
+Hanzo Hattori (Normal)
+Cor G
+foi adicionada.
+
+[10234] máx. 67 letras
+Hanzo Hattori (Normal)
+Cor H
+foi adicionada.
+
+[10235] máx. 67 letras
+Hanzo Hattori (Another)
+Cor E
+foi adicionada.
+
+[10236] máx. 67 letras
+Hanzo Hattori (Another)
+Cor F
+foi adicionada.
+
+[10237] máx. 67 letras
+Hanzo Hattori (Another)
+Cor G
+foi adicionada.
+
+[10238] máx. 67 letras
+Hanzo Hattori (Another)
+Cor H
+foi adicionada.
+
+[10239] máx. 67 letras
+Lilly Kane (Normal)
+Cor E
+foi adicionada.
+
+[10240] máx. 67 letras
+Lilly Kane (Normal)
+Cor F
+foi adicionada.
+
+[10241] máx. 67 letras
+Lilly Kane (Normal)
+Cor G
+foi adicionada.
+
+[10242] máx. 67 letras
+Lilly Kane (Normal)
+Cor H
+foi adicionada.
+
+[10243] máx. 67 letras
+Lilly Kane (Another)
+Cor E
+foi adicionada.
+
+[10244] máx. 67 letras
+Lilly Kane (Another)
+Cor F
+foi adicionada.
+
+[10245] máx. 67 letras
+Lilly Kane (Another)
+Cor G
+foi adicionada.
+
+[10246] máx. 67 letras
+Lilly Kane (Another)
+Cor H
+foi adicionada.
+
+[10247] máx. 67 letras
+Richard Myer (Normal)
+Cor E
+foi adicionada.
+
+[10248] máx. 67 letras
+Richard Myer (Normal)
+Cor F
+foi adicionada.
+
+[10249] máx. 67 letras
+Richard Myer (Normal)
+Cor G
+foi adicionada.
+
+[10250] máx. 67 letras
+Richard Myer (Normal)
+Cor H
+foi adicionada.
+
+[10251] máx. 67 letras
+Richard Myer (Another)
+Cor E
+foi adicionada.
+
+[10252] máx. 67 letras
+Richard Myer (Another)
+Cor F
+foi adicionada.
+
+[10253] máx. 67 letras
+Richard Myer (Another)
+Cor G
+foi adicionada.
+
+[10254] máx. 67 letras
+Richard Myer (Another)
+Cor H
+foi adicionada.
+
+[10255] máx. 67 letras
+Nightmare Geese (Normal)
+Cor E
+foi adicionada.
+
+[10256] máx. 67 letras
+Nightmare Geese (Normal)
+Cor F
+foi adicionada.
+
+[10257] máx. 67 letras
+Nightmare Geese (Normal)
+Cor G
+foi adicionada.
+
+[10258] máx. 67 letras
+Nightmare Geese (Normal)
+Cor H
+foi adicionada.
+
+[10259] máx. 67 letras
+Nightmare Geese (Another)
+Cor E
+foi adicionada.
+
+[10260] máx. 67 letras
+Nightmare Geese (Another)
+Cor F
+foi adicionada.
+
+[10261] máx. 67 letras
+Nightmare Geese (Another)
+Cor G
+foi adicionada.
+
+[10262] máx. 67 letras
+Nightmare Geese (Another)
+Cor H
+foi adicionada.
+
+[10263] máx. 67 letras
+Ninon Beart (Normal)
+Cor E
+foi adicionada.
+
+[10264] máx. 67 letras
+Ninon Beart (Normal)
+Cor F
+foi adicionada.
+
+[10265] máx. 67 letras
+Ninon Beart (Normal)
+Cor G
+foi adicionada.
+
+[10266] máx. 67 letras
+Ninon Beart (Normal)
+Cor H
+foi adicionada.
+
+[10267] máx. 67 letras
+Ninon Beart (Another)
+Cor E
+foi adicionada.
+
+[10268] máx. 67 letras
+Ninon Beart (Another)
+Cor F
+foi adicionada.
+
+[10269] máx. 67 letras
+Ninon Beart (Another)
+Cor G
+foi adicionada.
+
+[10270] máx. 67 letras
+Ninon Beart (Another)
+Cor H
+foi adicionada.
+
+[10271] máx. 67 letras
+Fio (Normal)
+Cor E
+foi adicionada.
+
+[10272] máx. 67 letras
+Fio (Normal)
+Cor F
+foi adicionada.
+
+[10273] máx. 67 letras
+Fio (Normal)
+Cor G
+foi adicionada.
+
+[10274] máx. 67 letras
+Fio (Normal)
+Cor H
+foi adicionada.
+
+[10275] máx. 67 letras
+Fio (Another)
+Cor E
+foi adicionada.
+
+[10276] máx. 67 letras
+Fio (Another)
+Cor F
+foi adicionada.
+
+[10277] máx. 67 letras
+Fio (Another)
+Cor G
+foi adicionada.
+
+[10278] máx. 67 letras
+Fio (Another)
+Cor H
+foi adicionada.
+
+[10279] máx. 67 letras
+B. Jenet (Normal)
+Cor E
+foi adicionada.
+
+[10280] máx. 67 letras
+B. Jenet (Normal)
+Cor F
+foi adicionada.
+
+[10281] máx. 67 letras
+B. Jenet (Normal)
+Cor G
+foi adicionada.
+
+[10282] máx. 67 letras
+B. Jenet (Normal)
+Cor H
+foi adicionada.
+
+[10283] máx. 67 letras
+B. Jenet (Another)
+Cor E
+foi adicionada.
+
+[10284] máx. 67 letras
+B. Jenet (Another)
+Cor F
+foi adicionada.
+
+[10285] máx. 67 letras
+B. Jenet (Another)
+Cor G
+foi adicionada.
+
+[10286] máx. 67 letras
+B. Jenet (Another)
+Cor H
+foi adicionada.
+
+[10287] máx. 67 letras
+Wild Wolf (Normal)
+Cor E
+foi adicionada.
+
+[10288] máx. 67 letras
+Wild Wolf (Normal)
+Cor F
+foi adicionada.
+
+[10289] máx. 67 letras
+Wild Wolf (Normal)
+Cor G
+foi adicionada.
+
+[10290] máx. 67 letras
+Wild Wolf (Normal)
+Cor H
+foi adicionada.
+
+[10291] máx. 67 letras
+Wild Wolf (Another)
+Cor E
+foi adicionada.
+
+[10292] máx. 67 letras
+Wild Wolf (Another)
+Cor F
+foi adicionada.
+
+[10293] máx. 67 letras
+Wild Wolf (Another)
+Cor G
+foi adicionada.
+
+[10294] máx. 67 letras
+Wild Wolf (Another)
+Cor H
+foi adicionada.
+
+[10295] máx. 67 letras
+Kyo Kusanagi Classic (Normal)
+Cor E
+foi adicionada.
+
+[10296] máx. 67 letras
+Kyo Kusanagi Classic (Normal)
+Cor F
+foi adicionada.
+
+[10297] máx. 67 letras
+Kyo Kusanagi Classic (Normal)
+Cor G
+foi adicionada.
+
+[10298] máx. 67 letras
+Kyo Kusanagi Classic (Normal)
+Cor H
+foi adicionada.
+
+[10299] máx. 67 letras
+Kyo Kusanagi Classic (Another)
+Cor E
+foi adicionada.
+
+[10300] máx. 67 letras
+Kyo Kusanagi Classic (Another)
+Cor F
+foi adicionada.
+
+[10301] máx. 67 letras
+Kyo Kusanagi Classic (Another)
+Cor G
+foi adicionada.
+
+[10302] máx. 67 letras
+Kyo Kusanagi Classic (Another)
+Cor H
+foi adicionada.
+
+[10303] máx. 67 letras
+Mr. Karate (Normal)
+Cor E
+foi adicionada.
+
+[10304] máx. 67 letras
+Mr. Karate (Normal)
+Cor F
+foi adicionada.
+
+[10305] máx. 67 letras
+Mr. Karate (Normal)
+Cor G
+foi adicionada.
+
+[10306] máx. 67 letras
+Mr. Karate (Normal)
+Cor H
+foi adicionada.
+
+[10307] máx. 67 letras
+Mr. Karate (Another)
+Cor E
+foi adicionada.
+
+[10308] máx. 67 letras
+Mr. Karate (Another)
+Cor F
+foi adicionada.
+
+[10309] máx. 67 letras
+Mr. Karate (Another)
+Cor G
+foi adicionada.
+
+[10310] máx. 67 letras
+Mr. Karate (Another)
+Cor H
+foi adicionada.
+
+[10311] máx. 67 letras
+Armor Ralf (Normal)
+Cor E
+foi adicionada.
+
+[10312] máx. 67 letras
+Armor Ralf (Normal)
+Cor F
+foi adicionada.
+
+[10313] máx. 67 letras
+Armor Ralf (Normal)
+Cor G
+foi adicionada.
+
+[10314] máx. 67 letras
+Armor Ralf (Normal)
+Cor H
+foi adicionada.
+
+[10315] máx. 67 letras
+Armor Ralf (Another)
+Cor E
+foi adicionada.
+
+[10316] máx. 67 letras
+Armor Ralf (Another)
+Cor F
+foi adicionada.
+
+[10317] máx. 67 letras
+Armor Ralf (Another)
+Cor G
+foi adicionada.
+
+[10318] máx. 67 letras
+Armor Ralf (Another)
+Cor H
+foi adicionada.
+
+[10319] máx. 67 letras
+Hyena (Normal)
+Cor E
+foi adicionada.
+
+[10320] máx. 67 letras
+Hyena (Normal)
+Cor F
+foi adicionada.
+
+[10321] máx. 67 letras
+Hyena (Normal)
+Cor G
+foi adicionada.
+
+[10322] máx. 67 letras
+Hyena (Normal)
+Cor H
+foi adicionada.
+
+[10323] máx. 67 letras
+Hyena (Another)
+Cor E
+foi adicionada.
+
+[10324] máx. 67 letras
+Hyena (Another)
+Cor F
+foi adicionada.
+
+[10325] máx. 67 letras
+Hyena (Another)
+Cor G
+foi adicionada.
+
+[10326] máx. 67 letras
+Hyena (Another)
+Cor H
+foi adicionada.
+
+[10327] máx. 67 letras
+Kyo Kusanagi
+Perfil{1} liberado.
+
+[10328] máx. 67 letras
+Maxima
+Perfil{1} liberado.
+
+[10329] máx. 67 letras
+K'
+Perfil{1} liberado.
+
+[10330] máx. 67 letras
+Terry Bogard
+Perfil{1} liberado.
+
+[10331] máx. 67 letras
+Ryo Sakazaki
+Perfil{1} liberado.
+
+[10332] máx. 67 letras
+Ralf Jones
+Perfil{1} liberado.
+
+[10333] máx. 67 letras
+Clark Still
+Perfil{1} liberado.
+
+[10334] máx. 67 letras
+Chae Lim
+Perfil{1} liberado.
+
+[10335] máx. 67 letras
+Mai Shiranui
+Perfil{1} liberado.
+
+[10336] máx. 67 letras
+Athena Asamiya
+Perfil{1} liberado.
+
+[10337] máx. 67 letras
+Yuri Sakazaki
+Perfil{1} liberado.
+
+[10338] máx. 67 letras
+Iori Yagami
+Perfil{1} liberado.
+
+[10339] máx. 67 letras
+Seth
+Perfil{1} liberado.
+
+[10340] máx. 67 letras
+Rock Howard
+Perfil{1} liberado.
+
+[10341] máx. 67 letras
+Leona
+Perfil{1} liberado.
+
+[10342] máx. 67 letras
+Alba Meira
+Perfil{1} liberado.
+
+[10343] máx. 67 letras
+Soiree Meira
+Perfil{1} liberado.
+
+[10344] máx. 67 letras
+Lien Neville
+Perfil{1} liberado.
+
+[10345] máx. 67 letras
+Mignon Beart
+Perfil{1} liberado.
+
+[10346] máx. 67 letras
+Duke
+Perfil{1} liberado.
+
+[10347] máx. 67 letras
+Kula Diamond
+Perfil{1} liberado.
+
+[10348] máx. 67 letras
+Billy Kane
+Perfil{1} liberado.
+
+[10349] máx. 67 letras
+Nagase
+Perfil{1} liberado.
+
+[10350] máx. 67 letras
+Luise Meylink
+Perfil{1} liberado.
+
+[10351] máx. 67 letras
+Jivatma
+Perfil{1} liberado.
+
+[10352] máx. 67 letras
+Kim
+Perfil{1} liberado.
+
+[10353] máx. 67 letras
+Hanzo Hattori
+Perfil{1} liberado.
+
+[10354] máx. 67 letras
+Lilly Kane
+Perfil{1} liberado.
+
+[10355] máx. 67 letras
+Richard Myer
+Perfil{1} liberado.
+
+[10356] máx. 67 letras
+Nightmare Geese
+Perfil{1} liberado.
+
+[10357] máx. 67 letras
+Ninon Beart
+Perfil{1} liberado.
+
+[10358] máx. 67 letras
+Fio
+Perfil{1} liberado.
+
+[10359] máx. 67 letras
+B. Jenet
+Perfil{1} liberado.
+
+[10360] máx. 67 letras
+Wild Wolf
+Perfil{1} liberado.
+
+[10361] máx. 67 letras
+Kyo Kusanagi CLASSIC
+Perfil{1} liberado.
+
+[10362] máx. 67 letras
+Mr. Karate
+Perfil{1} liberado.
+
+[10363] máx. 67 letras
+Armor Ralf
+Perfil{1} liberado.
+
+[10364] máx. 67 letras
+Hyena
+Perfil{1} liberado.
+
+[10365] máx. 67 letras
+Agora você pode jogar
+MISSÕES FÁCEIS Nível 2.
+
+[10366] máx. 67 letras
+Agora você pode jogar
+MISSÕES FÁCEIS Nível 3.
+
+[10367] máx. 67 letras
+Agora você pode jogar
+MISSÕES FÁCEIS Nível 4.
+
+[10368] máx. 67 letras
+Agora você pode jogar
+MISSÕES FÁCEIS Nível 5.
+
+[10369] máx. 67 letras
+Agora você pode jogar
+MISSÕES FÁCEIS Nível 6.
+
+[10370] máx. 67 letras
+Agora você pode jogar
+MISSÕES FÁCEIS Nível 7.
+
+[10371] máx. 67 letras
+Agora você pode jogar
+MISSÕES FÁCEIS Nível 8.
+
+[10372] máx. 67 letras
+Agora você pode jogar
+MISSÕES FÁCEIS Nível 9.
+
+[10373] máx. 67 letras
+Agora você pode jogar
+MISSÕES FÁCEIS Nível 10.
+
+[10374] máx. 67 letras
+MISSÕES DIFÍCEIS{1} liberadas.
+
+[10375] máx. 67 letras
+Agora você pode jogar
+MISSÕES DIFÍCEIS Nível 2.
+
+[10376] máx. 67 letras
+Agora você pode jogar
+MISSÕES DIFÍCEIS Nível 3.
+
+[10377] máx. 67 letras
+Agora você pode jogar
+MISSÕES DIFÍCEIS Nível 4.
+
+[10378] máx. 67 letras
+Agora você pode jogar
+MISSÕES DIFÍCEIS Nível 5.
+
+[10379] máx. 67 letras
+Agora você pode jogar
+MISSÕES DIFÍCEIS Nível 6.
+
+[10380] máx. 67 letras
+Agora você pode jogar
+MISSÕES DIFÍCEIS Nível 7.
+
+[10381] máx. 67 letras
+Agora você pode jogar
+MISSÕES DIFÍCEIS Nível 8.
+
+[10382] máx. 67 letras
+Agora você pode jogar
+MISSÕES DIFÍCEIS Nível 9.
+
+[10383] máx. 67 letras
+Agora você pode jogar
+MISSÕES DIFÍCEIS Nível 10.
+
+[10384] máx. 67 letras
+"{1}Talons of Darkness Manicure{2}" entrou no TESTE DE SOM.
+
+[10385] máx. 67 letras
+"{1}Looks Like Chinese!{2}" entrou no TESTE DE SOM.
+
+[10386] máx. 67 letras
+"{1}Recollection-On Signal{2}" entrou no TESTE DE SOM.
+
+[10387] máx. 67 letras
+"{1}Enhanced Category X{2}" entrou no TESTE DE SOM.
+
+[10388] máx. 67 letras
+"{1}Requiem{2}" entrou no TESTE DE SOM.
+
+[10389] máx. 67 letras
+"{1}Messiah of Malice{2}" entrou no TESTE DE SOM.
+
+[10390] máx. 67 letras
+"{1}It Happened in Suita...{2}" entrou no TESTE DE SOM.
+
+[10391] máx. 67 letras
+"{1}One More Kiss, Geese{2}" entrou no TESTE DE SOM.
+
+[10392] máx. 67 letras
+Todas as músicas secretas dos personagens
+entraram no TESTE DE SOM.
+
+[10393] máx. 67 letras
+"{1}Cedar Cicada Sellout{2}" entrou no TESTE DE SOM.
+
+
+;;;;;;;; Ajuda do menu principal, opções e seleção ;;;;;;;;
+[10394] máx. 67 letras
+Jogue as lutas do modo História.
+
+[10395] máx. 67 letras
+Veja os perfis dos personagens.
+
+[10396] máx. 67 letras
+Treine os comandos básicos e os combos.
+
+[10397] máx. 67 letras
+Fecha o jogo.
+
+[10398] máx. 67 letras
+Muda as configurações gráficas.
+
+[10399] máx. 67 letras
+Jogue as Missões e o modo Sobrevivência.
+
+[10400] máx. 67 letras
+Muda as configurações do jogo.
+
+[10401] máx. 67 letras
+Lute contra outro jogador ou contra a CPU.
+
+[10402] máx. 67 letras
+Encare várias missões.
+
+[10403] máx. 67 letras
+Encare missões de alta dificuldade.
+
+[10404] máx. 67 letras
+Encare lutas contra o relógio.
+
+[10405] máx. 67 letras
+Encare as lutas de Sobrevivência.
+
+[10406] máx. 67 letras
+Encare a Missão Extra.
+
+[10407] máx. 67 letras
+Muda a dificuldade e as regras do jogo.
+
+[10408] máx. 67 letras
+Muda as configurações de som.
+
+[10409] máx. 67 letras
+Muda as configurações dos controles.
+
+[10410] máx. 67 letras
+Mostra os seus recordes.
+
+[10411] máx. 67 letras
+Salva ou carrega os seus dados.
+
+[10412] máx. 67 letras
+Dificuldade da CPU: "{1}INICIANTE{2}".
+
+[10413] máx. 67 letras
+Dificuldade da CPU: "{1}FÁCIL{2}".
+
+[10414] máx. 67 letras
+Dificuldade da CPU: "{1}NORMAL{2}".
+
+[10415] máx. 67 letras
+Dificuldade da CPU: "{1}DIFÍCIL{2}".
+
+[10416] máx. 67 letras
+Dificuldade da CPU: "{1}EXPERT{2}".
+
+[10417] máx. 67 letras
+Dificuldade da CPU: "{1}MANÍACO{2}".
+
+[10418] máx. 67 letras
+Lutas de {1}1{2} round(s). (Só no modo Versus.)
+
+[10419] máx. 67 letras
+Lutas de {1}3{2} round(s). (Só no modo Versus.)
+
+[10420] máx. 67 letras
+Lutas de {1}5{2} round(s). (Só no modo Versus.)
+
+[10421] máx. 67 letras
+Limite de tempo: "{1}30 segundos{2}". (Só no modo Versus.)
+
+[10422] máx. 67 letras
+Limite de tempo: "{1}60 segundos{2}". (Só no modo Versus.)
+
+[10423] máx. 67 letras
+Limite de tempo: "{1}99 segundos{2}". (Só no modo Versus.)
+
+[10424] máx. 67 letras
+Limite de tempo: "{1}sem limite{2}". (Só no modo Versus.)
+
+[10425] máx. 67 letras
+Barra de Poder: "{1}NORMAL{2}". (Só no modo Versus.)
+
+[10426] máx. 67 letras
+Barra de Poder: "{1}COMEÇA NO MAX{2}". (Só no modo Versus.)
+
+[10427] máx. 67 letras
+Barra de Poder: "{1}9 BARRAS{2}". (Só no modo Versus.)
+
+[10428] máx. 67 letras
+Barra de Poder: "{1}SEMPRE NO MAX{2}". (Só no modo Versus.)
+
+[10429] máx. 67 letras
+Defesa do jogador 1: "{1}50%{2}". (Só no modo Versus.)
+
+[10430] máx. 67 letras
+Defesa do jogador 1: "{1}70%{2}". (Só no modo Versus.)
+
+[10431] máx. 67 letras
+Defesa do jogador 1: "{1}80%{2}". (Só no modo Versus.)
+
+[10432] máx. 67 letras
+Defesa do jogador 1: "{1}90%{2}". (Só no modo Versus.)
+
+[10433] máx. 67 letras
+Defesa do jogador 1: "{1}100%{2}". (Só no modo Versus.)
+
+[10434] máx. 67 letras
+Defesa do jogador 1: "{1}110%{2}". (Só no modo Versus.)
+
+[10435] máx. 67 letras
+Defesa do jogador 1: "{1}130%{2}". (Só no modo Versus.)
+
+[10436] máx. 67 letras
+Defesa do jogador 1: "{1}160%{2}". (Só no modo Versus.)
+
+[10437] máx. 67 letras
+Defesa do jogador 1: "{1}200%{2}". (Só no modo Versus.)
+
+[10438] máx. 67 letras
+Defesa do jogador 1: "{1}250%{2}". (Só no modo Versus.)
+
+[10439] máx. 67 letras
+Defesa do jogador 2: "{1}50%{2}". (Só no modo Versus.)
+
+[10440] máx. 67 letras
+Defesa do jogador 2: "{1}70%{2}". (Só no modo Versus.)
+
+[10441] máx. 67 letras
+Defesa do jogador 2: "{1}80%{2}". (Só no modo Versus.)
+
+[10442] máx. 67 letras
+Defesa do jogador 2: "{1}90%{2}". (Só no modo Versus.)
+
+[10443] máx. 67 letras
+Defesa do jogador 2: "{1}100%{2}". (Só no modo Versus.)
+
+[10444] máx. 67 letras
+Defesa do jogador 2: "{1}110%{2}". (Só no modo Versus.)
+
+[10445] máx. 67 letras
+Defesa do jogador 2: "{1}130%{2}". (Só no modo Versus.)
+
+[10446] máx. 67 letras
+Defesa do jogador 2: "{1}160%{2}". (Só no modo Versus.)
+
+[10447] máx. 67 letras
+Defesa do jogador 2: "{1}200%{2}". (Só no modo Versus.)
+
+[10448] máx. 67 letras
+Defesa do jogador 2: "{1}250%{2}". (Só no modo Versus.)
+
+[10449] máx. 67 letras
+Desliga{1} os efeitos de flash durante a luta.
+
+[10450] máx. 67 letras
+Liga{1} os efeitos de flash durante a luta.
+
+[10451] máx. 67 letras
+Volta as opções de jogo ao padrão.
+
+[10452] máx. 67 letras
+Volta à tela anterior.
+
+[10453] máx. 67 letras
+Volume da música: "{1}DESLIGADO{2}".
+
+[10454] máx. 67 letras
+Volume da música: "{1}1{2}".
+
+[10455] máx. 67 letras
+Volume da música: "{1}2{2}".
+
+[10456] máx. 67 letras
+Volume da música: "{1}3{2}".
+
+[10457] máx. 67 letras
+Volume da música: "{1}4{2}".
+
+[10458] máx. 67 letras
+Volume da música: "{1}5{2}".
+
+[10459] máx. 67 letras
+Volume da música: "{1}6{2}".
+
+[10460] máx. 67 letras
+Volume da música: "{1}7{2}".
+
+[10461] máx. 67 letras
+Volume da música: "{1}8{2}".
+
+[10462] máx. 67 letras
+Volume da música: "{1}9{2}".
+
+[10463] máx. 67 letras
+Volume da música: "{1}10{2}".
+
+[10464] máx. 67 letras
+Volume dos efeitos: "{1}DESLIGADO{2}".
+
+[10465] máx. 67 letras
+Volume dos efeitos: "{1}1{2}".
+
+[10466] máx. 67 letras
+Volume dos efeitos: "{1}2{2}".
+
+[10467] máx. 67 letras
+Volume dos efeitos: "{1}3{2}".
+
+[10468] máx. 67 letras
+Volume dos efeitos: "{1}4{2}".
+
+[10469] máx. 67 letras
+Volume dos efeitos: "{1}5{2}".
+
+[10470] máx. 67 letras
+Volume dos efeitos: "{1}6{2}".
+
+[10471] máx. 67 letras
+Volume dos efeitos: "{1}7{2}".
+
+[10472] máx. 67 letras
+Volume dos efeitos: "{1}8{2}".
+
+[10473] máx. 67 letras
+Volume dos efeitos: "{1}9{2}".
+
+[10474] máx. 67 letras
+Volume dos efeitos: "{1}10{2}".
+
+[10475] máx. 67 letras
+Saída de som: "{1}ESTÉREO{2}".
+
+[10476] máx. 67 letras
+Saída de som: "{1}MONO{2}".
+
+[10477] máx. 67 letras
+Volta as opções de som ao padrão.
+
+[10478] máx. 67 letras
+Carrega os dados do jogo salvos no computador.
+
+[10479] máx. 67 letras
+Salva os dados atuais do jogo no computador.
+
+[10480] máx. 67 letras
+Liga{1} o salvamento automático.
+
+[10481] máx. 67 letras
+Desliga{1} o salvamento automático.
+
+[10482] máx. 67 letras
+Luta 1 contra 1 com a CPU. (1 jogador)
+
+[10483] máx. 67 letras
+Luta 1 contra 1. (2 jogadores)
+
+[10484] máx. 67 letras
+Luta 1 contra 1 com condições. (1 jogador)
+
+[10485] máx. 67 letras
+Luta 1 contra 1 com condições. (2 jogadores)
+
+[10486] máx. 67 letras
+Luta 3 contra 3 com a CPU. (1 jogador)
+
+[10487] máx. 67 letras
+Luta 3 contra 3. (2 jogadores)
+
+[10488] máx. 67 letras
+Luta 3 contra 3 com condições. (1 jogador)
+
+[10489] máx. 67 letras
+Luta 3 contra 3 com condições. (2 jogadores)
+
+[10490] máx. 67 letras
+Desliga{1} as legendas.
+
+[10491] máx. 67 letras
+Liga{1} as legendas.
+
+[10492] máx. 67 letras
+Muda as vozes para {1}japonês{2}.
+
+[10493] máx. 67 letras
+Muda as vozes para {1}inglês{2}.
+
+[10494] máx. 67 letras
+Toca "{1}Drum Man{2}".
+
+[10495] máx. 67 letras
+Toca "{1}A Japanese in Paris{2}".
+
+[10496] máx. 67 letras
+Toca "{1}Luck Comes to the Spinning Statue{2}".
+
+[10497] máx. 67 letras
+Toca "{1}Celebrity Sensation{2}".
+
+[10498] máx. 67 letras
+Toca "{1}Melancholic Minotaur{2}".
+
+[10499] máx. 67 letras
+Toca "{1}Tempura{2}".
+
+[10500] máx. 67 letras
+Toca "{1}The Native in My Hole{2}".
+
+[10501] máx. 67 letras
+Toca "{1}Seaweed for Saladin{2}".
+
+[10502] máx. 67 letras
+Toca "{1}Talons of Darkness Manicure{2}".
+
+[10503] máx. 67 letras
+Toca "{1}Looks Like Chinese!{2}".
+
+[10504] máx. 67 letras
+Toca "{1}Recollection-On Signal{2}".
+
+[10505] máx. 67 letras
+Toca "{1}Enhanced Category X{2}".
+
+[10506] máx. 67 letras
+Toca "{1}Requiem{2}".
+
+[10507] máx. 67 letras
+Toca "{1}Evil Deity{2}".
+
+[10508] máx. 67 letras
+Toca "{1}It Happened in Suita...{2}".
+
+[10509] máx. 67 letras
+Toca "{1}One More Kiss, Geese{2}".
+
+[10510] máx. 67 letras
+Toca "{1}Cedar Cicada Sellout{2}".
+
+[10511] máx. 67 letras
+Toca "{1}Esaka?{2}".
+
+[10512] máx. 67 letras
+Toca "{1}KD-0079{2}".
+
+[10513] máx. 67 letras
+Toca "{1}Kurikinton{2}".
+
+[10514] máx. 67 letras
+Toca "{1}Art of Fighting{2}".
+
+[10515] máx. 67 letras
+Toca "{1}The Troopre{2}".
+
+[10516] máx. 67 letras
+Toca "{1}Assault Theme{2}".
+
+[10517] máx. 67 letras
+Toca "{1}Wild Party{2}".
+
+[10518] máx. 67 letras
+Toca "{1}Dragon Flame Romp{2}".
+
+[10519] máx. 67 letras
+Toca "{1}Dragon Gal's RB{2}".
+
+[10520] máx. 67 letras
+Toca "{1}Right?{2}".
+
+[10521] máx. 67 letras
+Toca "{1}Stormy Saxophone{2}".
+
+[10522] máx. 67 letras
+Toca "{1}Invincible Flames{2}".
+
+[10523] máx. 67 letras
+Toca "{1}Spread the Wings{2}".
+
+[10524] máx. 67 letras
+Toca "{1}To the Sky{2}".
+
+[10525] máx. 67 letras
+Toca "{1}KOF's Slot TNM{2}".
+
+[10526] máx. 67 letras
+Toca "{1}KOF's Slot JG{2}".
+
+[10527] máx. 67 letras
+Toca "{1}XXX{2}".
+
+[10528] máx. 67 letras
+Toca "{1}Holidays{2}".
+
+[10529] máx. 67 letras
+Toca "{1}Rhythmic Hallucination{2}".
+
+[10530] máx. 67 letras
+Toca "{1}Disagreeable{2}".
+
+[10531] máx. 67 letras
+Toca "{1}London March{2}".
+
+[10532] máx. 67 letras
+Toca "{1}Both You and Me{2}".
+
+[10533] máx. 67 letras
+Toca "{1}Fairy{2}".
+
+[10534] máx. 67 letras
+Toca "{1}Let's Go To Seoul{2}".
+
+[10535] máx. 67 letras
+Toca "{1}Capoeira A GO GO!{2}".
+
+[10536] máx. 67 letras
+Toca "{1}Blue Ocean{2}".
+
+[10537] máx. 67 letras
+Toca "{1}To The Space!{2}".
+
+[10538] máx. 67 letras
+Toca "{1}Bad Girl?!{2}".
+
+[10539] máx. 67 letras
+Toca "{1}Southtown King{2}".
+
+[10540] máx. 67 letras
+Toca "{1}Love So Radio Active Mix{2}".
+
+[10541] máx. 67 letras
+Toca "{1}Mad Fantasy{2}".
+
+[10542] máx. 67 letras
+Toca "{1}Sunrise on the Trail{2}".
+
+[10543] máx. 67 letras
+Toca "{1}Esaka{2}".
+
+[10544] máx. 67 letras
+Toca "{1}The Tengu Show{2}".
+
+[10545] máx. 67 letras
+Toca "{1}Slum No. 5{2}".
+
+[10546] máx. 67 letras
+Toca "{1}Bio-Informatics{2}".
+
+
+;;;;;;;; Menu de pausa e treino ;;;;;;;;
+[10547] máx. 75 letras
+Fecha a janela.
+
+[10548] máx. 75 letras
+Mostra a lista de comandos.
+
+[10549] máx. 75 letras
+Muda as configurações do controle.
+
+[10550] máx. 75 letras
+Volta ao menu principal.
+
+[10551] máx. 75 letras
+Troca os personagens.
+
+[10552] máx. 75 letras
+Mostra o conteúdo da missão.
+
+[10553] máx. 75 letras
+Sai desta missão e começa outra.
+
+[10554] máx. 75 letras
+Abre as configurações do modo Treino.
+
+[10555] máx. 75 letras
+Permite tentar outra Missão Extra.
+
+[10556] máx. 75 letras
+Volta à NEOGEO Land.
+
+[10557] máx. 75 letras
+Começa o modo Treino.
+
+[10558] máx. 75 letras
+Adversário do treino controlado por: [{1}CPU{2}].
+
+[10559] máx. 75 letras
+Adversário do treino controlado por: [{1}JOGADOR{2}].
+
+[10560] máx. 75 letras
+Assistir à luta da CPU.
+
+[10561] máx. 75 letras
+Ação do personagem da CPU: [{1}EM PÉ{2}].
+
+[10562] máx. 75 letras
+Ação do personagem da CPU: [{1}AGACHADO{2}].
+
+[10563] máx. 75 letras
+Ação do personagem da CPU: [{1}PULO VERTICAL{2}].
+
+[10564] máx. 75 letras
+Ação do personagem da CPU: [{1}PULO PARA FRENTE{2}].
+
+[10565] máx. 75 letras
+Ação do personagem da CPU: [{1}ANDAR PARA FRENTE{2}].
+
+[10566] máx. 75 letras
+Treinar contra a CPU em formato de luta.
+
+[10567] máx. 75 letras
+Ataque da CPU: [{1}desligado{2}].
+
+[10568] máx. 75 letras
+Ataque da CPU: [{1}ATAQUE NORMAL{2}].
+
+[10569] máx. 75 letras
+Ataque da CPU: [{1}ARREMESSO NORMAL{2}].
+
+[10570] máx. 75 letras
+Acerto como counter: [{1}desligado{2}].
+
+[10571] máx. 75 letras
+Acerto como counter: [{1}ligado{2}].
+
+[10572] máx. 75 letras
+Defesa da CPU: [{1}desligada{2}].
+
+[10573] máx. 75 letras
+Defesa da CPU: [{1}defende combos de vários golpes{2}].
+
+[10574] máx. 75 letras
+Defesa da CPU: [{1}quebra com uma única defesa{2}].
+
+[10575] máx. 75 letras
+Defesa da CPU: [{1}DEFESA TOTAL (pode ser quebrada){2}].
+
+[10576] máx. 75 letras
+Defesa da CPU: [{1}DEFESA TOTAL (não quebra){2}].
+
+[10577] máx. 75 letras
+Recuperação de energia: [{1}ligada{2}].
+
+[10578] máx. 75 letras
+Recuperação de energia: [{1}desligada{2}].
+
+[10579] máx. 75 letras
+Barra de Poder: [{1}normal{2}].
+
+[10580] máx. 75 letras
+Barra de Poder: [{1}MAX{2}].
+
+[10581] máx. 75 letras
+Mostrar o valor do dano: [{1}desligado{2}].
+
+[10582] máx. 75 letras
+Mostrar o valor do dano: [{1}ligado{2}].
+
+[10583] máx. 75 letras
+Mostrar os comandos apertados: [{1}desligado{2}].
+
+[10584] máx. 75 letras
+Mostrar os comandos apertados: [{1}ligado{2}].
+
+[10585] máx. 75 letras
+Ataque da CPU: [{1}Contragolpe{2}].
+
+[10586] máx. 75 letras
+Recuperação: [{1}Levantar{2}].
+
+[10587] máx. 75 letras
+Recuperação: [{1}Queda amortecida{2}].
+
+[10588] máx. 75 letras
+Recuperação: [{1}Levantar rápido{2}].
+
+[10589] máx. 75 letras
+Recuperação: [{1}Rolar para frente{2}].
+
+[10590] máx. 75 letras
+Recuperação: [{1}Rolar rápido para trás{2}].
+
+[10591] máx. 75 letras
+Muda as condições do jogo.
+
+[10592] máx. 75 letras
+Permite jogar uma revanche.
+
+[10593] máx. 75 letras
+Troca a missão.
+
+[10594] máx. 75 letras
+Troca a Missão Extra.
+
+[10595] máx. 75 letras
+ENERGIA VITAL 150% :1P
+
+[10596] máx. 75 letras
+BARRA DE PODER SOBE :1P
+
+[10597] máx. 75 letras
+SUPER ESPECIAL 200% :1P
+
+[10598] máx. 75 letras
+DEFESA NO MAX :1P
+
+[10599] máx. 75 letras
+BARRA DE PODER 9 :1P
+
+[10600] máx. 75 letras
+FORÇA DE ATAQUE 150% :1P
+
+[10601] máx. 75 letras
+SUPER SEM DANO :1P
+
+[10602] máx. 75 letras
+50% DO DANO VOLTA :1P
+
+[10603] máx. 75 letras
+130% VIDA E ATAQUE :1P
+
+[10604] máx. 75 letras
+ENERGIA VITAL 50% :1P
+
+[10605] máx. 75 letras
+ENERGIA CAI :1P
+
+[10606] máx. 75 letras
+BARRA DE PODER CAI :1P
+
+[10607] máx. 75 letras
+BARRA DE DEFESA CAI :1P
+
+[10608] máx. 75 letras
+BARRA DE DEFESA 0 :1P
+
+[10609] máx. 75 letras
+SÓ 1 BARRA DE PODER :1P
+
+[10610] máx. 75 letras
+FORÇA DE ATAQUE 50% :1P
+
+[10611] máx. 75 letras
+SÓ COMBO DE 2+ :1P
+
+[10612] máx. 75 letras
+DANO NA PAREDE :1P
+
+[10613] máx. 75 letras
+DANO POR COUNTER :1P
+
+[10614] máx. 75 letras
+2P: ENERGIA VITAL 150%
+
+[10615] máx. 75 letras
+2P: BARRA DE PODER SOBE
+
+[10616] máx. 75 letras
+2P: SUPER ESPECIAL 200%
+
+[10617] máx. 75 letras
+2P: DEFESA NO MAX
+
+[10618] máx. 75 letras
+2P: BARRA DE PODER 9
+
+[10619] máx. 75 letras
+2P: FORÇA DE ATAQUE 150%
+
+[10620] máx. 75 letras
+2P: SUPER SEM DANO
+
+[10621] máx. 75 letras
+2P: 50% DO DANO VOLTA
+
+[10622] máx. 75 letras
+2P: 130% VIDA E ATAQUE
+
+[10623] máx. 75 letras
+2P: ENERGIA VITAL 50%
+
+[10624] máx. 75 letras
+2P: ENERGIA CAI
+
+[10625] máx. 75 letras
+2P: BARRA DE PODER CAI
+
+[10626] máx. 75 letras
+2P: BARRA DE DEFESA CAI
+
+[10627] máx. 75 letras
+2P: BARRA DE DEFESA 0
+
+[10628] máx. 75 letras
+2P: SÓ 1 BARRA DE PODER
+
+[10629] máx. 75 letras
+2P: FORÇA DE ATAQUE 50%
+
+[10630] máx. 75 letras
+2P: SÓ COMBO DE 2+
+
+[10631] máx. 75 letras
+2P: DANO NA PAREDE
+
+[10632] máx. 75 letras
+2P: DANO POR COUNTER
+
+
+;;;;;;;; Salvar e carregar ;;;;;;;;
+[10633] máx. 43 letras
+Verificando os dados do sistema.
+
+[10634] máx. 43 letras
+Os dados de sistema de "THE KING OF
+FIGHTERS 2006" não foram encontrados.
+São necessários 84 KB livres para
+salvar. Criar um novo arquivo?
+
+[10635] máx. 43 letras
+Nenhum armazenamento foi encontrado.
+São necessários 84 KB livres para
+salvar os dados do jogo.
+
+[10636] máx. 43 letras
+Não há dados de "THE KING OF FIGHTERS
+2006" no armazenamento 1 do computador.
+
+[10637] máx. 43 letras
+Não há dados de "THE KING OF FIGHTERS
+2006" no armazenamento 2 do computador.
+
+[10638] máx. 43 letras
+Falta espaço no armazenamento do
+computador. São necessários 84
+KB para salvar os dados do jogo.
+
+[10639] máx. 43 letras
+Falta espaço no armazenamento 1
+do computador. São necessários 84
+KB para salvar os dados do jogo.
+
+[10640] máx. 43 letras
+Falta espaço no armazenamento 2
+do computador. São necessários 84
+KB para salvar os dados do jogo.
+
+[10641] máx. 43 letras
+O armazenamento 1 do
+computador não foi encontrado.
+
+[10642] máx. 43 letras
+O armazenamento 2 do
+computador não foi encontrado.
+
+[10643] máx. 43 letras
+Ocorreu um erro no
+armazenamento 1 do computador.
+
+[10644] máx. 43 letras
+Ocorreu um erro no
+armazenamento 2 do computador.
+
+[10645] máx. 43 letras
+Escolha o armazenamento onde quer salvar
+os dados de "THE KING OF FIGHTERS 2006".
+
+[10646] máx. 43 letras
+Salvando. Não feche o jogo nem desligue
+o computador (armazenamento 1).
+
+[10647] máx. 43 letras
+Salvando. Não feche o jogo nem desligue
+o computador (armazenamento 2).
+
+[10648] máx. 43 letras
+Os dados do armazenamento 1
+serão substituídos. Tudo bem?
+
+[10649] máx. 43 letras
+Os dados do armazenamento 2
+serão substituídos. Tudo bem?
+
+[10650] máx. 43 letras
+Se não salvar agora, os dados de "THE
+KING OF FIGHTERS 2006" não serão
+guardados. Cancelar mesmo assim?
+
+[10651] máx. 43 letras
+Se não salvar agora, os dados de "THE
+KING OF FIGHTERS 2006" não serão
+guardados. Começar o jogo mesmo assim?
+
+[10652] máx. 43 letras
+JOGO SALVO.
+
+[10653] máx. 43 letras
+SALVAMENTO CANCELADO.
+
+[10654] máx. 43 letras
+Escolha o armazenamento de
+onde quer carregar os dados de
+"THE KING OF FIGHTERS 2006".
+
+[10655] máx. 43 letras
+Carregando. Não feche o jogo nem
+desligue o computador (armazenamento 1).
+
+[10656] máx. 43 letras
+Carregando. Não feche o jogo nem
+desligue o computador (armazenamento 2).
+
+[10657] máx. 43 letras
+JOGO CARREGADO.
+
+[10658] máx. 43 letras
+CARREGAMENTO CANCELADO.
+
+[10659] máx. 43 letras
+CARREGAMENTO CANCELADO. O carregamento
+automático foi desligado.
+
+[10660] máx. 43 letras
+O armazenamento 1 do computador não
+está preparado. Preparar agora?
+
+[10661] máx. 43 letras
+O armazenamento 2 do computador não
+está preparado. Preparar agora?
+
+[10662] máx. 43 letras
+Preparando o armazenamento 1. Não feche
+o jogo nem desligue o computador.
+
+[10663] máx. 43 letras
+Preparando o armazenamento 2. Não feche
+o jogo nem desligue o computador.
+
+[10664] máx. 43 letras
+O armazenamento está pronto.
+
+[10665] máx. 43 letras
+A preparação do
+armazenamento foi cancelada.
+
+[10666] máx. 43 letras
+Os dados serão salvos automaticamente
+no armazenamento 1 do computador.
+
+[10667] máx. 43 letras
+Os dados serão salvos automaticamente
+no armazenamento 2 do computador.
+
+[10668] máx. 47 letras
+Mudar o salvamento automático para "LIGADO".
+
+[10669] máx. 47 letras
+Mudar o salvamento automático para "DESLIGADO".
+
+[10670] máx. 43 letras
+O armazenamento 1 do
+computador foi removido.
+
+[10671] máx. 43 letras
+O armazenamento 2 do
+computador foi removido.
+
+[10672] máx. por linha: 43, 43, 47
+O armazenamento 1 do
+computador foi removido.
+Mudar o salvamento automático para "DESLIGADO".
+
+[10673] máx. por linha: 43, 43, 47
+O armazenamento 2 do
+computador foi removido.
+Mudar o salvamento automático para "DESLIGADO".
+
+[10674] máx. 30 letras
+SIM
+
+[10675] máx. 30 letras
+NÃO
+
+[10676] máx. 30 letras
+ARMAZENAMENTO 1
+
+[10677] máx. 30 letras
+ARMAZENAMENTO 2
+
+
+;;;;;;;; Desafios durante a luta ;;;;;;;;
+[10678] máx. 50 letras
+Acerte um Super Golpe Especial no adversário!
+
+[10679] máx. 50 letras
+Acerte dois ataques de Esquiva Lateral!
+
+[10680] máx. 50 letras
+Derrote o adversário!
+
+[10681] máx. 50 letras
+Jogue o adversário contra a parede!
+
+[10682] máx. 50 letras
+Apare os ataques do adversário 2 vezes!
+
+[10683] máx. 50 letras
+Acerte um combo de 5 golpes!
+
+[10684] máx. 50 letras
+Acerte um combo de 7 golpes!
+
+[10685] máx. 50 letras
+Derrube o adversário 2 vezes!
+
+[10686] máx. 50 letras
+Acerte um ataque de Guard Cancel!
+
+[10687] máx. 50 letras
+Ganhe $5.000!
+
+[10688] máx. 50 letras
+Encha a sua Barra de Poder até o MAX!
+
+[10689] máx. 50 letras
+Acerte um golpe com Super Cancel!
+
+[10690] máx. 50 letras
+Faça uma Provocação!
+
+[10691] máx. 50 letras
+Acerte um ataque de 10 golpes!
+
+[10692] máx. 50 letras
+Acerte 30 golpes no adversário!
+
+[10693] máx. 50 letras
+Destrua o carro em 50 segundos!
+
+[10694] máx. 50 letras
+Destrua o carro em 45 segundos!
+
+[10695] máx. 50 letras
+Destrua o carro em 30 segundos!
+
+[10696] máx. 50 letras
+Destrua o carro em 10 segundos!
+
+[10697] máx. 50 letras
+Destrua o carro em 60 segundos!
+
+[10698] máx. 50 letras
+Esculpa um Moai em 30 segundos!
+
+[10699] máx. 50 letras
+Esculpa um Moai em 40 segundos!
+
+[10700] máx. 50 letras
+Esculpa um Moai em 50 segundos!
+
+[10701] máx. 50 letras
+Esculpa um Moai em 60 segundos!
+
+[10702] máx. 50 letras
+Destrua o Metal Slug em 60 segundos!
+
+[10703] máx. 50 letras
+Destrua o Metal Slug em 45 segundos!
+
+[10704] máx. 50 letras
+Destrua o Metal Slug em 30 segundos!
+
+[10705] máx. 50 letras
+Destrua o Metal Slug em 75 segundos!
+
+[10706] máx. 50 letras
+Destrua o Metal Slug em 99 segundos!
+
+[10707] máx. 50 letras
+Derrube o rolo compressor em 30 segundos!
+
+[10708] máx. 50 letras
+Derrube o rolo compressor em 45 segundos!
+
+[10709] máx. 50 letras
+Derrube o rolo compressor em 60 segundos!
+
+[10710] máx. 50 letras
+Derrube o rolo compressor em 75 segundos!
+
+[10711] máx. 50 letras
+Derrube o rolo compressor em 99 segundos!
+
+[10712] máx. 50 letras
+Ache a espada premiada em 15 segundos!
+
+[10713] máx. 50 letras
+Ache a espada premiada em 20 segundos!
+
+[10714] máx. 50 letras
+Ache a espada premiada em 30 segundos!
+
+[10715] máx. 50 letras
+Ache a espada premiada em 40 segundos!
+
+[10716] máx. 50 letras
+Ache a espada premiada em 50 segundos!
+
+
+;;;;;;;; Modo Sobrevivência ;;;;;;;;
+[10717] máx. 67 letras
+Devolve o limite de tempo de 60 segundos.
+
+[10718] máx. 67 letras
+Recupera toda a energia vital básica. (Limite: 15)
+
+[10719] máx. 67 letras
+Dá 1 Barra de Poder, até o máximo de 5.
+
+[10720] máx. 67 letras
+Aumenta o ataque em 5% só na próxima luta. (máx. 125%)
+
+[10721] máx. 67 letras
+Recupera toda a energia vital básica. (Limite: 30)
+
+[10722] máx. 67 letras
+Aumenta o ataque em 5% só na próxima luta. (máx. 150%)
+
+[10723] máx. 67 letras
+Aumenta a energia em 5% só na próxima luta. (máx. 150%)
+
+[10724] máx. 67 letras
+Recupera toda a energia vital básica. (Limite: 45)
+
+[10725] máx. 67 letras
+Dá 1 Barra de Poder, até o máximo de 9.
+
+[10726] máx. 67 letras
+Aumenta o ataque em 5% só na próxima luta. (máx. 175%)
+
+[10727] máx. 67 letras
+Aumenta a energia em 5% só na próxima luta. (máx. 175%)
+
+[10728] máx. 67 letras
+Barra de Poder no MAX só na próxima luta. (Limite: 2)
+
+[10729] máx. 67 letras
+Revive você uma vez se perder. (Limite: 1 compra)
+
+[10730] máx. 67 letras
+Recupera toda a energia vital básica. (Limite: 60)
+
+[10731] máx. 67 letras
+Aumenta o ataque em 5% só na próxima luta. (máx. 200%)
+
+[10732] máx. 67 letras
+Aumenta a energia em 5% só na próxima luta. (máx. 200%)
+
+[10733] máx. 67 letras
+Barra de Poder no MAX só na próxima luta.
+
+[10734] máx. 67 letras
+Recupera energia durante a próxima luta. (Limite: 2)
+
+[10735] máx. 67 letras
+Revive você uma vez se perder. (Limite: 2 compras)
+
+[10736] máx. 67 letras
+Começa a próxima luta.
+
+[10737] máx. 67 letras
+Troca de personagem e começa a próxima luta. (Limite: 2)
+
+
+;;;;;;;; Regras do modo Party ;;;;;;;;
+[10738] máx. 25 letras
+ENERGIA VITAL 150%
+ENERGIA VITAL 150%
+
+[10739] máx. 25 letras
+RECUPERA ENERGIA
+RECUPERA ENERGIA
+
+[10740] máx. 25 letras
+BARRA DE PODER SOBE
+BARRA DE PODER SOBE
+
+[10741] máx. 25 letras
+SUPER ESPECIAL 200%
+SUPER ESPECIAL 200%
+
+[10742] máx. 25 letras
+DEFESA NO MAX
+DEFESA NO MAX
+
+[10743] máx. 25 letras
+BARRA DE PODER 9
+BARRA DE PODER 9
+
+[10744] máx. 25 letras
+FORÇA DE ATAQUE 150%
+FORÇA DE ATAQUE 150%
+
+[10745] máx. 25 letras
+SUPER SEM DANO
+SUPER SEM DANO
+
+[10746] máx. 25 letras
+50% DO DANO VOLTA
+50% DO DANO VOLTA
+
+[10747] máx. 25 letras
+130% VIDA E ATAQUE
+130% VIDA E ATAQUE
+
+[10748] máx. 25 letras
+ENERGIA VITAL 50%
+ENERGIA VITAL 50%
+
+[10749] máx. 25 letras
+ENERGIA CAI
+ENERGIA CAI
+
+[10750] máx. 25 letras
+BARRA DE PODER CAI
+BARRA DE PODER CAI
+
+[10751] máx. 25 letras
+BARRA DE DEFESA CAI
+BARRA DE DEFESA CAI
+
+[10752] máx. 25 letras
+BARRA DE DEFESA 0
+BARRA DE DEFESA 0
+
+[10753] máx. 25 letras
+SÓ 1 BARRA DE PODER
+SÓ 1 BARRA DE PODER
+
+[10754] máx. 25 letras
+FORÇA DE ATAQUE 50%
+FORÇA DE ATAQUE 50%
+
+[10755] máx. 25 letras
+SÓ COMBO DE 2+
+SÓ COMBO DE 2+
+
+[10756] máx. 25 letras
+DANO NA PAREDE
+DANO NA PAREDE
+
+[10757] máx. 25 letras
+DANO POR COUNTER
+DANO POR COUNTER
+
+[10758] máx. 25 letras
+A energia vital fica
+em 150% do normal.
+
+[10759] máx. 25 letras
+A energia se
+recupera sozinha.
+
+[10760] máx. 25 letras
+A Barra de Poder
+sobe sozinha.
+
+[10761] máx. 25 letras
+Dobra a força
+destes golpes.
+
+[10762] máx. 25 letras
+A Barra de Defesa
+fica sempre no MAX.
+
+[10763] máx. 25 letras
+Aumenta o estoque
+para 9 barras.
+
+[10764] máx. 25 letras
+A força de ataque fica
+em 150% do normal.
+
+[10765] máx. 25 letras
+Super Especiais
+não causam dano.
+
+[10766] máx. 25 letras
+Você recebe metade
+do dano que causar.
+
+[10767] máx. 25 letras
+Vida e ataque ficam
+em 130% do normal.
+
+[10768] máx. 25 letras
+A energia vital fica
+em 50% do normal.
+
+[10769] máx. 25 letras
+A energia vital
+cai sozinha.
+
+[10770] máx. 25 letras
+A Barra de Poder
+cai sozinha.
+
+[10771] máx. 25 letras
+A Barra de Defesa
+cai sozinha.
+
+[10772] máx. 25 letras
+A defesa fica
+sempre quebrada.
+
+[10773] máx. 25 letras
+O máximo passa a ser
+1 Barra de Poder.
+
+[10774] máx. 25 letras
+A força de ataque fica
+em 50% do normal.
+
+[10775] máx. 25 letras
+Só combos de 2 golpes
+ou mais causam dano.
+
+[10776] máx. 25 letras
+Você sofre dano ao
+bater na parede.
+
+[10777] máx. 25 letras
+Todo golpe sofrido
+conta como counter.
+
+
+;;;;;;;; Minijogos ;;;;;;;;
+[10778] máx. 28 letras
+DETONE O CARRO!
+Siga as setas da direita e
+da esquerda para detonar o
+carro! Destrua tudo antes
+que o tempo acabe!
+
+[10779] máx. 28 letras
+MEU MOAI, POR FAVOR!
+As pedras estão caindo!
+Quebre todas e esculpa
+Moais gigantes antes
+que o tempo acabe!
+
+[10780] máx. 28 letras
+ACABE COM O SLUG!
+O Metal Slug está de olho
+em você! Destrua o tanque
+antes que o tempo acabe!
+
+[10781] máx. 28 letras
+DERRUBE O ROLO!
+Prepare-se para atacar o
+rolo compressor e empurrá-lo
+de volta! Não pare até
+jogá-lo do penhasco!
+
+[10782] máx. 28 letras
+PARA A LUA, CHANG!
+Escolha a espada certa
+e lance o Chang! Ache
+a espada premiada e
+mande-o para o espaço!
+

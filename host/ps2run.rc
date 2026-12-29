@@ -1,0 +1,5 @@
+// The program's icon: the project's red crab (assets/icon.ico, 16 to 256 px). Explorer, desktop shortcuts and the taskbar show it,
+// and SDL2 gives the game window the first icon of the program it runs in, so the window shows it too. Windows only (CMakeLists.txt).
+// The path is relative to this file.
+// This project's own: the logo of The King of Fighters 2006 (assets/kof2006.ico); the builder keeps the crab.
+1 ICON "../assets/kof2006.ico"

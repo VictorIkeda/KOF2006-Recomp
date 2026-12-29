@@ -1,0 +1,11 @@
+﻿O que ha aqui (tudo pode ser aberto e editado):
+
+patch-wide   o patch widescreen 16:9, de nemesis2000, com as 3 linhas da opcao de dublagem
+textos       pt: a traducao, em TXT. en, es e pt-base (.dif): so o que muda em relacao aos textos do disco
+imagens      letras: desenho das palavras traduzidas. prontas: imagens de menu refeitas em 4x
+             mudancas: so os pixels trocados (o resto fica transparente e vem do disco)
+menus, foto  as telas novas de CONTROLES e GRAFICOS e o painel do modo foto
+icones.txt   onde fica cada botao nas imagens do jogo
+
+Mudou alguma coisa? Abra o jogo pelo launcher: ele percebe e refaz os textos e imagens.
+Nos textos, nao mexa nos numeros entre colchetes nem nas marcas {1} {2}. Nas imagens, mantenha o nome e o tamanho.

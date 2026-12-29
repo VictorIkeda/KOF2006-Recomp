@@ -1,0 +1,2649 @@
+﻿
+;;;;;;;; Lista de golpes ;;;;;;;;
+[60001] máx. 38 letras
+Perto do adversário,
+
+[60002] máx. 30 letras
+Nenhum
+
+[60003] máx. 38 letras
+Durante Wicked Chew,
+
+[60004] máx. 56 letras
+De Wicked Chew para 128 Masticate,
+
+[60005] máx. 32 letras
+De Wicked Chew para 127 Oxidate,
+
+[60006] máx. 56 letras
+De Wicked Chew para 127 Oxidate,
+
+[60007] máx. 62 letras
+Durante Poison Bite 105,
+
+[60008] máx. 62 letras
+Durante 401 Recitation of Sins,
+
+[60009] máx. 58 letras
+Demon Incinerator 100 (Ataque extra)
+
+[60010] máx. 50 letras
+Durante 402 Verdict,
+
+[60011] máx. 47 letras
+(Ataque extra) Oxidate
+
+[60012] máx. 56 letras
+Durante R.E.D. Kick forte,
+
+[60013] máx. 47 letras
+(Ataque extra) R.E.D. Kick
+
+[60014] máx. 50 letras
+Durante New Wave Smash,
+
+[60015] máx. 29 letras
+(pode segurar o botão)
+
+[60016] máx. 44 letras
+Versão MAX Ura 108 Shiki Kusanagi Serpent
+
+[60017] máx. 58 letras
+(Finta) Fake Kusanagi Serpent
+
+[60018] máx. 46 letras
+Durante Repressed Serpent of the Kusanagi 108,
+
+[60019] máx. 51 letras
+Durante MAX Version Ura 108 Shiki Kusanagi Serpent,
+
+[60020] máx. por linha: 42, 7
+Perto do adversário,
+*2
+
+[60021] máx. 58 letras
+(Finta) Heavenly Force Psyche
+
+[60022] máx. 56 letras
+Durante Heavenly Force,
+
+[60023] máx. 65 letras
+(Finta)
+
+[60024] máx. 32 letras
+Durante o pulo,
+
+[60025] máx. 59 letras
+Durante Steel Slammer,
+
+[60026] máx. por linha: 52, 15, 16, 14, 15, 28, 30, 30, 28, 27, 60
+COMANDOS PARA QUEM ESTÁ VIRADO PARA A DIREITA
+SOCO FRACO
+SOCO FORTE
+CHUTE FRACO
+CHUTE FORTE
+SOCO FRACO + CHUTE FRACO
+SOCO FORTE + CHUTE FORTE
+SOCO FRACO + SOCO FORTE
+CHUTE FRACO + CHUTE FORTE
+GASTO DE BARRA DE PODER
+GOLPES QUE ACEITAM SUPER CANCEL
+
+[60027] máx. 25 letras
+(Segure)
+
+[60028] máx. 36 letras
+Durante System 1-2: Maxima Scramble,
+
+[60029] máx. 44 letras
+Durante Double Bomber,
+
+[60030] máx. 32 letras
+Durante System 3-1: Maxima Lift,
+
+[60031] máx. 55 letras
+Ao entrar em System 3-1: Maxima Lift,
+
+[60032] máx. 55 letras
+Ao entrar em System 3-2: Maxima Lift,
+
+[60033] máx. 44 letras
+Durante Dangerous Arch,
+
+[60034] máx. 47 letras
+(Ataque extra) Trample
+
+[60035] máx. 56 letras
+Durante Mongolian,
+
+[60036] máx. 50 letras
+Durante Bunker Buster,
+
+[60037] máx. por linha: 20, 12
+Perto do adversário,
+*2
+
+[60038] máx. 65 letras
+(segure para fintar)
+
+[60039] máx. 50 letras
+Durante The Trigger,
+
+[60040] máx. 44 letras
+Durante Minutes Spike,
+
+[60041] máx. por linha: 34, 16
+Crow Bites
+(só forte)
+
+[60042] máx. 47 letras
+(Ataque extra) Ariel Spike
+
+[60043] máx. 44 letras
+Durante Crow Bites forte,
+
+[60044] máx. 41 letras
+(também no pulo)
+
+[60045] máx. 44 letras
+Durante Second Shell,
+
+[60046] máx. 34 letras
+Durante Minutes Spike (on ground),
+
+[60047] máx. por linha: 26, 7
+Quando o adversário atacar
+*2
+
+[60048] máx. 62 letras
+Durante Spot Pile,
+
+[60049] máx. 59 letras
+Durante Burning Knuckle forte,
+
+[60050] máx. 59 letras
+Durante Power Drive,
+
+[60051] máx. 18 letras
+por um instante, e
+
+[60052] máx. 47 letras
+(Ataque extra) Boulder Slicing Kick
+
+[60053] máx. 44 letras
+Durante Shrike Gale forte,
+
+[60054] máx. 58 letras
+(Ataque extra) Tiger Blast
+
+[60055] máx. 32 letras
+Durante Wild Tiger Thunder Clap,
+
+[60056] máx. 20 letras
+Perto do adversário,
+
+[60057] máx. 33 letras
+(após acertar o Body Blow)
+
+[60058] máx. 65 letras
+(depois, repete)
+
+[60059] máx. 62 letras
+Ao acertar o Ralf Tackle,
+
+[60060] máx. 35 letras
+Durante Bareback Galactica Phantom,
+
+[60061] máx. 65 letras
+(segure os botões para aumentar a força)
+
+[60062] máx. 44 letras
+Durante a corrida,
+
+[60063] máx. 56 letras
+No pulo, perto do adversário no ar, qualquer botão menos
+
+[60064] máx. 56 letras
+Durante o primeiro golpe,
+
+[60065] máx. 53 letras
+Durante Mounting Tackle,
+
+[60066] máx. 44 letras
+Após um arremesso especial,
+
+[60067] máx. 59 letras
+Perto da cabeça do adversário caído,
+
+[60068] máx. 58 letras
+Após Flashing Elbow,
+
+[60069] máx. 58 letras
+(Ataque extra) Neck Breaker
+
+[60070] máx. 43 letras
+Após Pull Out Smash,
+
+[60071] máx. por linha: 40, 7
+Com o adversário no ar
+*2
+
+[60072] máx. 44 letras
+Versão MAX Ultra Argentine Backbreaker
+
+[60073] máx. 59 letras
+Durante Slide Dash,
+
+[60074] máx. 50 letras
+Durante Tidal Wave Whap,
+
+[60075] máx. 59 letras
+Durante Kick of Conquest,
+
+[60076] máx. 58 letras
+(Ataque extra) Heaven Rending Slice
+
+[60077] máx. 56 letras
+Durante Gust of Dust,
+
+[60078] máx. 47 letras
+(Ataque extra) Double Chagi
+
+[60079] máx. 31 letras
+Durante Kick of Conquest fraco,
+
+[60080] máx. 32 letras
+Durante Double Chagi,
+
+[60081] máx. 47 letras
+(Ataque extra) Gust of Dust
+
+[60082] máx. 44 letras
+Durante Climbing Kick,
+
+[60083] máx. 56 letras
+Durante Single Wing Slam,
+
+[60084] máx. 28 letras
+Durante Phoenix Heaven Kick,
+
+[60085] máx. 25 letras
+Durante Kick of Conquest,
+
+[60086] máx. 24 letras
+Durante Tidal Wave Whap,
+
+[60087] máx. 65 letras
+(para entrar em Single Wing Slam)
+
+[60088] máx. 55 letras
+(depois, repete com
+
+[60089] máx. por linha: 31, 24
+Entra em Single Wing Slam com
+enquanto estiver ativo.)
+
+[60090] máx. 65 letras
+(Provocação)
+
+[60091] máx. 65 letras
+(para cancelar Tidal Wave Whap)
+
+[60092] máx. 65 letras
+(para cancelar Single Wing Slam)
+
+[60093] máx. 50 letras
+No pulo, perto do adversário, qualquer botão menos
+
+[60094] máx. 50 letras
+No pulo, perto do adversário,
+
+[60095] máx. 58 letras
+(Ataque extra) Spinning Wheel
+
+[60096] máx. 62 letras
+Durante Swallow Saturnalia,
+
+[60097] máx. 62 letras
+Durante Red Crane Strut,
+
+[60098] máx. 44 letras
+Durante Nocturnal Plover,
+
+[60099] máx. 47 letras
+(Ataque extra) Heavenly Serpent's Tail Swing
+
+[60100] máx. 32 letras
+Durante Dragon Flame Romp forte,
+
+[60101] máx. por linha: 34, 16
+Phoenix Arrow
+(só forte)
+
+[60102] máx. 28 letras
+Durante Shining Crystal Bit,
+
+[60103] máx. por linha: 42, 7
+Durante o pulo,
+*2
+
+[60104] máx. 65 letras
+(para entrar em Breakage Time)
+
+[60105] máx. 56 letras
+Durante Breakage Time,
+
+[60106] máx. 65 letras
+(para cancelar Breakage Time)
+
+[60107] máx. 58 letras
+Tiger Flash Blast (Finta)
+
+[60108] máx. 56 letras
+Durante Tiger Flash Blast,
+
+[60109] máx. 58 letras
+Conquering Crunch (Finta)
+
+[60110] máx. 56 letras
+Durante Conquering Crunch,
+
+[60111] máx. por linha: 34, 16
+Yuri's Super Upper
+(só forte)
+
+[60112] máx. 50 letras
+Durante Yuri's Super Upper forte,
+
+[60113] máx. 34 letras
+Durante Yuri's Double Super Upper,
+
+[60114] máx. 47 letras
+Durante Fang of Darkness,
+
+[60115] máx. 58 letras
+(Finta) Super Beer Bottle Slicer
+
+[60116] máx. 56 letras
+Durante Super Beer Bottle Slicer,
+
+[60117] máx. por linha: 35, 15
+Rake of Talons
+(só fraco)
+
+[60118] máx. 65 letras
+(repita 3 vezes)
+
+[60119] máx. por linha: 30, 7
+Durante Rage of the 8 Maidens,
+*4
+
+[60120] máx. 59 letras
+Durante Cascading Moon,
+
+[60121] máx. 59 letras
+Durante Dark Moon,
+
+[60122] máx. 59 letras
+Durante Floating Moon,
+
+[60123] máx. 56 letras
+Durante Redeeming Tiger Moon,
+
+[60124] máx. 56 letras
+Durante Punishing Tiger Moon,
+
+[60125] máx. 29 letras
+Durante Redeeming Tiger Moon,
+
+[60126] máx. 29 letras
+Durante Punishing Tiger Moon,
+
+[60127] máx. 28 letras
+Durante Penitent Tiger Moon,
+
+[60128] máx. 50 letras
+Durante Bow Moon,
+
+[60129] máx. 44 letras
+Quando o adversário atacar
+
+[60130] máx. 28 letras
+Durante Upper Torso Crusher,
+
+[60131] máx. 44 letras
+Durante Tripper,
+
+[60132] máx. 44 letras
+Durante Mid-Torso Crusher,
+
+[60133] máx. 47 letras
+Durante Upper Torso Crusher,
+
+[60134] máx. 26 letras
+Quando o adversário atacar
+
+[60135] máx. 59 letras
+Durante Elbow Slam Shockwave,
+
+[60136] máx. 59 letras
+Durante Double Cyclone Punch,
+
+[60137] máx. 47 letras
+(Ataque extra) Vaulting
+
+[60138] máx. 62 letras
+Durante Upper Crack Counter,
+
+[60139] máx. 62 letras
+Durante Lower Crack Counter,
+
+[60140] máx. 47 letras
+Perto do adversário, gire o direcional uma vez,
+
+[60141] máx. 50 letras
+Durante Vacuum Slam,
+
+[60142] máx. 59 letras
+Durante Rising Tackle forte,
+
+[60143] máx. 59 letras
+Durante Hard Edge,
+
+[60144] máx. 59 letras
+Durante Dunking Rage Run,
+
+[60145] máx. 59 letras
+Durante Shifting Rage Run,
+
+[60146] máx. 59 letras
+Durante Upper Rage Run,
+
+[60147] máx. 32 letras
+(após acertar)
+
+[60148] máx. 47 letras
+(Ataque extra) Reverse Slasher
+
+[60149] máx. 53 letras
+Durante Moon Slasher forte,
+
+[60150] máx. 58 letras
+(Ataque extra) Discharge
+
+[60151] máx. 50 letras
+Durante Baltic Launcher forte,
+
+[60152] máx. 56 letras
+Durante Grand Saber forte,
+
+[60153] máx. 47 letras
+(Ataque extra) Penitent Flash
+
+[60154] máx. 44 letras
+Durante Luminescent Lash,
+
+[60155] máx. 47 letras
+(Ataque extra) Remnant Flash
+
+[60156] máx. 44 letras
+Durante Penitent Flash,
+
+[60157] máx. 56 letras
+Durante Captive Serpent Jab,
+
+[60158] máx. 44 letras
+Durante Erst,
+
+[60159] máx. 50 letras
+Durante Zweitens,
+
+[60160] máx. 56 letras
+(para entrar em Capricious Style durante o golpe)
+
+[60161] máx. 65 letras
+(para entrar em Capricious Style)
+
+[60162] máx. 55 letras
+Após Ein Punch,
+
+[60163] máx. 59 letras
+Durante Capricious Style,
+
+[60164] máx. 65 letras
+(para cancelar Capricious Style)
+
+[60165] máx. 58 letras
+(Ataque extra) Assault Type з: Megaera
+
+[60166] máx. 58 letras
+(Ataque extra) Assault Type з: Tisiphone
+
+[60167] máx. 58 letras
+(Ataque extra) Assault Type з: Clotho
+
+[60168] máx. 58 letras
+(Ataque extra) Assault Type з: Lachesis
+
+[60169] máx. 58 letras
+(Ataque extra) Assault Type ε: Atropos
+
+[60170] máx. 65 letras
+(segurando o botão)
+
+[60171] máx. 32 letras
+Durante Assault Type λ: Shaula,
+
+[60172] máx. 32 letras
+Durante Assault Type μ: Baraki,
+
+[60173] máx. 41 letras
+Durante a defesa,
+
+[60174] máx. 65 letras
+(aperte o botão várias vezes)
+
+[60175] máx. 44 letras
+Durante Fire Ball,
+
+[60176] máx. por linha: 34, 16
+Water Shield
+(só forte)
+
+[60177] máx. 50 letras
+Durante Meteo-Strike,
+
+[60178] máx. por linha: 42, 21
+Enquanto estiver ativo,
+para jogar bombas
+
+[60179] máx. por linha: 44, 22
+Enquanto estiver ativo,
+para rolar para frente
+
+[60180] máx. por linha: 36, 23
+Durante o pulo,
+(e após acertar)
+
+[60181] máx. por linha: 15, 23
+Durante o pulo,
+(e após acertar)
+
+[60182] máx. 65 letras
+(para entrar em Kitten Style)
+
+[60183] máx. 50 letras
+Durante Kitten Style,
+
+[60184] máx. 65 letras
+(para cancelar Kitten Style)
+
+[60185] máx. 47 letras
+(Ataque extra) Crushing Lariat
+
+[60186] máx. 56 letras
+Durante Seismic Impact,
+
+[60187] máx. 58 letras
+(Ataque extra) Crashing
+
+[60188] máx. 44 letras
+Durante Dive Bomber,
+
+[60189] máx. 47 letras
+(Ataque extra) Air Spiral
+
+[60190] máx. 47 letras
+(Ataque extra) Arise
+
+[60191] máx. 56 letras
+Durante Ray Spin,
+
+[60192] máx. 58 letras
+(Ataque extra) Rest
+
+[60193] máx. 52 letras
+(Ataque extra) Flaming Mid-Section Club Cruncher
+
+[60194] máx. 34 letras
+Durante Mid-Section Club Cruncher,
+
+[60195] máx. 59 letras
+Durante Hades Heave,
+
+[60196] máx. 56 letras
+Durante Tricky Rounder,
+
+[60197] máx. 58 letras
+(Ataque extra) CODE: Tinkle
+
+[60198] máx. 62 letras
+Durante Shooting Star,
+
+[60199] máx. 58 letras
+(Ataque extra) CODE: Sprites
+
+[60200] máx. por linha: 7, 16
+*2
+durante a defesa
+
+[60201] máx. 28 letras
+Durante Quartet of Oblivion,
+
+[60202] máx. 59 letras
+Durante Angel Wing Waltz,
+
+[60203] máx. 65 letras
+depois, repete ( )
+
+[60204] máx. 65 letras
+para entrar em Turn of the Wheel
+
+[60205] máx. 44 letras
+Durante Turn of the Wheel,
+
+[60206] máx. 65 letras
+(Movimento normal)
+
+[60207] máx. 65 letras
+(Corrida)
+
+[60208] máx. 65 letras
+(Rolar para frente)
+
+[60209] máx. 65 letras
+(Rolar rápido para trás)
+
+[60210] máx. 65 letras
+(para cancelar Turn of the Wheel)
+
+[60211] máx. 62 letras
+Durante Comet Cascade,
+
+[60212] máx. 56 letras
+Durante Flying Swallow Slicer forte,
+
+[60213] máx. 56 letras
+Durante Scorching Flame Attack,
+
+[60214] máx. 37 letras
+Durante Triple Threat Attack Phase 1,
+
+[60215] máx. 37 letras
+Durante Triple Threat Attack Phase 2,
+
+[60216] máx. 47 letras
+(Ataque extra) Triple Aerial Attack
+
+[60217] máx. 28 letras
+Durante Triple Combo Attack,
+
+[60218] máx. 54 letras
+Segurando os botões do Scorching Flame Attack,
+
+[60219] máx. 43 letras
+Ao sofrer dano no chão,
+
+[60220] máx. 58 letras
+(Ataque extra) Aerial Prick
+
+[60221] máx. 62 letras
+Durante Ninja Windsplitter,
+
+[60222] máx. 58 letras
+(Ataque extra) Aerial Jab
+
+[60223] máx. 59 letras
+Durante Mopping Up & Taking Names,
+
+[60224] máx. 56 letras
+Durante Soaring Crackdown Cane,
+
+[60225] máx. 56 letras
+Durante Swooping Crackdown Cane,
+
+[60226] máx. 62 letras
+Durante Rolling Tomahawk,
+
+[60227] máx. 65 letras
+(para entrar em Dragonfly)
+
+[60228] máx. 56 letras
+Durante Dragonfly,
+
+[60229] máx. 65 letras
+(para cancelar Dragonfly)
+
+[60230] máx. 44 letras
+Com o adversário caído,
+
+[60231] máx. 29 letras
+Durante Demiurge Thunderbolt,
+
+[60232] máx. por linha: 34, 16
+Pining Aradia
+(só forte)
+
+[60233] máx. 50 letras
+Durante Rage of the Demiurges,
+
+[60234] máx. por linha: 33, 27
+Durante o pulo,
+(e, quando acertar),
+
+[60235] máx. por linha: 15, 27
+Durante o pulo,
+(e, quando acertar),
+
+[60236] máx. 50 letras
+Com SPECIAL MISSION: Tong Fa Setup ativo,
+
+[60237] máx. 59 letras
+Durante Crazy Ivan forte,
+
+[60238] máx. 59 letras
+Durante Die Hinder,
+
+[60239] máx. 47 letras
+(Ataque extra) Power-Charged Hook
+
+[60240] máx. 50 letras
+Durante Power-Charged Elbow,
+
+[60241] máx. 47 letras
+(Ataque extra) Power-Charged Tackle
+
+[60242] máx. 50 letras
+Durante Power-Charged Hook,
+
+[60243] máx. 59 letras
+Durante Power Wave,
+
+[60244] máx. 59 letras
+Durante Power Dunk forte,
+
+[60245] máx. 59 letras
+Durante Triple Geyser,
+
+[60246] máx. 59 letras
+Durante Rising Beat,
+
+[60247] máx. 65 letras
+Segure o botão de Provocação para subir a Barra de Poder.
+
+[60248] máx. 65 letras
+(pode segurar)
+
+[60249] máx. por linha: 34, 16
+Shrike Gale
+(só forte)
+
+[60250] máx. 65 letras
+(só o forte pode ser segurado)
+
+[60251] máx. 65 letras
+(segure e solte)
+
+[60252] máx. 62 letras
+Ao acertar o Gung-ho Ralf Tackle,
+
+[60253] máx. 43 letras
+Durante Gung-ho Bareback Galactica Phantom,
+
+[60254] máx. 65 letras
+(para entrar em Grovel Fest)
+
+[60255] máx. 56 letras
+Durante Hyena Dash,
+
+[60256] máx. 44 letras
+Durante Grovel Fest,
+
+[60257] máx. 20 letras
+Durante Grovel Fest,
+
+[60258] máx. 65 letras
+(para cancelar Grovel Fest)
+
+[60259] máx. por linha: 7, 35
+*2
+(para entrar em Grovel Fest)
+
+
+;;;;;;;; Lista de golpes - ainda em inglês ;;;;;;;;
+[60260] máx. 58 letras
+Steel Slammer
+
+[60261] máx. 58 letras
+Killer Krunch Toss
+
+[60262] máx. 47 letras
+Fire Ball
+
+[60263] máx. 47 letras
+Wicked Chew
+
+[60264] máx. 47 letras
+128 Masticate
+
+[60265] máx. 47 letras
+127 Oxidate
+
+[60266] máx. 47 letras
+125 Rapids of Rage
+
+[60267] máx. 47 letras
+212 Crescent Moon Flash
+
+[60268] máx. 47 letras
+Instantaneous Smash
+
+[60269] máx. 47 letras
+Poison Bite 105
+
+[60270] máx. 47 letras
+401 Recitation of Sins
+
+[60271] máx. 47 letras
+402 Verdict
+
+[60272] máx. 47 letras
+R.E.D. Kick
+
+[60273] máx. 47 letras
+New Wave Smash
+
+[60274] máx. 47 letras
+Hatchet Smash
+
+[60275] máx. 47 letras
+427 Torment Trigger
+
+[60276] máx. 44 letras
+Repressed Serpent of the Kusanagi 108
+
+[60277] máx. 44 letras
+Divine Dust
+
+[60278] máx. 44 letras
+Heavenly Force
+
+[60279] máx. 58 letras
+STYLISH MOVE 1
+
+[60280] máx. 58 letras
+STYLISH MOVE 2
+
+[60281] máx. 58 letras
+STYLISH MOVE 3
+
+[60282] máx. 58 letras
+STYLISH MOVE 4
+
+[60283] máx. 58 letras
+STYLISH MOVE 5
+
+[60284] máx. 58 letras
+STYLISH MOVE 6
+
+[60285] máx. 58 letras
+STYLISH MOVE 7
+
+[60286] máx. 58 letras
+STYLISH MOVE 8
+
+[60287] máx. 58 letras
+STYLISH MOVE 9
+
+[60288] máx. 58 letras
+STYLISH MOVE 10
+
+[60289] máx. 58 letras
+STYLISH MOVE 11
+
+[60290] máx. 58 letras
+STYLISH MOVE 12
+
+[60291] máx. 58 letras
+STYLISH MOVE 13
+
+[60292] máx. 58 letras
+STYLISH MOVE 14
+
+[60293] máx. 58 letras
+STYLISH MOVE 15
+
+[60294] máx. 58 letras
+STYLISH MOVE 16
+
+[60295] máx. 58 letras
+STYLISH MOVE 17
+
+[60296] máx. 58 letras
+STYLISH MOVE 18
+
+[60297] máx. 58 letras
+STYLISH MOVE 19
+
+[60298] máx. 58 letras
+STYLISH MOVE 20
+
+[60299] máx. 58 letras
+Dynamite Drop
+
+[60300] máx. 58 letras
+Choking Vice
+
+[60301] máx. 47 letras
+M4-1 Vapor Cannon
+
+[60302] máx. 58 letras
+M4-1 Faint Cannon
+
+[60303] máx. 47 letras
+M4-2 Vapor Cannon
+
+[60304] máx. 58 letras
+M4-2 Faint Cannon
+
+[60305] máx. 47 letras
+System 1-2: Maxima Scramble
+
+[60306] máx. 47 letras
+Double Bomber
+
+[60307] máx. 58 letras
+Bull Dog Press
+
+[60308] máx. 47 letras
+System 3-1: Maxima Lift
+
+[60309] máx. 47 letras
+System 3-2: Maxima Lift
+
+[60310] máx. 47 letras
+Centaur Press
+
+[60311] máx. 58 letras
+Forward Roll
+
+[60312] máx. 58 letras
+M-11 Dangerous Arch
+
+[60313] máx. 58 letras
+One More Time
+
+[60314] máx. 47 letras
+Faint
+
+[60315] máx. 58 letras
+M19 Blitz Cannon
+
+[60316] máx. 47 letras
+Mongolian
+
+[60317] máx. 44 letras
+Bunker Buster
+
+[60318] máx. 44 letras
+Faint Buster Type-1
+
+[60319] máx. 44 letras
+Faint Buster Type-2
+
+[60320] máx. 44 letras
+MX-II Final Cannon
+
+[60321] máx. 44 letras
+Maxima Revenger
+
+[60322] máx. 44 letras
+M2 Maxima Beam
+
+[60323] máx. 58 letras
+Spot Pile
+
+[60324] máx. 58 letras
+Knee Strike
+
+[60325] máx. 58 letras
+Giving an Inch
+
+[60326] máx. 58 letras
+Knee Assault
+
+[60327] máx. 58 letras
+Terrible Blow
+
+[60328] máx. 47 letras
+The Trigger
+
+[60329] máx. 58 letras
+Second Shoot
+
+[60330] máx. 47 letras
+Second Shell
+
+[60331] máx. 58 letras
+Air Trigger
+
+[60332] máx. 58 letras
+Minutes Spike
+
+[60333] máx. 47 letras
+Narrow Spike
+
+[60334] máx. 58 letras
+Blackout
+
+[60335] máx. 44 letras
+Heat Drive
+
+[60336] máx. 7 letras
+*2
+
+[60337] máx. 44 letras
+Chain Drive
+
+[60338] máx. 44 letras
+Crimson Starload
+
+[60339] máx. 58 letras
+Grasping Upper
+
+[60340] máx. 58 letras
+Bust Through
+
+[60341] máx. 58 letras
+High Slash
+
+[60342] máx. 47 letras
+Power Wave
+
+[60343] máx. 58 letras
+Round Wave
+
+[60344] máx. 47 letras
+Burning Knuckle
+
+[60345] máx. 58 letras
+Breaking Brake
+
+[60346] máx. 58 letras
+Power Dunk
+
+[60347] máx. 58 letras
+Rising Tackle
+
+[60348] máx. 58 letras
+Crack Shoot
+
+[60349] máx. 47 letras
+Fire Kick
+
+[60350] máx. 47 letras
+Power Drive
+
+[60351] máx. 47 letras
+Power Shoot
+
+[60352] máx. 47 letras
+Power Charge
+
+[60353] máx. 44 letras
+Power Geyser
+
+[60354] máx. 44 letras
+High-angle Geyser
+
+[60355] máx. 44 letras
+Triple Geyser
+
+[60356] máx. 44 letras
+Buster Wolf
+
+[60357] máx. 58 letras
+STYLISH MOVE 21
+
+[60358] máx. 58 letras
+STYLISH MOVE 22
+
+[60359] máx. 58 letras
+STYLISH MOVE 23
+
+[60360] máx. 58 letras
+STYLISH MOVE 24
+
+[60361] máx. 58 letras
+STYLISH MOVE 25
+
+[60362] máx. 58 letras
+STYLISH MOVE 26
+
+[60363] máx. 58 letras
+Valley Drop
+
+[60364] máx. 58 letras
+Sakazaki Slam
+
+[60365] máx. 58 letras
+Tearing Quake Kick
+
+[60366] máx. 58 letras
+Ripping Shock Slug
+
+[60367] máx. 47 letras
+Tiger Flash Bash
+
+[60368] máx. 58 letras
+Tiger Blast
+
+[60369] máx. 58 letras
+Shrike Gale
+
+[60370] máx. 47 letras
+Whiplash Bash
+
+[60371] máx. 47 letras
+Wild Tiger Terminator
+
+[60372] máx. 47 letras
+Tiger Blast Bash
+
+[60373] máx. 47 letras
+Wild Tiger Thunder Clap
+
+[60374] máx. 58 letras
+Kyokugen Raging Rumba
+
+[60375] máx. 44 letras
+Conquering Crunch
+
+[60376] máx. 44 letras
+Furious Fandango
+
+[60377] máx. 44 letras
+Kyokugen Tiger Blast
+
+[60378] máx. 44 letras
+Conqueror's Blast
+
+[60379] máx. 58 letras
+Dynamite Head Butt
+
+[60380] máx. 58 letras
+Northern Lights Bomb
+
+[60381] máx. 47 letras
+Gatling Attack
+
+[60382] máx. 47 letras
+Vulcan Punch
+
+[60383] máx. 58 letras
+Super Argentine Backbreaker Drubbing
+
+[60384] máx. 58 letras
+Super Argentine Backbreaker
+
+[60385] máx. 58 letras
+Dive Bomber Bop
+
+[60386] máx. 58 letras
+Aerial Dive-bomb Exploding Punch
+
+[60387] máx. 58 letras
+Ralf Kick
+
+[60388] máx. 58 letras
+Cruising Ralf Kick
+
+[60389] máx. 47 letras
+Ralf Tackle
+
+[60390] máx. 58 letras
+Buffalo Ralf
+
+[60391] máx. 44 letras
+Vicious Vulcan Punch
+
+[60392] máx. 44 letras
+Bareback Vulcan Punch
+
+[60393] máx. 44 letras
+Galactica Phantom
+
+[60394] máx. 44 letras
+Bareback Galactica Phantom
+
+[60395] máx. 47 letras
+Rising Galactica
+
+[60396] máx. 58 letras
+Gallanting German
+
+[60397] máx. 58 letras
+Fisherman Buster
+
+[60398] máx. 58 letras
+Death Rake Driver
+
+[60399] máx. 58 letras
+Slide Dash
+
+[60400] máx. 47 letras
+Gatling Attack　First
+
+[60401] máx. 47 letras
+Gatling Attack　Second
+
+[60402] máx. 58 letras
+Gatling Attack　Second-Fake
+
+[60403] máx. 47 letras
+Mounting Tackle
+
+[60404] máx. 58 letras
+Clark Lift
+
+[60405] máx. 58 letras
+Pull Out Crush
+
+[60406] máx. 58 letras
+Rolling Cradle
+
+[60407] máx. 58 letras
+Sleeper Lift (D.D.T.)
+
+[60408] máx. 58 letras
+Frankensteiner
+
+[60409] máx. 58 letras
+Napalm Stretch
+
+[60410] máx. 47 letras
+Shining Wizard
+
+[60411] máx. 58 letras
+Flashing Elbow
+
+[60412] máx. 58 letras
+Pull Out Smash
+
+[60413] máx. 44 letras
+Spinning Power Bomb
+
+[60414] máx. 44 letras
+Ultra Argentine Backbreaker
+
+[60415] máx. 44 letras
+Running Three
+
+[60416] máx. 58 letras
+Neck Crunch Drop
+
+[60417] máx. 58 letras
+Lethal Legs Toss
+
+[60418] máx. 58 letras
+Comet Cascade
+
+[60419] máx. 58 letras
+Nerichage Knockaround
+
+[60420] máx. 58 letras
+Single Wing Slam
+
+[60421] máx. 47 letras
+Flying Swallow Slicer
+
+[60422] máx. 47 letras
+Swooper Kick
+
+[60423] máx. 47 letras
+Aerial Sand Blast
+
+[60424] máx. 58 letras
+Kick of Conquest
+
+[60425] máx. 47 letras
+Climbing Kick
+
+[60426] máx. 58 letras
+Tidal Wave Whap
+
+[60427] máx. 44 letras
+Phoenix Kick
+
+[60428] máx. 44 letras
+Phoenix Heaven Kick
+
+[60429] máx. 44 letras
+Furious Feet of the Phoenix
+
+[60430] máx. 44 letras
+Smothering　Phoenix Kick
+
+[60431] máx. 58 letras
+STYLISH MOVE 27
+
+[60432] máx. 58 letras
+STYLISH MOVE 28
+
+[60433] máx. 58 letras
+STYLISH MOVE 29
+
+[60434] máx. 58 letras
+STYLISH MOVE 30
+
+[60435] máx. 58 letras
+STYLISH MOVE 31
+
+[60436] máx. 58 letras
+STYLISH MOVE 32
+
+[60437] máx. 58 letras
+Shiranui Steel Press
+
+[60438] máx. 58 letras
+Windmill Waster
+
+[60439] máx. 58 letras
+Dream Blossoms
+
+[60440] máx. 58 letras
+Peach Blossom Bounce
+
+[60441] máx. 58 letras
+Swallow Saturnalia
+
+[60442] máx. 58 letras
+Red Crane Strut
+
+[60443] máx. 58 letras
+Mammoth Windmill Drop
+
+[60444] máx. 58 letras
+Floating Feathers
+
+[60445] máx. 58 letras
+Puny Plum Punt
+
+[60446] máx. 47 letras
+Folding Fan Fandango
+
+[60447] máx. 58 letras
+Rising Dragon Flamefest
+
+[60448] máx. 58 letras
+Nocturnal Plover
+
+[60449] máx. 47 letras
+Dragon Flame Romp
+
+[60450] máx. 58 letras
+Deadly Ninja Bees
+
+[60451] máx. 47 letras
+Solar Flash Dance
+
+[60452] máx. 58 letras
+Flying Squirrel Furiante
+
+[60453] máx. 44 letras
+Blossom Storm
+
+[60454] máx. 44 letras
+Phoenix Dance
+
+[60455] máx. 44 letras
+Super Deadly Ninja Bees
+
+[60456] máx. 44 letras
+Blossom Blizzard
+
+[60457] máx. 58 letras
+Bit Through
+
+[60458] máx. 58 letras
+Psychic Through
+
+[60459] máx. 58 letras
+Psychic Shoot
+
+[60460] máx. 58 letras
+Phoenix Bomb
+
+[60461] máx. 47 letras
+Psycho Ball Attack
+
+[60462] máx. 47 letras
+Psycho Shoot
+
+[60463] máx. 47 letras
+Psycho Sword
+
+[60464] máx. 58 letras
+Psycho Reflector
+
+[60465] máx. 47 letras
+ν Psycho Reflector
+
+[60466] máx. 58 letras
+Psychic Teleport
+
+[60467] máx. 44 letras
+Shining Crystal Bit
+
+[60468] máx. 44 letras
+Crystal Shoot
+
+[60469] máx. 44 letras
+Phoenix Fang Arrow
+
+[60470] máx. 44 letras
+Guardian Crystal
+
+[60471] máx. 44 letras
+Healing Athena
+
+[60472] máx. 58 letras
+Satanic Slap
+
+[60473] máx. 58 letras
+Silent Slam
+
+[60474] máx. 58 letras
+Swallow Slam
+
+[60475] máx. 47 letras
+Tiger Flash Blast
+
+[60476] máx. 58 letras
+Yuri's Double Super Upper
+
+[60477] máx. 58 letras
+Fang of Darkness (Yuri's Triple Super Upper)
+
+[60478] máx. 58 letras
+Dreamflight Fang (Yuri's Finishing Upper)
+
+[60479] máx. 58 letras
+Thunderbolt Blast
+
+[60480] máx. 47 letras
+Pulverizing Shatter Slam
+
+[60481] máx. 47 letras
+Super Beer Bottle Slicer
+
+[60482] máx. 47 letras
+The 100 Blows
+
+[60483] máx. 44 letras
+Flying Phoenix Kick
+
+[60484] máx. 44 letras
+Rising Conquering Crunch
+
+[60485] máx. 44 letras
+Hardcore Super Upper
+
+[60486] máx. 58 letras
+Reverse Flayer
+
+[60487] máx. 58 letras
+Double Reverse Flayer
+
+[60488] máx. 58 letras
+Gaishiki Lunar Rebellion
+
+[60489] máx. 58 letras
+Gaishiki 100 Slashes
+
+[60490] máx. 47 letras
+Exorcism
+
+[60491] máx. 58 letras
+Cleansing Nirvana
+
+[60492] máx. 58 letras
+Demon Scorcher 100
+
+[60493] máx. 47 letras
+Blue Blossom
+
+[60494] máx. 58 letras
+Crescent Moon Crunch
+
+[60495] máx. 58 letras
+Winds of Waste
+
+[60496] máx. 44 letras
+Rage of the 8 Maidens
+
+[60497] máx. 44 letras
+Bloom of the Wolf
+
+[60498] máx. 44 letras
+Calamitous Zephyr
+
+[60499] máx. 44 letras
+Elemental Art of the Trinity
+
+[60500] máx. 58 letras
+Elbow Slam Shockwave
+
+[60501] máx. 58 letras
+Body Slam
+
+[60502] máx. 58 letras
+Cascading Moon
+
+[60503] máx. 58 letras
+Dark Moon
+
+[60504] máx. 58 letras
+Floating Moon
+
+[60505] máx. 47 letras
+Sobat
+
+[60506] máx. 47 letras
+Slide
+
+[60507] máx. 47 letras
+Rising Sun
+
+[60508] máx. 47 letras
+Redeeming Tiger Moon
+
+[60509] máx. 47 letras
+Tiger Moon of Final Redemption
+
+[60510] máx. 47 letras
+Punishing Tiger Moon
+
+[60511] máx. 47 letras
+Punishing Tiger Moon Coup de Grace
+
+[60512] máx. 47 letras
+Penitent Tiger Moon
+
+[60513] máx. 47 letras
+Lunar Flow
+
+[60514] máx. 47 letras
+True Moon
+
+[60515] máx. 47 letras
+Bow Moon
+
+[60516] máx. 47 letras
+Arrow Moon
+
+[60517] máx. 47 letras
+Bowstring Moon
+
+[60518] máx. 47 letras
+Mid-Torso Crusher
+
+[60519] máx. 58 letras
+Upper Torso Crusher B
+
+[60520] máx. 47 letras
+Tripper
+
+[60521] máx. 44 letras
+Two-Fisted Rising Sun
+
+[60522] máx. 44 letras
+Drifting Moon
+
+[60523] máx. 44 letras
+7 Flash Torso Grab
+
+[60524] máx. 44 letras
+Temporal Rain, Chaotic Chrysanthemum
+
+[60525] máx. 58 letras
+Fatal Disruptor
+
+[60526] máx. 58 letras
+Vacuum Burst
+
+[60527] máx. 58 letras
+Back Slash
+
+[60528] máx. 58 letras
+Double Fang
+
+[60529] máx. 58 letras
+Overhead Kick
+
+[60530] máx. 47 letras
+Cyclone Punch
+
+[60531] máx. 47 letras
+Double Cyclone Punch
+
+[60532] máx. 58 letras
+New Double Cyclone Punch
+
+[60533] máx. 47 letras
+Hard Edge
+
+[60534] máx. 47 letras
+Dunking Rage Run
+
+[60535] máx. 58 letras
+Shifting Rage Run
+
+[60536] máx. 47 letras
+Upper Rage Run
+
+[60537] máx. 47 letras
+Upper Crack Counter
+
+[60538] máx. 47 letras
+Lower Crack Counter
+
+[60539] máx. 58 letras
+Vacuum Slam
+
+[60540] máx. 58 letras
+Demonic Drubbing
+
+[60541] máx. 58 letras
+Breaking
+
+[60542] máx. 44 letras
+Raging Storm
+
+[60543] máx. 44 letras
+Shining Knuckle
+
+[60544] máx. 44 letras
+Max Version Shining Knuckle
+
+[60545] máx. 44 letras
+Neo Raging Storm
+
+[60546] máx. 44 letras
+Neo Deadly Rave
+
+[60547] máx. 58 letras
+Leona Crash
+
+[60548] máx. 58 letras
+Order Backlash
+
+[60549] máx. 58 letras
+Heidern Inferno
+
+[60550] máx. 58 letras
+Flip Flop
+
+[60551] máx. 58 letras
+Blinking Dunk
+
+[60552] máx. 58 letras
+Stinger
+
+[60553] máx. 47 letras
+Moon Slasher
+
+[60554] máx. 58 letras
+Baltic Launcher
+
+[60555] máx. 47 letras
+Grand Saber
+
+[60556] máx. 47 letras
+Gliding Buster
+
+[60557] máx. 47 letras
+X-Calibur
+
+[60558] máx. 47 letras
+Earring Explosive 1
+
+[60559] máx. 58 letras
+Earring Bakudan 2: Heart Attack
+
+[60560] máx. 44 letras
+V-Slasher
+
+[60561] máx. 44 letras
+Grateful Dead
+
+[60562] máx. 44 letras
+Rebel Spark
+
+[60563] máx. 44 letras
+Gravity Storm
+
+[60564] máx. 58 letras
+White-hot Whop
+
+[60565] máx. 58 letras
+Bone Basher
+
+[60566] máx. 47 letras
+Luminescent Lash
+
+[60567] máx. 47 letras
+Winds of Pain
+
+[60568] máx. 47 letras
+Thunderbolt Thrash
+
+[60569] máx. 58 letras
+Upper Dragon Snatch
+
+[60570] máx. 58 letras
+Lower Dragon Snatch
+
+[60571] máx. 47 letras
+Omnidirectional Cluster Bomb
+
+[60572] máx. 58 letras
+Captive Serpent Jab
+
+[60573] máx. 47 letras
+Crushing Dragon
+
+[60574] máx. 44 letras
+Surreptitious Punch of the Thundergod
+
+[60575] máx. 44 letras
+Hallowed Slug of the Heavenly Conqueror
+
+[60576] máx. 44 letras
+Celestial Slam of Odin
+
+[60577] máx. 58 letras
+Ein Punch
+
+[60578] máx. 58 letras
+Body Werfen
+
+[60579] máx. 58 letras
+Capricious Style
+
+[60580] máx. 47 letras
+Piledriver Dynamisch
+
+[60581] máx. 58 letras
+Zart Zap
+
+[60582] máx. 47 letras
+Erst
+
+[60583] máx. 47 letras
+Zweitens
+
+[60584] máx. 58 letras
+Drittens Fliegen
+
+[60585] máx. 58 letras
+Drittens Fahren
+
+[60586] máx. 47 letras
+Welle Leiten
+
+[60587] máx. 47 letras
+Schlau Outburst
+
+[60588] máx. 58 letras
+Swelling Danzen
+
+[60589] máx. 44 letras
+Big Mittwoch
+
+[60590] máx. 44 letras
+Extreme Leidenschaft
+
+[60591] máx. 44 letras
+Double Mittwoch
+
+[60592] máx. 58 letras
+STYLISH MOVE 33
+
+[60593] máx. 58 letras
+STYLISH MOVE 34
+
+[60594] máx. 58 letras
+STYLISH MOVE 35
+
+[60595] máx. 58 letras
+STYLISH MOVE 36
+
+[60596] máx. 58 letras
+STYLISH MOVE 37
+
+[60597] máx. 58 letras
+STYLISH MOVE 38
+
+[60598] máx. 58 letras
+STYLISH MOVE 39
+
+[60599] máx. 58 letras
+STYLISH MOVE 40
+
+[60600] máx. 58 letras
+STYLISH MOVE 41
+
+[60601] máx. 58 letras
+STYLISH MOVE 42
+
+[60602] máx. 58 letras
+Caph Slam
+
+[60603] máx. 58 letras
+Duhr Drop
+
+[60604] máx. 47 letras
+Assault Type ι: Syrma
+
+[60605] máx. 58 letras
+Assault Type з: Moerae
+
+[60606] máx. 61 letras
+Assault Type з: Moerae,
+
+[60607] máx. 47 letras
+Assault Type η: Zaniah
+
+[60608] máx. 58 letras
+Assault Type γ: Sadachbia
+
+[60609] máx. 47 letras
+Assault Type δ: Yed Prior
+
+[60610] máx. 47 letras
+Assault Type ε: Psdterior
+
+[60611] máx. 58 letras
+Assault Type σ: Al Niyat
+
+[60612] máx. 58 letras
+Assault Type π: Azelfafage
+
+[60613] máx. 44 letras
+Assault Type λ: Shaula
+
+[60614] máx. 44 letras
+Assault Type μ: Baraki
+
+[60615] máx. 44 letras
+Assault Type ν: Sariel
+
+[60616] máx. 44 letras
+Assault Type β: Al Tarf
+
+[60617] máx. 44 letras
+Assault Type ω: Alecto
+
+[60618] máx. 58 letras
+Filly Throw
+
+[60619] máx. 58 letras
+Pony Throw
+
+[60620] máx. 58 letras
+One Revolution
+
+[60621] máx. 58 letras
+Kitten Style
+
+[60622] máx. 58 letras
+Fire Shot
+
+[60623] máx. 47 letras
+Windstorm
+
+[60624] máx. 58 letras
+Defoliation
+
+[60625] máx. 58 letras
+Lightning Bolt
+
+[60626] máx. 44 letras
+Meteo-Strike
+
+[60627] máx. 44 letras
+Explosion
+
+[60628] máx. 44 letras
+Thunderbolt
+
+[60629] máx. 44 letras
+Magical Healing
+
+[60630] máx. 44 letras
+Heartful Present
+
+[60631] máx. 58 letras
+Crack Up
+
+[60632] máx. 58 letras
+Treadmill
+
+[60633] máx. 47 letras
+Power Axe
+
+[60634] máx. 58 letras
+Seismic Impact
+
+[60635] máx. 47 letras
+Tall Hammer
+
+[60636] máx. 47 letras
+Dive Bomber
+
+[60637] máx. 47 letras
+Swivel Gun
+
+[60638] máx. 44 letras
+Sledgehammer
+
+[60639] máx. 44 letras
+Minefield
+
+[60640] máx. 44 letras
+Gravitational Wave
+
+[60641] máx. 44 letras
+Ground Zero
+
+[60642] máx. 44 letras
+Volcanic Bomb
+
+[60643] máx. 58 letras
+Ice Coffin
+
+[60644] máx. 58 letras
+Step Rudder
+
+[60645] máx. 58 letras
+One Inch
+
+[60646] máx. 58 letras
+Sliding Shot
+
+[60647] máx. 47 letras
+Diamond Breath
+
+[60648] máx. 47 letras
+Critical Cold
+
+[60649] máx. 58 letras
+Crow Bites
+
+[60650] máx. 58 letras
+Counter Shell
+
+[60651] máx. 47 letras
+Ray Spin
+
+[60652] máx. 44 letras
+Diamond Edge
+
+[60653] máx. 44 letras
+MAX Diamond Edge
+
+[60654] máx. 44 letras
+Freezing Execution
+
+[60655] máx. 58 letras
+Hades Heave
+
+[60656] máx. 58 letras
+The Big One
+
+[60657] máx. 58 letras
+Soaring Crackdown Cane
+
+[60658] máx. 47 letras
+Mid-Section Club Cruncher
+
+[60659] máx. 47 letras
+Whirlwind Cudgel
+
+[60660] máx. 47 letras
+Dropping Sparrow
+
+[60661] máx. 47 letras
+Homing Fire Dragon Cane
+
+[60662] máx. 47 letras
+Homing Water Dragon Cane
+
+[60663] máx. 44 letras
+Super Fire Wheel
+
+[60664] máx. 44 letras
+Crimson Lotus Bludgeoning
+
+[60665] máx. 44 letras
+Mighty Whirlwind
+
+[60666] máx. 58 letras
+Nagase Stomp
+
+[60667] máx. 58 letras
+Hunting Peach
+
+[60668] máx. 47 letras
+Unrelenting Fire
+
+[60669] máx. 58 letras
+Nagase Spiral
+
+[60670] máx. 58 letras
+Hyperdrive Nagase Spiral
+
+[60671] máx. 47 letras
+Tricky Rounder
+
+[60672] máx. 58 letras
+Tricky Braking
+
+[60673] máx. 47 letras
+Aerial Tricky
+
+[60674] máx. 58 letras
+Shooting Star
+
+[60675] máx. 58 letras
+Aerial Spiral
+
+[60676] máx. 44 letras
+Punishment Mode--TYPE: Mega Slash
+
+[60677] máx. 44 letras
+Punishment Mode--TYPE: Trick Spiral
+
+[60678] máx. 44 letras
+Punishment Mode--TYPE: Energy Vacuum
+
+[60679] máx. 44 letras
+Punishment Mode--TYPE: Poison Beat
+
+[60680] máx. 44 letras
+Punishment Mode--TYPE: Maximum Spiral
+
+[60681] máx. 44 letras
+Punishment Mode--TYPE: Mirage Assault
+
+[60682] máx. 44 letras
+Punishment Mode--TYPE: Stealth
+
+[60683] máx. 58 letras
+Night Lull Finale
+
+[60684] máx. 58 letras
+Windy Rondeau
+
+[60685] máx. 58 letras
+Forward Angelic Ad Lib
+
+[60686] máx. 58 letras
+Backward Angelic Ad Lib
+
+[60687] máx. 58 letras
+Frontal Angelic Ad Lib
+
+[60688] máx. 58 letras
+Inner Angelic Ad Lib
+
+[60689] máx. 47 letras
+Quartet of Oblivion
+
+[60690] máx. 58 letras
+＃ (Sharp)
+
+[60691] máx. 58 letras
+♭ (Flat)
+
+[60692] máx. 58 letras
+♮ (Natural)
+
+[60693] máx. 47 letras
+Requiem for a Moth
+
+[60694] máx. 58 letras
+Treacherous Ballade
+
+[60695] máx. 58 letras
+New Moon Nocturne
+
+[60696] máx. 58 letras
+Helix Prelude
+
+[60697] máx. 47 letras
+Angel Wing Waltz
+
+[60698] máx. 58 letras
+Fraudulent Fugue
+
+[60699] máx. 44 letras
+Fanfare of Hope
+
+[60700] máx. 44 letras
+Minuet of Damnation
+
+[60701] máx. 44 letras
+Overture to Farewell
+
+[60702] máx. 58 letras
+Temptation
+
+[60703] máx. 58 letras
+Transience
+
+[60704] máx. 58 letras
+Turn of the Wheel
+
+[60705] máx. 58 letras
+Piercing Lance
+
+[60706] máx. 47 letras
+Divine Folly
+
+[60707] máx. 47 letras
+Raw Talons
+
+[60708] máx. 58 letras
+Flames of Fate
+
+[60709] máx. 58 letras
+Nirvana
+
+[60710] máx. 44 letras
+Dark Rending
+
+[60711] máx. 44 letras
+Hell's Standard
+
+[60712] máx. 44 letras
+Hellacious Slice
+
+[60713] máx. 58 letras
+Terrestrial Flash
+
+[60714] máx. 58 letras
+Thunderclap
+
+[60715] máx. 47 letras
+Scorching Flame Attack
+
+[60716] máx. 58 letras
+Feint
+
+[60717] máx. 47 letras
+Triple Threat Attack Phase 1
+
+[60718] máx. 47 letras
+Triple Threat Attack Phase 2
+
+[60719] máx. 47 letras
+Triple Threat Attack Phase 3
+
+[60720] máx. 47 letras
+Triple Threat Attack Phase 3 (Modified)
+
+[60721] máx. 47 letras
+Flying Kick
+
+[60722] máx. 44 letras
+Heavenly Phoenix Dancing Stomp
+
+[60723] máx. 58 letras
+Enveloping Exorcism
+
+[60724] máx. 58 letras
+Hellacious Harp
+
+[60725] máx. 58 letras
+Organ Burster
+
+[60726] máx. 58 letras
+Circular Slayer
+
+[60727] máx. 58 letras
+Carving Feet
+
+[60728] máx. 58 letras
+Heat Wave
+
+[60729] máx. 47 letras
+Exploding Dragon Blast
+
+[60730] máx. 58 letras
+Ninja Shrike Dash
+
+[60731] máx. 58 letras
+Ninja Shrike Dash-Satsu-
+
+[60732] máx. 47 letras
+Chunk o' Flame
+
+[60733] máx. 47 letras
+Cicada Larva Slice
+
+[60734] máx. 47 letras
+Flying Cicada Dance
+
+[60735] máx. 58 letras
+Shadows of the Self
+
+[60736] máx. 59 letras
+Demonic Self-Sacrifice Stratagem (Terrestrial Slash)
+
+[60737] máx. 59 letras
+Self-Sacrifice Stratagem of Buddha (Aerial Dance)
+
+[60738] máx. 58 letras
+Ninja Windsplitter
+
+[60739] máx. 44 letras
+True Shrike Dash
+
+[60740] máx. 44 letras
+Forbidden Cloud of Concealment
+
+[60741] máx. 44 letras
+Forbidden Encompassing Destruction
+
+[60742] máx. 58 letras
+Mopping Up & Taking Names
+
+[60743] máx. 58 letras
+Swooping Crackdown Cane
+
+[60744] máx. 58 letras
+Blitzkrieg Crackdown Cane
+
+[60745] máx. 44 letras
+Super Cold Wind Wheel
+
+[60746] máx. 44 letras
+Tyro's Tantrum
+
+[60747] máx. 58 letras
+Brave Tornado
+
+[60748] máx. 58 letras
+Dragonfly
+
+[60749] máx. 58 letras
+Rushing Horn
+
+[60750] máx. 47 letras
+Wild Fang
+
+[60751] máx. 58 letras
+Rolling Tomahawk
+
+[60752] máx. 58 letras
+Sparrow Eagle
+
+[60753] máx. 47 letras
+Scud Wolf
+
+[60754] máx. 47 letras
+Pao Pao Shower
+
+[60755] máx. 47 letras
+Ballistic Butterfly
+
+[60756] máx. 47 letras
+Hawk Fang
+
+[60757] máx. 44 letras
+Rolling Armadillo
+
+[60758] máx. 44 letras
+Bestial Rush
+
+[60759] máx. 44 letras
+Wild Dance
+
+[60760] máx. 58 letras
+Homicidal Slam
+
+[60761] máx. 58 letras
+Kick of Fangs
+
+[60762] máx. 58 letras
+Immovable Fist
+
+[60763] máx. 58 letras
+Demonic Immovable Fist
+
+[60764] máx. 47 letras
+Gale Fist
+
+[60765] máx. 47 letras
+Double Gale Fist
+
+[60766] máx. 58 letras
+Whirlwind Slam
+
+[60767] máx. 47 letras
+Evil Illusion Slam
+
+[60768] máx. 58 letras
+Upper Body Slam
+
+[60769] máx. 58 letras
+Mid-Section Body Slam
+
+[60770] máx. 47 letras
+Lower Body Blow
+
+[60771] máx. 58 letras
+Shrieking Lightning Shockwave
+
+[60772] máx. 44 letras
+Raising Storm
+
+[60773] máx. 44 letras
+Rashomon
+
+[60774] máx. 44 letras
+Deadly Rave
+
+[60775] máx. 58 letras
+Glory of Sephiroth
+
+[60776] máx. 58 letras
+Qliphoth's Void
+
+[60777] máx. 58 letras
+Ring of Ouroboros
+
+[60778] máx. 47 letras
+Demiurge Thunderbolt
+
+[60779] máx. 58 letras
+Rites of the Demiurge
+
+[60780] máx. 47 letras
+Melancholic Mercurius
+
+[60781] máx. 47 letras
+Salamander's Embrace
+
+[60782] máx. 58 letras
+Lillith's Temptation
+
+[60783] máx. 44 letras
+Rage of the Demiurges
+
+[60784] máx. 44 letras
+Hammer of the Demiurges
+
+[60785] máx. 44 letras
+The Silence of Mercurius
+
+[60786] máx. 44 letras
+Ebony Moon of Hecate
+
+[60787] máx. 58 letras
+Tea Time
+
+[60788] máx. 58 letras
+Fio's Stomp
+
+[60789] máx. 58 letras
+Cutting Tong Fa
+
+[60790] máx. 58 letras
+Tactical Tong Fa
+
+[60791] máx. 47 letras
+Terrestrial Heavy Machine Gun
+
+[60792] máx. 47 letras
+Anti-air Heavy Machine Gun
+
+[60793] máx. 47 letras
+K:A:M:I:K:A:Z:E
+
+[60794] máx. 47 letras
+Type G Grenade
+
+[60795] máx. 47 letras
+Type G Fire Bomb
+
+[60796] máx. 58 letras
+Type A Grenade
+
+[60797] máx. 58 letras
+Type A Fire Bomb
+
+[60798] máx. 44 letras
+SPECIAL MISSION: Swing Tomahawk
+
+[60799] máx. 44 letras
+SPECIAL MISSION: Tong Fa Setup
+
+[60800] máx. 44 letras
+SPECIAL MISSION: Drop Shot
+
+[60801] máx. 44 letras
+SPECIAL MISSION: Double Machine Gun
+
+[60802] máx. 44 letras
+FINAL MISSION: Fio Fio Time!
+
+[60803] máx. 58 letras
+Bye-Bye Land Lubber!
+
+[60804] máx. 58 letras
+Spiraling Neck Lock
+
+[60805] máx. 58 letras
+Falling Crash
+
+[60806] máx. 47 letras
+Buffles
+
+[60807] máx. 47 letras
+Die Hinder
+
+[60808] máx. 47 letras
+Crazy Ivan
+
+[60809] máx. 58 letras
+Gulf Tomahawk
+
+[60810] máx. 58 letras
+Bluebeard's Troth
+
+[60811] máx. 58 letras
+Harrier Bee
+
+[60812] máx. 44 letras
+Tempest of Torpedoes
+
+[60813] máx. 44 letras
+Aurora
+
+[60814] máx. 44 letras
+Mademoiselle Ennui
+
+[60815] máx. 58 letras
+Buster Throw
+
+[60816] máx. 47 letras
+Power-Charged Elbow
+
+[60817] máx. 44 letras
+Power Stream
+
+[60818] máx. 44 letras
+Rising Beat
+
+[60819] máx. 58 letras
+Evasion
+
+[60820] máx. 58 letras
+Spirit Builder
+
+[60821] máx. 58 letras
+Demon Incinerator 100
+
+[60822] máx. 47 letras
+Improved Style 75
+
+[60823] máx. 58 letras
+Nebulous Gyration
+
+[60824] máx. 47 letras
+Plover Picker
+
+[60825] máx. 47 letras
+Crescent Moon Flash
+
+[60826] máx. 44 letras
+Repressed Serpent of the Kusangi 108
+
+[60827] máx. 44 letras
+Way of 180
+
+[60828] máx. 44 letras
+Spontaneous Final Judgment
+
+[60829] máx. 58 letras
+Kyokugen Spiral Smash
+
+[60830] máx. 58 letras
+Rook Romp
+
+[60831] máx. 58 letras
+Katsura Whip Whop
+
+[60832] máx. 58 letras
+Evil Doer Stampout
+
+[60833] máx. 58 letras
+Cardiac Arrest Spirit Blast
+
+[60834] máx. 58 letras
+Demolition Upper
+
+[60835] máx. 47 letras
+Initiate's Chiseling
+
+[60836] máx. 58 letras
+Initiate's Chaos Kick
+
+[60837] máx. 47 letras
+Fists of the Ascetic Serpent
+
+[60838] máx. 44 letras
+Ultimate Conquering Crunch
+
+[60839] máx. 44 letras
+Initiate's Furious Fandango
+
+[60840] máx. 44 letras
+Initiate's Genuine Demon God Jab
+
+[60841] máx. 44 letras
+Initiate's Deadly Tiger Pride
+
+[60842] máx. 58 letras
+Gung-ho Dynamite Head Butt
+
+[60843] máx. 58 letras
+Gung-ho Northern Lights Bomb
+
+[60844] máx. 47 letras
+Gung-ho Gatling Attack
+
+[60845] máx. 58 letras
+Gung-ho Dive Bomber Bop
+
+[60846] máx. 58 letras
+Gung-ho Aerial Dive-bomb Exploding Punch
+
+[60847] máx. 58 letras
+Gung-ho Ralf Kick
+
+[60848] máx. 47 letras
+Gung-ho Ralf Tackle
+
+[60849] máx. 58 letras
+Gung-ho Buffalo Ralf
+
+[60850] máx. 47 letras
+Gung-ho Block Breaker
+
+[60851] máx. 58 letras
+Gung-ho Guardian Style
+
+[60852] máx. 44 letras
+Gung-ho Vicious Vulcan Punch
+
+[60853] máx. 44 letras
+Gung-ho Bareback Vulcan Punch
+
+[60854] máx. 44 letras
+Gung-ho Galactica Phantom
+
+[60855] máx. 44 letras
+Gung-ho Bareback Galactica Phantom
+
+[60856] máx. 47 letras
+Gung-ho Rising Galactica
+
+[60857] máx. 58 letras
+Hyena Throw
+
+[60858] máx. 58 letras
+Romance of the Hyena
+
+[60859] máx. 58 letras
+Hyena Sovate
+
+[60860] máx. 58 letras
+Hyena Uppercut
+
+[60861] máx. 47 letras
+Hyena's Deal
+
+[60862] máx. 58 letras
+Hyena Gyro
+
+[60863] máx. 47 letras
+Hyena Dash
+
+[60864] máx. 47 letras
+Diving Hyena
+
+[60865] máx. 47 letras
+Rolling Hyena
+
+[60866] máx. 47 letras
+Flying Hyena Attack
+
+[60867] máx. 47 letras
+Springing Hyena
+
+[60868] máx. 44 letras
+This Century's Most Fearsome Acting
+
+[60869] máx. 44 letras
+This Century's Wildest Sucker Punch!
+
+[60870] máx. 44 letras
+Hyena's Ultimate Event!
+
+[60871] máx. 44 letras
+Hyena's "Hail Mary" Punch!
+

@@ -1,0 +1,31 @@
+# Code and data of the game, made by the installation. They belong to SNK: NEVER publish them.
+# Codigo e dados do jogo, criados na instalacao. Pertencem a SNK: NUNCA publique.
+/build/
+/generated/
+/games/
+*.iso
+*.chd
+*.cue
+*.elf
+*.65
+*.ps2
+*.mcd
+*.state
+*.sstate
+*.dmp
+
+# Built programs and downloaded tools / Programas compilados e ferramentas baixadas
+*.exe
+*.dll
+*.o
+*.a
+/tools/
+/downloads/
+/third_party/
+*.zip
+__pycache__/
+
+# Options of each PC / Opcoes de cada PC
+/launcher.ini
+/versao-recomp.txt
+/instalado.txt

@@ -1,0 +1,1708 @@
+﻿
+;;;;;;;; Ficha do personagem ;;;;;;;;
+[40001] máx. 37 letras
+NOME
+Kyo Kusanagi
+ANIVERSÁRIO
+12/12
+ALTURA
+1,75 m
+PESO
+75 kg
+TIPO SANGUÍNEO
+B(Rh-)
+ORIGEM
+Japão
+ESTILO DE LUTA
+Artes Ancestrais Kusanagi
++ estilo próprio de
+boxe chinês
+HOBBIES
+Escrever poesia
+COISAS FAVORITAS
+A moto e a
+namorada (Yuki)
+GOSTA DE
+Peixe grelhado
+NÃO GOSTA DE
+Esforço
+HABILIDADES
+Hóquei no gelo
+APELIDO
+A Chama Purificadora
+
+[40002] máx. 37 letras
+NOME
+Maxima
+ANIVERSÁRIO
+2/03
+ALTURA
+2,01 m
+PESO
+214 kg
+TIPO SANGUÍNEO
+A
+ORIGEM
+Canadá
+ESTILO DE LUTA
+Artes de combate estilo M
+HOBBIES
+Viajar de moto
+COISAS FAVORITAS
+As costeletas
+GOSTA DE
+Qualquer tipo de doce
+(agora louco por rocambole)
+NÃO GOSTA DE
+Soja fermentada e
+gente que pede a opinião dele
+HABILIDADES
+Rúgbi
+APELIDO
+A Arma Humana de Aço
+
+[40003] máx. 37 letras
+NOME
+K'
+ANIVERSÁRIO
+Desconhecido
+ALTURA
+1,83 m
+PESO
+65 kg
+TIPO SANGUÍNEO
+Desconhecido
+ORIGEM
+Desconhecido
+ESTILO DE LUTA
+Pura violência
+HOBBIES
+Nenhum
+COISAS FAVORITAS
+Nenhum
+GOSTA DE
+Carne seca
+NÃO GOSTA DE
+KOF
+Doces
+HABILIDADES
+Nenhum
+APELIDO
+O K Melhorado
+
+[40004] máx. 37 letras
+NOME
+Terry Bogard
+ANIVERSÁRIO
+15/03
+ALTURA
+1,83 m
+PESO
+77 kg
+TIPO SANGUÍNEO
+O
+ORIGEM
+EUA
+ESTILO DE LUTA
+Artes marciais
+HOBBIES
+Jogar videogame e
+pescar
+COISAS FAVORITAS
+As luvas do Jeff, lembrança
+GOSTA DE
+Fast food
+NÃO GOSTA DE
+Lesmas
+HABILIDADES
+Basquete
+APELIDO
+O Herói de Southtown
+
+[40005] máx. 37 letras
+NOME
+Ryo Sakazaki
+ANIVERSÁRIO
+2/08
+ALTURA
+1,75 m
+PESO
+75 kg
+TIPO SANGUÍNEO
+O
+ORIGEM
+Japão
+ESTILO DE LUTA
+Karatê Kyokugen
+HOBBIES
+Carpintaria caseira
+Cultivar horta em casa
+COISAS FAVORITAS
+A moto que ele
+mesmo restaurou
+GOSTA DE
+Bolinhos de arroz
+Soja fermentada
+NÃO GOSTA DE
+Picles
+Insetos com muitas patas
+HABILIDADES
+Sumô
+APELIDO
+O Dragão Invencível
+
+[40006] máx. 37 letras
+NOME
+Ralf Jones
+ANIVERSÁRIO
+25/08
+ALTURA
+1,88 m
+PESO
+110 kg
+TIPO SANGUÍNEO
+A
+ORIGEM
+EUA
+ESTILO DE LUTA
+Artes marciais
++ Técnicas de assassinato Heidern
+HOBBIES
+Colecionar facas
+COISAS FAVORITAS
+Medalha dada pelo Presidente
+GOSTA DE
+Chiclete
+NÃO GOSTA DE
+Cobras
+HABILIDADES
+Beisebol
+APELIDO
+O Exército de Um Homem Só
+
+[40007] máx. 37 letras
+NOME
+Clark Still
+ANIVERSÁRIO
+7/05
+ALTURA
+1,85 m
+PESO
+105 kg
+TIPO SANGUÍNEO
+A
+ORIGEM
+EUA
+ESTILO DE LUTA
+Artes marciais
++ Técnicas de assassinato Heidern
+HOBBIES
+Colecionar armas
+COISAS FAVORITAS
+Os óculos escuros
+GOSTA DE
+Aveia
+NÃO GOSTA DE
+Lesmas
+HABILIDADES
+Luta livre
+APELIDO
+O Durão Tranquilo
+
+[40008] máx. 37 letras
+NOME
+Chae Lim
+ANIVERSÁRIO
+5/05
+ALTURA
+1,68 m
+PESO
+60 kg
+TIPO SANGUÍNEO
+O
+ORIGEM
+Coreia do Sul
+ESTILO DE LUTA
+Taekwondo
+HOBBIES
+Provar as barracas de comida
+do mercado de Dongdaemun
+COISAS FAVORITAS
+As luvas de luta que
+ganhou do mestre Kim
+GOSTA DE
+Ursinhos de pelúcia
+NÃO GOSTA DE
+Mentirosos
+HABILIDADES
+Boa em costura
+(faz todas as suas roupas)
+APELIDO
+A Brisa do Taekwondo
+
+[40009] máx. 37 letras
+NOME
+Mai Shiranui
+ANIVERSÁRIO
+1/01
+ALTURA
+1,63 m
+PESO
+50 kg
+TIPO SANGUÍNEO
+B
+ORIGEM
+Japão
+ESTILO DE LUTA
+Artes ninja
+Shiranui
+HOBBIES
+Cozinhar
+COISAS FAVORITAS
+O enfeite de cabelo
+da falecida tia,
+uma lembrança
+GOSTA DE
+Bolinho de arroz com legumes
+NÃO GOSTA DE
+Aranhas
+HABILIDADES
+Hanetsuki, a
+peteca japonesa
+(badminton japonês)
+APELIDO
+A Ninja Encantadora
+
+[40010] máx. 37 letras
+NOME
+Athena Asamiya
+ANIVERSÁRIO
+14/03
+ALTURA
+1,60 m
+PESO
+50 kg
+TIPO SANGUÍNEO
+B
+ORIGEM
+Japão
+ESTILO DE LUTA
+Poder psíquico + boxe chinês
+HOBBIES
+Astrologia
+Digitar mensagens bem rápido
+COISAS FAVORITAS
+O jogo de chá e
+cartas dos fãs
+GOSTA DE
+Doce de feijão em folha
+NÃO GOSTA DE
+Gafanhotos
+HABILIDADES
+Lacrosse
+APELIDO
+A Eterna Idol Psíquica
+
+[40011] máx. 37 letras
+NOME
+Yuri Sakazaki
+ANIVERSÁRIO
+7/12
+ALTURA
+1,65 m
+PESO
+50 kg
+TIPO SANGUÍNEO
+A
+ORIGEM
+Japão
+ESTILO DE LUTA
+Karatê Kyokugen (com um
+toque da própria Yuri)
+HOBBIES
+Inventar receitas
+karaokê
+COISAS FAVORITAS
+Os amigos e
+um par de brincos de pérola,
+lembrança da
+falecida mãe
+GOSTA DE
+Curry suave
+Umê em conserva (caseiro)
+NÃO GOSTA DE
+Polvos
+homens indecisos
+HABILIDADES
+Softbol
+APELIDO
+A Inovadora do Kyokugen
+
+[40012] máx. 37 letras
+NOME
+Iori Yagami
+ANIVERSÁRIO
+25/03
+ALTURA
+1,83 m
+PESO
+79 kg
+TIPO SANGUÍNEO
+O
+ORIGEM
+Japão
+ESTILO DE LUTA
+Artes marciais ancestrais
+Yagami + puro instinto
+(baseadas no estilo Kusanagi)
+HOBBIES
+Tocar na banda
+COISAS FAVORITAS
+Nenhum
+GOSTA DE
+Carne
+NÃO GOSTA DE
+Violência
+HABILIDADES
+Bom em todos os esportes
+APELIDO
+A Chama do Fim
+
+[40013] máx. 37 letras
+NOME
+Seth
+ANIVERSÁRIO
+1/08
+ALTURA
+1,88 m
+PESO
+108 kg
+TIPO SANGUÍNEO
+B
+ORIGEM
+EUA
+ESTILO DE LUTA
+Artes de defesa pessoal
+HOBBIES
+Escuta telefônica
+Dirigir
+COISAS FAVORITAS
+As gravatas
+a família
+GOSTA DE
+Legumes
+frutas
+(é vegetariano)
+NÃO GOSTA DE
+Aviões
+HABILIDADES
+Provas individuais
+APELIDO
+O Agente Orgulhoso
+
+[40014] máx. 37 letras
+NOME
+Rock Howard
+ANIVERSÁRIO
+24/06
+ALTURA
+1,73 m
+PESO
+70 kg
+TIPO SANGUÍNEO
+B
+ORIGEM
+EUA
+ESTILO DE LUTA
+Artes de combate ancestrais
++ artes marciais
+HOBBIES
+Viajar de moto e
+tocar contrabaixo
+COISAS FAVORITAS
+O boné que ganhou do Terry
+A moto
+GOSTA DE
+Luvas de dirigir
+NÃO GOSTA DE
+Gente que se gaba
+HABILIDADES
+Basquete 3 contra 3
+(basquete de rua)
+Cozinhar
+APELIDO
+O Nobre Herdeiro de um
+Sangue Odioso
+
+[40015] máx. 37 letras
+NOME
+Leona
+ANIVERSÁRIO
+10/01
+ALTURA
+1,70 m
+PESO
+56 kg
+TIPO SANGUÍNEO
+B
+ORIGEM
+Desconhecido
+ESTILO DE LUTA
+Artes marciais
++ Técnicas de assassinato Heidern
+HOBBIES
+Visitar fábricas
+COISAS FAVORITAS
+Nenhum
+GOSTA DE
+Nenhum
+NÃO GOSTA DE
+Sangue
+HABILIDADES
+Nenhum
+APELIDO
+A Soldado Silenciosa
+
+[40016] máx. 37 letras
+NOME
+Alba Meira
+ANIVERSÁRIO
+6/06
+ALTURA
+1,73 m
+PESO
+66 kg
+TIPO SANGUÍNEO
+O
+ORIGEM
+Alemanha
+ESTILO DE LUTA
+Estilo próprio de
+boxe chinês
++ artes marciais
+HOBBIES
+Jogar sinuca
+Dirigir
+COISAS FAVORITAS
+Uma foto dos pais
+o irmão mais novo, Soiree
+GOSTA DE
+Óculos escuros
+NÃO GOSTA DE
+Peixe: sashimi é o
+que dá mais nojo.
+HABILIDADES
+Memoriza números
+de 8 dígitos com
+uma só olhada.
+APELIDO
+O Demônio da Aurora
+
+[40017] máx. 37 letras
+NOME
+Soiree Meira
+ANIVERSÁRIO
+6/06
+ALTURA
+1,83 m
+PESO
+70 kg
+TIPO SANGUÍNEO
+O
+ORIGEM
+Alemanha
+ESTILO DE LUTA
+Capoeira shoot
+(estilo próprio)
+HOBBIES
+Fazer acessórios de prata
+COISAS FAVORITAS
+O irmão mais velho (Alba)
+GOSTA DE
+O irmão mais velho
+Hambúrguer
+NÃO GOSTA DE
+Ratos
+HABILIDADES
+Dançar
+dardos
+APELIDO
+O Anjo do Entardecer
+
+[40018] máx. 37 letras
+NOME
+Lien Neville
+ANIVERSÁRIO
+17/10
+ALTURA
+1,70 m
+PESO
+55 kg
+TIPO SANGUÍNEO
+A
+ORIGEM
+Inglaterra
+ESTILO DE LUTA
+Karatê homicida
++ domínio de várias
+armas mortais
+HOBBIES
+Mergulho
+COISAS FAVORITAS
+O relógio de bolso do pai
+GOSTA DE
+Tomate
+NÃO GOSTA DE
+Mentirosos
+HABILIDADES
+Assassinato
+(conhece a fundo todos
+os pontos vitais do
+corpo.)
+APELIDO
+A Vingadora Sensual
+das Sombras
+
+[40019] máx. 37 letras
+NOME
+Mignon Beart
+ANIVERSÁRIO
+13/02
+ALTURA
+1,63 m
+PESO
+48 kg
+TIPO SANGUÍNEO
+B
+ORIGEM
+EUA
+ESTILO DE LUTA
+Magia branca + boxe chinês
+HOBBIES
+Procurar livros de magia
+COISAS FAVORITAS
+A caixa de joias que
+ganhou da avó
+(a fechadura quebrou
+e ela não abre)
+GOSTA DE
+Chocolate
+NÃO GOSTA DE
+Crianças birrentas e lagartas
+HABILIDADES
+Magia branca
+(ainda em treinamento)
+APELIDO
+A Portadora de Poderes
+Místicos Milagrosos
+
+[40020] máx. 37 letras
+NOME
+Duke
+ANIVERSÁRIO
+Desconhecido
+ALTURA
+1,90 m
+PESO
+114 kg
+TIPO SANGUÍNEO
+A
+ORIGEM
+Desconhecido
+ESTILO DE LUTA
+Método próprio de
+artes de combate
+HOBBIES
+Ouvir ópera
+COISAS FAVORITAS
+Os cachorros
+(5 são-bernardos)
+GOSTA DE
+Bife empanado à russa
+NÃO GOSTA DE
+A cicatriz no pescoço
+HABILIDADES
+Decifrar códigos
+APELIDO
+O Homem que o Inferno Cuspiu
+
+[40021] máx. 37 letras
+NOME
+Kula Diamond
+ANIVERSÁRIO
+29/05
+ALTURA
+1,65 m
+PESO
+48 kg
+TIPO SANGUÍNEO
+Desconhecido
+ORIGEM
+Desconhecido
+ESTILO DE LUTA
+Artes anti-K'
+HOBBIES
+Juntar peças de
+reposição para a Candy
+COISAS FAVORITAS
+Candy
+GOSTA DE
+Sorvete de morango
+pirulitos
+NÃO GOSTA DE
+Multidões
+Fogo
+HABILIDADES
+Patinação
+APELIDO
+A Raposa de Gelo
+
+[40022] máx. 37 letras
+NOME
+Billy Kane
+ANIVERSÁRIO
+25/12
+ALTURA
+1,75 m
+PESO
+78 kg
+TIPO SANGUÍNEO
+B
+ORIGEM
+Inglaterra
+ESTILO DE LUTA
+Artes do bastão
+HOBBIES
+Lavar roupa
+COISAS FAVORITAS
+A irmã mais nova (Lilly)
+GOSTA DE
+A comida da irmã
+NÃO GOSTA DE
+Roupa suja
+HABILIDADES
+Salto com vara
+APELIDO
+O Braço Direito do Chefão
+
+[40023] máx. 37 letras
+NOME
+Nagase
+ANIVERSÁRIO
+Desconhecido
+ALTURA
+1,60 m
+PESO
+79 kg
+(proteção: 37 kg)
+TIPO SANGUÍNEO
+AB
+ORIGEM
+Japão
+ESTILO DE LUTA
+Artes de ninja assassina
++ Battle Disc System
+HOBBIES
+O blog e passear
+por Akihabara
+COISAS FAVORITAS
+Os computadores que montou
+(tem três)
+GOSTA DE
+Jogos de luta
+bate-papo
+NÃO GOSTA DE
+E-mail com vírus
+Navegador travando
+HABILIDADES
+Hackear
+APELIDO
+A Ninja Nerd de Computador
+
+[40024] máx. 37 letras
+NOME
+Luise Meyrink
+ANIVERSÁRIO
+6/06
+ALTURA
+1,70 m
+PESO
+58 kg
+TIPO SANGUÍNEO
+O
+ORIGEM
+Alemanha
+ESTILO DE LUTA
+Schmetterling, artes
+marciais performáticas
+HOBBIES
+Fazer observações
+astronômicas
+ir a concertos
+COISAS FAVORITAS
+Uma caixinha de música antiga
+GOSTA DE
+Café vienense
+NÃO GOSTA DE
+aranhas
+Celulares
+HABILIDADES
+Linguística
+(fala mais de 10 idiomas)
+APELIDO
+A Borboleta que Dança no
+Céu Estrelado
+
+[40025] máx. 37 letras
+NOME
+Jivatma
+ANIVERSÁRIO
+31/12
+ALTURA
+2,06 m
+PESO
+97 kg
+TIPO SANGUÍNEO
+B
+ORIGEM
+Indonésia
+ESTILO DE LUTA
+Os caminhos da punição
+HOBBIES
+Observar a humanidade
+COISAS FAVORITAS
+O próprio corpo
+GOSTA DE
+Um corpo perto da
+perfeição física
+NÃO GOSTA DE
+Corpos fracos
+HABILIDADES
+Astrologia
+APELIDO
+O Olhar do Abismo
+
+[40026] máx. 37 letras
+NOME
+Kim
+ANIVERSÁRIO
+21/12
+ALTURA
+1,73 m
+PESO
+78 kg
+TIPO SANGUÍNEO
+A
+ORIGEM
+Coreia do Sul
+ESTILO DE LUTA
+Taekwondo
+HOBBIES
+Karaokê
+COISAS FAVORITAS
+A esposa e os dois filhos
+GOSTA DE
+Sashimi coreano de lula
+Churrasco coreano
+NÃO GOSTA DE
+O mal
+HABILIDADES
+Ginástica
+APELIDO
+O Tesouro Nacional do
+Taekwondo
+
+[40027] máx. 37 letras
+NOME
+Hanzo Hattori
+ANIVERSÁRIO
+Desconhecido
+ALTURA
+Cerca de 1,75 m (estimada)
+PESO
+Cerca de 60 kg (estimado)
+TIPO SANGUÍNEO
+A (suposição)
+ORIGEM
+Japão (Dewa Sanchu)
+ESTILO DE LUTA
+Artes ninja de Iga
+HOBBIES
+Cerimônia do chá
+COISAS FAVORITAS
+A família
+GOSTA DE
+Bolinhos doces de gergelim
+(suposição)
+NÃO GOSTA DE
+Rebeldes anti-Tokugawa
+HABILIDADES
+Artes ninja
+Sumir na escuridão
+APELIDO
+O Senhor das Sombras
+
+[40028] máx. 37 letras
+NOME
+Lilly Kane
+ANIVERSÁRIO
+16/10
+ALTURA
+1,60 m
+PESO
+48 kg
+TIPO SANGUÍNEO
+A
+ORIGEM
+Inglaterra
+ESTILO DE LUTA
+Artes do varal de roupa
+HOBBIES
+Lavar roupa
+COISAS FAVORITAS
+O irmão mais velho
+GOSTA DE
+Bomba de creme
+NÃO GOSTA DE
+Chuva repentina
+HABILIDADES
+Recolher a roupa do varal
+APELIDO
+A Lavadeira Alegre
+
+[40029] máx. 37 letras
+NOME
+Richard Myer
+ANIVERSÁRIO
+22/02
+ALTURA
+1,83 m
+PESO
+79 kg
+TIPO SANGUÍNEO
+O
+ORIGEM
+Brasil
+ESTILO DE LUTA
+Capoeira
+HOBBIES
+Cultivar cactos
+Criar novos coquetéis
+COISAS FAVORITAS
+A rede Pao Pao Café
+(hoje com 3 lojas)
+Os amigos
+GOSTA DE
+Pizza
+NÃO GOSTA DE
+Quem briga no café
+guioza de alho
+HABILIDADES
+Parada de mão
+triatlo
+APELIDO
+O Apóstolo da Capoeira
+
+[40030] máx. 37 letras
+NOME
+Nightmare Geese
+ANIVERSÁRIO
+21/01
+ALTURA
+1,83 m
+PESO
+82 kg
+TIPO SANGUÍNEO
+B
+ORIGEM
+EUA
+ESTILO DE LUTA
+Artes de combate ancestrais
+HOBBIES
+Indefinido (começa e
+larga hobbies o tempo todo)
+COISAS FAVORITAS
+Ele mesmo
+GOSTA DE
+Bife (malpassado)
+NÃO GOSTA DE
+Quem fica no caminho
+(quem frustra as suas ambições)
+HABILIDADES
+Resolver tudo à força
+sinuca
+APELIDO
+O Pesadelo Recorrente
+
+[40031] máx. 37 letras
+NOME
+Ninon Beart
+ANIVERSÁRIO
+14/11
+ALTURA
+1,57 m
+PESO
+45 kg
+TIPO SANGUÍNEO
+AB
+ORIGEM
+EUA
+ESTILO DE LUTA
+Magia negra + boxe chinês
+HOBBIES
+Invocar o demônio
+lançar maldições
+COISAS FAVORITAS
+Uma boneca
+ganhou da avó
+GOSTA DE
+A irmã mais velha atrapalhada
+NÃO GOSTA DE
+A irmã mais velha com sermão
+HABILIDADES
+Mexer com a cabeça
+da irmã mais velha
+APELIDO
+A Garota que Dança com o Demônio
+
+[40032] máx. 37 letras
+NOME
+Fio
+ANIVERSÁRIO
+2/10
+ALTURA
+1,57 m
+PESO
+43 kg
+TIPO SANGUÍNEO
+O
+ORIGEM
+Itália (Gênova)
+ESTILO DE LUTA
+Artes de combate militar
+HOBBIES
+Cozinhar, costurar
+COISAS FAVORITAS
+Peppino, o ursinho que está com
+ela desde que nasceu
+GOSTA DE
+Chá gelado (Queen Mary)
+NÃO GOSTA DE
+Bebidas quentes
+Banho quente
+HABILIDADES
+Dança de salão
+APELIDO
+A Primeiro-Sargento de Óculos
+
+[40033] máx. 37 letras
+NOME
+B. Jenet
+ANIVERSÁRIO
+23/01
+ALTURA
+1,65 m
+PESO
+49 kg
+TIPO SANGUÍNEO
+AB
+ORIGEM
+Inglaterra
+ESTILO DE LUTA
+Artes LK
+HOBBIES
+Pintar as unhas e invadir
+águas territoriais
+COISAS FAVORITAS
+Os amigos dos
+Lillien Knights e
+a nova arma feita
+sob medida para os
+Lillien Knights
+GOSTA DE
+O silêncio a mil
+metros no fundo do mar,
+filé (guardado com
+carinho)
+NÃO GOSTA DE
+Navios a diesel
+(eles fedem)
+HABILIDADES
+Acertar a hora pelo
+estômago, com erro de
+até 1 minuto.
+APELIDO
+A Corsária da
+Caveira e Ossos Cruzados
+
+[40034] máx. 37 letras
+NOME
+Wild Wolf
+ANIVERSÁRIO
+15/03
+ALTURA
+1,83 m
+PESO
+81 kg
+TIPO SANGUÍNEO
+O
+ORIGEM
+EUA
+ESTILO DE LUTA
+Artes marciais
+HOBBIES
+Pintar casas
+COISAS FAVORITAS
+O macaco, Ookie
+(que atualmente fugiu
+de casa)
+GOSTA DE
+Jeans antigos,
+o sanduíche especial
+do Rock
+NÃO GOSTA DE
+Cigarro
+lesmas
+HABILIDADES
+Arremessos de 3 pontos
+(recorde pessoal:
+52 cestas seguidas.)
+APELIDO
+O Lobo Lendário
+
+[40035] máx. 37 letras
+NOME
+Kyo Kusanagi Classic
+ANIVERSÁRIO
+12/12
+ALTURA
+1,75 m
+PESO
+75 kg
+TIPO SANGUÍNEO
+B(Rh-)
+ORIGEM
+Japão
+ESTILO DE LUTA
+Artes marciais Kusanagi
++ estilo próprio de boxe
+HOBBIES
+Escrever poesia
+COISAS FAVORITAS
+A moto e a
+namorada (Yuki)
+GOSTA DE
+Peixe grelhado
+NÃO GOSTA DE
+Esforço
+HABILIDADES
+Hóquei no gelo
+APELIDO
+O Lótus Vermelho do Sol
+
+[40036] máx. 37 letras
+NOME
+Mr. Karate
+ANIVERSÁRIO
+2/08
+ALTURA
+1,75 m
+PESO
+75 kg
+TIPO SANGUÍNEO
+O
+ORIGEM
+Japão
+ESTILO DE LUTA
+Karatê Kyokugen
+HOBBIES
+Problemas de xadrez japonês
+COISAS FAVORITAS
+O espírito do Kyokugen
+Os ensinamentos do pai
+Os alunos
+GOSTA DE
+Cozido japonês
+NÃO GOSTA DE
+Alunos que atrasam
+a mensalidade
+HABILIDADES
+Treino de inverno
+APELIDO
+O Mestre Invicto do Karatê
+
+[40037] máx. 37 letras
+NOME
+Armor Ralf
+ANIVERSÁRIO
+25/08
+ALTURA
+1,88 m
+PESO
+90 kg
+TIPO SANGUÍNEO
+A
+ORIGEM
+EUA
+ESTILO DE LUTA
+Artes marciais
++ Técnicas de assassinato Heidern
+HOBBIES
+Colecionar facas
+COISAS FAVORITAS
+Medalha dada pelo Presidente
+GOSTA DE
+Chiclete
+NÃO GOSTA DE
+Cobras
+HABILIDADES
+Beisebol
+APELIDO
+O Lobo Saqueador
+
+[40038] máx. 37 letras
+NOME
+Hyena
+ANIVERSÁRIO
+17/08
+ALTURA
+1,75 m
+PESO
+78 kg
+TIPO SANGUÍNEO
+O
+ORIGEM
+França
+ESTILO DE LUTA
+Combate estilo frango
+HOBBIES
+Juntar informações
+COISAS FAVORITAS
+O cabelo estiloso
+GOSTA DE
+Ovo cozido mole
+NÃO GOSTA DE
+Gente que ele não pode usar
+HABILIDADES
+Puxar saco
+Tramar,
+Bajular
+Fingir de morto
+APELIDO
+O Bajulador de Língua de Veludo
+
+
+;;;;;;;; Resumo do personagem ;;;;;;;;
+[40039] máx. 33 letras
+É o legítimo herdeiro das Artes
+Ancestrais Kusanagi, que lhe
+permitem controlar o fogo. Mas
+detesta a rixa antiga entre os
+Kusanagi e os Yagami e a ligação
+deles com Orochi; por isso,
+reluta em cumprir os deveres de
+herdeiro.
+Depois das batalhas contra Orochi
+e a NESTS, com medo de envolver
+amigos e família, vaga pelo
+mundo, mas começa a sentir
+saudade de casa.
+
+[40040] máx. 33 letras
+O soldado ciborgue modificado
+pela organização secreta NESTS.
+Dentro do corpo de aço há um
+reator tipo M e várias armas
+especiais, que lhe dão um poder
+de luta incrível. Mas o
+VERDADEIRO objetivo é vingar o
+amigo morto pela NESTS.
+Ao lado de K', se rebelou contra
+a NESTS e, depois da destruição
+dela, continua a agir com o
+companheiro.
+
+[40041] máx. 33 letras
+É o agente distante e cansado do
+mundo da NESTS. Com os poderes de
+Kyo Kusanagi, controla o fogo,
+mas de forma muito instável; por
+isso usa uma luva especial na mão
+direita para conter o poder.
+Traiu a NESTS com Maxima, achando
+que recuperaria a memória quando
+ela caísse, mas o seu passado
+continua um mistério.
+
+[40042] máx. 33 letras
+Desde criança, Terry correu o
+mundo em busca de vingança contra
+Geese Howard, o assassino do pai
+adotivo Jeff Bogard, e viveu
+inúmeras lutas. Com o irmão Andy,
+derrotou Geese e passou a ser
+chamado de "Lobo Lendário".
+Alegre e bondoso apesar do
+passado trágico, conquistou uma
+legião de fãs. A sua marca é o
+boné vermelho e o animado "OK!".
+
+[40043] máx. 33 letras
+Ryo, sucessor do Kyokugen, viveu
+de lutas de rua para criar a irmã
+Yuri depois que a mãe, Ronette,
+morreu em um acidente e o pai
+sumiu. Logo virou o lutador
+conhecido como "Dragão
+Invencível". Dizem que há muito
+superou o pai.
+Robert Garcia é o seu melhor
+amigo e eterno rival; um
+reconhece a força do outro.
+
+[40044] máx. 33 letras
+Ralf é o mercenário veterano que
+percorreu os campos de batalha do
+mundo. Fazendo piada enquanto as
+bombas explodem, sempre engana a
+morte.
+É o retrato do otimista de
+coração aberto, mas também tem um
+lado atencioso: apoiou Leona no
+momento mais difícil da vida
+dela, quando ela se desesperou
+por carregar o sangue de Orochi.
+
+[40045] máx. por linha: 35, 34, 33, 36, 33, 33, 33, 33, 33
+É um mercenário de elite que passou
+por muitos campos de batalha com o
+parceiro Ralf. Ao contrário do
+emotivo Ralf, é um profissional frio
+que nunca perde a cabeça.
+Quase sempre dá cobertura ao
+parceiro ousado demais, o que
+mostra a confiança enorme que
+Ralf tem em Clark.
+
+[40046] máx. 33 letras
+Discípula de Kim, o maior atleta
+de taekwondo da Coreia do Sul,
+Chae começou aos 4 anos e era
+tida como a arma secreta de Kim,
+por ter sido proibida de entrar
+em torneios.
+No último KOF, porém, provou de
+sobra o que sabe.
+Embora pareça com Kim, séria
+demais, certinha e com o
+taekwondo acima de tudo, é só uma
+garota normal quando tira o
+uniforme.
+
+[40047] máx. 33 letras
+Mai é uma ninja moderna, herdeira
+das artes ninja Shiranui. Uma
+lutadora graciosa que controla o
+fogo. As roupas e o jeito ousados
+sugerem o contrário, mas ela é
+uma japonesa tradicional de gosto
+refinado: cozinha e costura bem e
+gosta de ikebana, cerimônia do
+chá e dança japonesa.
+O namoro com o colega de treino
+Andy Bogard não anda, e ela está
+perdendo a paciência com a
+indecisão dele.
+
+[40048] máx. 33 letras
+Athena é a idol psíquica e
+estudante que canta e dança. Para
+controlar e aprimorar os poderes
+de Psycho Soldier, treina com o
+mestre do boxe chinês Chin
+Gentsai.
+Tem uma relação delicada com Sie
+Kensou, colega de treino e mais
+do que um amigo. Athena, claro,
+sabe muito bem o que ele sente.
+
+[40049] máx. 33 letras
+Yuri é a irmã mais nova de Ryo
+Sakazaki e já foi sequestrada por
+uma organização que queria a
+força de Takuma. Por isso
+aprendeu com o pai o karatê
+Kyokugen para se defender e
+continua a se aprimorar.
+Além do Kyokugen, mistura vários
+outros estilos à sua maneira e,
+com as suas respostas afiadas, é
+uma dor de cabeça constante para
+Ryo.
+
+[40050] máx. 33 letras
+Iori descende dos Yagami, que um
+dia afastaram Orochi junto com os
+Kusanagi. O clã se chamava
+Yasakani, mas, após um conflito
+com os Kusanagi, misturou o seu
+sangue ao de Orochi para ter mais
+poder e adotou o nome Yagami.
+Iori dá pouco valor à vida,
+inclusive à própria, e vive o
+momento, atormentado pelo sangue
+de Orochi. Tudo o que o interessa
+e obceca é Kyo.
+
+[40051] máx. 33 letras
+Seth é um agente habilidoso que
+trabalha infiltrado e junta
+informações para vários órgãos de
+governo. Agora investiga a Addes,
+a organização misteriosa que
+controla o submundo.
+Em uma das missões, um cliente,
+Fate, antigo chefe de Southtown,
+foi assassinado, e Seth virou o
+principal suspeito aos olhos de
+Alba e Soiree.
+
+[40052] máx. 33 letras
+Rock é o filho de Geese Howard.
+Abandonado com a mãe, cresceu em
+um orfanato depois que ela morreu
+doente. Em Southtown conheceu o
+seu herói, Terry, homem de força
+sem igual e de passado parecido.
+Estão juntos desde então.
+　No meio da adolescência, a
+habilidade de Rock, forjada por
+Terry desde menino e marcada pelo
+sangue de Geese, mestre das artes
+ancestrais, já se aproximava da
+de Terry.
+
+[40053] máx. 33 letras
+Do clã Hakkesshu de Orochi e
+filha de Gaidel. Reprimiu, junto
+com as outras emoções, a
+lembrança terrível de ter matado
+os pais quando o sangue de Orochi
+saiu do controle.
+O pai adotivo, Heidern, lhe deu a
+chance de trabalhar como agente
+e, graças ao convívio com Ralf e
+Clark, ela começa a abrir o
+coração.
+
+[40054] máx. 33 letras
+Órfãos aos três anos, Alba e
+Soiree foram para um orfanato
+alemão. Alba fugiu ao fazer 14
+anos e acabou em Southtown, onde
+conheceu o "King" Fate e fez nome
+sob a sua tutela.
+Depois que Fate morreu na guerra
+com a Mephistopheles, Alba vingou
+a sua morte, derrotou a
+Mephistopheles e virou o novo
+líder de Southtown.
+Agora passa os dias restaurando a
+ordem na cidade com Soiree e os
+amigos.
+
+[40055] máx. 33 letras
+Ao contrário do calculista irmão
+Alba, Soiree é alegre e
+apaixonado, sempre com um sorriso
+no rosto. Embora de pavio curto,
+conquista as pessoas,
+principalmente as mulheres. Mas,
+ao contrário do que parece, ainda
+é bem ingênuo. Soiree quer
+derrotar a Mephistopheles e fazer
+de Alba o King de Southtown, mas
+um dia surge uma mulher bela e
+misteriosa. Esse encontro muda o
+destino de Soiree e Alba.
+
+[40056] máx. 33 letras
+Para se vingar, Lien passou a
+juventude se aprimorando como
+assassina a serviço de Duke, o
+homem que matou os seus pais. O
+objetivo é matar Duke e destruir
+a organização secreta "Addes",
+que manda nele. Mas, após mais de
+dez anos ao lado dele,
+sentimentos além do ódio a
+atormentam.
+A mando de Duke, teve parte na
+morte do antigo "King" Fate e
+hoje é alvo de Alba e Soiree, mas
+a sua meta final é destruir Duke.
+
+[40057] máx. 33 letras
+Acreditando que a avó foi uma
+grande bruxa, Mignon sonha em ser
+uma feiticeira como ela e trazer
+a paz ao mundo com a magia, mas,
+por ter sido criada com mimos,
+não consegue pôr o plano em
+prática.
+Pode parecer meio cômica, mas tem
+um caráter firme e forte.
+Acredita que será uma bruxa de
+verdade quando abrir a caixa de
+joias da avó, mas não há sinal de
+que ela vá abrir.
+
+[40058] máx. 33 letras
+Além de chefe da Mephistopheles,
+ramo da Addes, é também um dos
+principais líderes dos Filhos de
+Kokaviel. Mas foi derrotado por
+Alba no último KOF, que ele mesmo
+patrocinou, e teve que desmontar
+a Mephistopheles.
+Querendo recuperar o seu poder na
+organização,
+ele mexe os pauzinhos por trás do
+torneio atual a mando dos chefes.
+
+[40059] máx. 33 letras
+Agente da organização secreta
+NESTS, codinome Anti-K'. Consegue
+congelar a umidade do ar à
+vontade graças a uma cirurgia,
+que também a deixou
+emocionalmente imatura em parte.
+No início era contra K', mas aos
+poucos os dois se entenderam, por
+terem tido a vida arruinada pela
+NESTS. Depois do fim da NESTS,
+passou a trabalhar com K' e
+Maxima.
+
+[40060] máx. 33 letras
+Conselheiro de Geese Howard,
+antigo senhor de Southtown, e
+mestre das artes do bastão de
+três partes, Billy foi um capanga
+leal até o fim. Depois da morte
+de Geese, largou o submundo e foi
+viver em paz com a irmã no
+interior da Inglaterra.
+Mas, furioso com a influência das
+novas gangues de Southtown
+lideradas por Duke e pelos irmãos
+Meira, volta a empunhar o bastão.
+
+[40061] máx. 33 letras
+Nagase é uma Humana Reforçada
+Tipo N transformada pela
+Belphegor, um dos ramos da Addes.
+Tem uma força incrível graças ao
+Battle Disc System combinado com
+o corpo reforçado por engenharia
+genética.
+É uma garota arrogante e
+insolente, quase sem lealdade à
+Addes. Só luta como Jivatma manda
+para provar a própria força.
+
+[40062] máx. 33 letras
+Filha única do professor Detlev
+Meyrink, autoridade mundial em
+foguetes. Sabe que a Addes
+sequestrou o pai e entra no KOF à
+procura dele. De beleza serena,
+Luise parece meio de outro mundo,
+capaz de fazer qualquer coisa. É
+muito talentosa nos estudos e
+principalmente nas artes. Sem
+treino de combate, parece dançar
+na luta com uma perícia
+sobrenatural.
+
+[40063] máx. 33 letras
+O chefe da Kusiel, ramo da
+organização secreta Addes, e um
+dos seus principais líderes, os
+Filhos de Kokaviel. Mas a sua
+origem e a sua história são um
+mistério.
+A voz doce e educada esconde a
+falsa cortesia do homem vaidoso
+apelidado de A Garra das Trevas.
+Tem habilidades assustadoras e se
+gaba de que o seu estilo é a
+punição dos fracos. Enfrenta quem
+chega à final.
+
+[40064] máx. 33 letras
+Kim é o tesouro nacional do
+taekwondo sul-coreano, conhecido
+pela força, pelo caráter nobre de
+quem odeia o mal e pelos muitos
+discípulos.
+Pensando nos jovens, Kim escala
+Chae para o KOF, mas, sem
+conseguir esquecer as lutas
+contra adversários fortes, acaba
+entrando também.
+
+[40065] máx. 33 letras
+Ninja a serviço do xogunato
+Tokugawa, Hanzo lidera um bando
+que age nas sombras da história
+para manter a ordem feudal. Ninja
+ideal, tem habilidades físicas
+deslumbrantes e é firme na
+devoção ao dever.
+É calado e raramente mostra o que
+sente, mas ama muito a família.
+
+[40066] máx. 33 letras
+Irmã mais nova de Billy Kane,
+Lilly vivia em paz com o irmão no
+interior da Inglaterra desde que
+ele largou o submundo. Ao saber
+que Billy voltou a lutar, vai
+atrás dele para trazê-lo de volta
+ao bom caminho.
+Ao contrário do irmão, um cão
+raivoso, Lilly é uma garota de
+bom coração que detesta brigas e
+violência.
+
+[40067] máx. 33 letras
+É um lutador andarilho que
+apareceu um dia em Southtown.
+Mestre da capoeira, a arte
+brasileira, vivia lutando nas
+ruas para divulgá-la.
+Nos últimos anos se dedicou a
+administrar o Pao Pao Café, que é
+dele, e depois de uma longa pausa
+decidiu voltar ao ringue.
+
+[40068] máx. 33 letras
+O gênio do mal conhecido no crime
+internacional e senhor da cidade
+americana de Southtown. Geese era
+um lutador de primeira, até ser
+derrotado por Terry Bogard, que
+vingava o pai adotivo; aquele foi
+o seu fim.
+Mesmo hoje, aquele poder terrível
+continua gravado na mente de quem
+conheceu Geese e se manifesta
+como um pesadelo.
+
+[40069] máx. 33 letras
+Irmã mais nova de Mignon Beart, é
+uma niilista fria, ao contrário
+da espontânea irmã. Mignon
+insiste que a magia existe para
+ajudar as pessoas; para Ninon,
+ela é só uma ferramenta de poder,
+que usa como bem entende.
+Para provar que é uma bruxa
+melhor que a irmã, entra
+escondida no King of Fighters.
+
+[40070] máx. 33 letras
+O seu nome verdadeiro é Fiolina
+Germi, herdeira da rica Casa
+Germi, da Itália. Como a família
+exige serviço militar dos
+herdeiros, entrou no exército,
+mas um erro a colocou no
+esquadrão especial Sparrows e a
+mandou para a linha de frente.
+Ela sempre diz: "Tudo bem, eu
+estou bem". À primeira vista
+parece certinha demais, mas é
+veterana de muitos conflitos.
+
+[40071] máx. 33 letras
+Na verdade é Jennie Behrn, filha
+da família Behrn, um cartel
+internacional influente. Cansou
+da vida luxuosa e tediosa e saiu
+de casa para formar os Lillien
+Knights, bando de piratas que
+rouba em favor dos fracos e
+pobres.
+Com o vestido estampado de
+caveiras, faz pose de mulher
+adulta, mas não consegue esconder
+o lado infantil.
+
+[40072] máx. 33 letras
+Terry Bogard, o Lobo Lendário que
+derrotou Geese Howard e Wolfgang
+Krauser. Uma década se passou,
+mas Terry não perdeu as presas de
+luta; pelo contrário, ficou ainda
+mais forte.
+Enquanto dedica dias alegres e
+tristes a criar o discípulo e
+filho adotivo Rock Howard, Terry
+continua a afiar as próprias
+presas.
+
+[40073] máx. 33 letras
+O legítimo herdeiro das Artes
+Marciais Kusanagi, superou o pai
+com apenas 15 anos. Em busca de
+força, viajou para se testar, mas
+por isso continua no colégio, sem
+a frequência mínima para se
+formar.
+Tem uma namorada de personalidade
+forte e um discípulo tiete e
+irritante, Shingo Yabuki.
+
+[40074] máx. 33 letras
+Ryo Sakazaki, um dos mestres de
+karatê mais famosos do mundo,
+usou a sua influência para
+divulgar o karatê Kyokugen,
+criado pelo pai, Takuma, e
+fazê-lo crescer pelo mundo.
+Agora com 30 anos, a sua força
+não diminuiu; ao contrário, chega
+à verdadeira maturidade. Continua
+o treino estoico para dar exemplo
+aos alunos.
+
+[40075] máx. 33 letras
+Ralf Jones é um dos homens em
+quem o mercenário caolho Heidern
+mais confia. Domina todas as
+armas e, mesmo sem uma faca, já
+voltou ileso dos campos de
+batalha mais mortais, usando como
+arma o corpo forte e bem
+treinado. Ralf não teme nada e
+vive se lançando nas garras da
+morte sem pensar na própria
+segurança.
+
+[40076] máx. 33 letras
+Hyena é o capanga de Duke. A
+lábia o ajudou a sobreviver no
+submundo. Antes lacaio de Duke,
+sumiu do mapa quando a
+"Mephistopheles" caiu e Duke
+desapareceu, mas, como espalhou a
+fama das suas habilidades na
+imprensa do submundo, ganhou um
+convite para o KOF e vai para o
+evento com um novo cacho na
+franja.
+Até onde as suas "habilidades"
+vão levá-lo?
+

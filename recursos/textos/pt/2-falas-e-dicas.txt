@@ -1,0 +1,6948 @@
+﻿
+;;;;;;;; Falas de vitória e dicas (tela de título, lutas) ;;;;;;;;
+[20001] máx. 60 letras
+Já enfrentei muitos lutadores,
+mas nenhum como você.
+
+[20002] máx. 60 letras
+Hã? Este planeta? ...Do que você está falando?
+
+[20003] máx. 60 letras
+Hmpf... É, acho que você tem razão.
+
+[20004] máx. 60 letras
+Então você quer tentar me queimar?!
+
+[20005] máx. 60 letras
+Bom, você até que não foi
+mal. Mas quem venceu fui eu.
+
+[20006] máx. 60 letras
+Se quer uma revanche, vá treinar primeiro.
+
+[20007] máx. 60 letras
+Senão, não luto com você de novo.
+
+[20008] máx. 60 letras
+Como assim?
+
+[20009] máx. 60 letras
+Você sabe que não pretendo perder para
+ninguém tão cedo. Eu vou para a final.
+
+[20010] máx. 60 letras
+Pode aparecer. Eu sei que você está aí.
+
+[20011] máx. 60 letras
+Você é o patrocinador ou só o meu adversário?
+
+[20012] máx. 60 letras
+Da última vez quem patrocinou foi a
+Mephistopheles, e agora é a Kusiel?
+Quem diabos são vocês, afinal?
+
+[20013] máx. 60 letras
+Que diabos está acontecendo aqui? Uns esquisitos
+como vocês organizando um torneio desses?
+
+[20014] máx. 60 letras
+O quê?
+
+[20015] máx. 60 letras
+Você... quem diabos é você?
+
+[20016] máx. 60 letras
+Hmpf. Cara, você me dá arrepios. Agora
+entendi do que aquela garota estava falando.
+
+[20017] máx. 60 letras
+Não me importa quem você seja,
+vou queimar você com o meu punho!
+
+[20018] máx. 60 letras
+Você fala como se não fosse
+humano. O que você é, afinal?
+
+[20019] máx. 60 letras
+Não brinca. A última coisa de que
+preciso agora é um perseguidor.
+
+[20020] máx. 60 letras
+Caramba... então ele não é humano mesmo?!
+
+[20021] máx. 60 letras
+Hmpf... por que ISSO tem que acontecer agora?
+
+[20022] máx. 60 letras
+Ora, veja só. A pessoa de quem eu mais
+gosto no mundo. Parece que estava
+esperando a hora perfeita para aparecer!
+
+[20023] máx. 60 letras
+Eu sempre quis te perguntar uma coisa,
+Yagami. Caso eu não tenha outra chance.
+
+[20024] máx. 60 letras
+Se por acaso você conseguir me
+vencer, o que vai fazer depois?
+
+[20025] máx. 60 letras
+Bom, digamos que fiquei curioso.
+
+[20026] máx. 60 letras
+...E então, o que vai fazer, Yagami?
+
+[20027] máx. 60 letras
+Só isso?
+
+[20028] máx. 60 letras
+Eu não ia querer tirar a sua razão de viver! E
+com certeza não pretendo perder para você aqui.
+
+[20029] máx. 60 letras
+Estou cansado de ouvir as suas besteiras.
+
+[20030] máx. 60 letras
+Acho que o único que gosta
+mesmo de te enfrentar sou eu.
+
+[20031] máx. 60 letras
+Eu? Depois de te dar uma surra, acho que vou...
+
+[20032] máx. 60 letras
+Ligar para a Yuki lá no Japão. Ah, desculpa
+jogar isso na sua cara, seu encalhado!
+
+[20033] máx. 60 letras
+Por que você não cala a boca,
+seu galo de cabelo vermelho?
+
+[20034] máx. 60 letras
+Não aguento mais o tédio. Não me decepcione.
+
+[20035] máx. 60 letras
+Quem vai virar cinza é você!
+
+[20036] máx. 60 letras
+Sua vida também não é fácil. Eu te entendo.
+
+[20037] máx. 60 letras
+Ora, se não é uma das Psycho Soldiers...
+
+[20038] máx. 60 letras
+Não quero ouvir isso logo de você!
+
+[20039] máx. 60 letras
+Parece que é aqui que você se apaga.
+
+[20040] máx. 60 letras
+Cara, que azar o seu.
+
+[20041] máx. 60 letras
+Não, sei que estavam aprontando algo
+no subterrâneo, mas parece que os
+cientistas já tinham sido levados.
+
+[20042] máx. 60 letras
+Quando pensei em investigar
+mais, o teto começou a desabar.
+
+[20043] máx. 60 letras
+Droga... não dava para você ter me
+arranjado um pouco mais de tempo?
+
+[20044] máx. 60 letras
+Se não está gostando, é só ir embora. Não
+quer se meter na confusão dos outros, quer?
+
+[20045] máx. 60 letras
+Minha nossa. Não consegue
+ser sincero uma vez na vida?
+
+[20046] máx. 60 letras
+O corpo em si parece humano...
+
+[20047] máx. 60 letras
+Eu quis este corpo. Não me arrependo.
+
+[20048] máx. 60 letras
+...Mas se eu quiser um ajuste sério,
+é coisa demais para fazer sozinho.
+
+[20049] máx. 60 letras
+Você não é a filha do professor
+Meyrink? Seu pai foi sequestrado
+com o professor Makishima, não foi?
+
+[20050] máx. 60 letras
+Que pena... não sou do tipo que se comove
+com histórias tristes. Não vou pegar leve.
+
+[20051] máx. 60 letras
+Sei que você tem os seus motivos,
+mas é melhor parar por aqui.
+
+[20052] máx. 60 letras
+E agora? Se não desistir, vou ter
+que transformar você em sucata.
+
+[20053] máx. 60 letras
+Se sobrar tempo, eu procuro o seu pai.
+
+[20054] máx. 60 letras
+Não subestime os meus sensores. Vejo tudo,
+da sua temperatura aos seus batimentos.
+
+[20055] máx. 60 letras
+Então você é o meu último adversário, não é?
+
+[20056] máx. 60 letras
+Kusiel? Já ouvi esse nome antes.
+
+[20057] máx. 60 letras
+Obrigado pela longa explicação. Mas
+só me importa o professor Makishima.
+
+[20058] máx. 60 letras
+Isso, o professor Makishima. E ficaria feliz
+se o devolvesse junto com o professor Meyrink.
+
+[20059] máx. 60 letras
+Se vai ser assim, acho que vou ter
+que apelar. Tudo bem para você?
+
+[20060] máx. 60 letras
+Ei, eu não sou cobaia de laboratório.
+
+[20061] máx. 60 letras
+Chega de analisar por que você
+perdeu. Diga onde está o professor.
+
+[20062] máx. 60 letras
+Como assim? Está dizendo que...
+
+[20063] máx. 60 letras
+Ei, ele sumiu até do alcance dos
+meus sensores. Que diabos...?
+
+[20064] máx. 60 letras
+É só isso? Me dá um tempo!
+
+[20065] máx. 60 letras
+Ora, ora... Nenhuma pista
+e de volta à estaca zero.
+
+[20066] máx. 60 letras
+Ei, eu corro bem rápido, apesar do tamanho.
+Não ia ser esmagado feito um idiota.
+
+[20067] máx. 60 letras
+Ei, espera aí. Você está sozinha?
+
+[20068] máx. 60 letras
+Você estava com o K', não
+estava? Para onde ele foi?
+
+[20069] máx. 60 letras
+Sozinha?
+
+[20070] máx. 60 letras
+Então ele deixou essa criança comigo...
+
+[20071] máx. 60 letras
+Ei, quem você está chamando de
+tio? Eu não sou seu tio, sabia?
+
+[20072] máx. 60 letras
+Iguaizinhas, feito irmãs...
+
+[20073] máx. 60 letras
+Escuta aqui, princesa. Isso não está
+certo. Você não devia me chamar de tio.
+
+[20074] máx. 60 letras
+Puxa, sei lá. Por que não me chama só
+de Maxima? Mas pode continuar chamando
+o K' de tio ou, melhor ainda, de vovô.
+
+[20075] máx. 60 letras
+...Tenho certeza de que ele vai adorar.
+
+[20076] máx. 60 letras
+Sabe... você não devia falar assim.
+
+[20077] máx. 60 letras
+Eu sei, eu sei. Você foi muito bem. Agora
+compre sorvete para a gente e volte logo,
+porque a Whip está preocupada com você.
+
+[20078] máx. 60 letras
+Você devia ter levado em conta o verdadeiro
+poder do seu parceiro. Não acha?
+
+[20079] máx. 60 letras
+Ei, só agora me toquei. Esse
+bastão não é contra as regras?
+
+[20080] máx. 60 letras
+P-Paizão...?
+
+[20081] máx. 60 letras
+Ei, você é muito bom...!
+
+[20082] máx. 60 letras
+Dou nota dez pelo esforço, mercenário.
+
+[20083] máx. 60 letras
+Meu braço está me matando...
+
+[20084] máx. 60 letras
+Você é... mesmo humano?
+
+[20085] máx. 60 letras
+Por que não cuida da sua vida?
+
+[20086] máx. 60 letras
+Vamos logo com isso. Não vim aqui para bater papo.
+
+[20087] máx. 60 letras
+Você me conhece bem demais. Quem é VOCÊ?
+
+[20088] máx. 60 letras
+Hmpf... Você fala demais.
+
+[20089] máx. 60 letras
+...Preciso de gente mais forte para lutar.
+
+[20090] máx. 60 letras
+O quê...? Ainda quer mais?!
+
+[20091] máx. 60 letras
+Você me faz rir.
+
+[20092] máx. 60 letras
+Não recebo ordens de perdedores.
+
+[20093] máx. 60 letras
+...Pare de se esconder e apareça logo!!
+
+[20094] máx. 60 letras
+...Então você é o patrocinador, não é?
+
+[20095] máx. 60 letras
+Kusiel? Mephistopheles? Tanto faz. Quem é VOCÊ?
+
+[20096] máx. 60 letras
+Não me importa nem um pouco. Então fala:
+foi você quem sequestrou o velho Makishima?
+
+[20097] máx. 60 letras
+Eu não ligo para ele, mas o meu parceiro
+está preocupado. Onde ele está?
+
+[20098] máx. 60 letras
+Vou entender isso como um não.
+
+[20099] máx. 60 letras
+...Vou esmagar você.
+
+[20100] máx. 60 letras
+Chega, só me diga. Onde ele está?
+
+[20101] máx. 60 letras
+O que você disse? Você... você não pode ser...
+
+[20102] máx. 60 letras
+O quê? O que está acontecendo aqui?
+
+[20103] máx. 60 letras
+Hmpf. Está me zoando?
+
+[20104] máx. 60 letras
+Como lutador, ele era durão.
+
+[20105] máx. 60 letras
+Ei, você fala como se não ligasse!
+E você? Achou o doutor ou não?
+
+[20106] máx. 60 letras
+Está me dizendo que não sabe para onde o levaram?
+
+[20107] máx. 60 letras
+E como é que eu ia saber?
+
+[20108] máx. 60 letras
+Lá vou eu de novo. Sinto que estou
+me metendo em encrenca à toa.
+
+[20109] máx. 60 letras
+Hmpf... Odeio essa confusão toda. Mas
+é melhor do que ficar entediado, acho.
+
+[20110] máx. 60 letras
+Não preciso da sua pena.
+
+[20111] máx. 60 letras
+Hmpf...
+
+[20112] máx. 60 letras
+Opa, só espero não mandar você para o ferro-velho.
+
+[20113] máx. 60 letras
+Você está me irritando, moleque.
+
+[20114] máx. 60 letras
+Você devia voltar para casa e brincar.
+
+[20115] máx. 60 letras
+E acabou a história.
+
+[20116] máx. 60 letras
+Achei que você estivesse vivendo em
+paz na Inglaterra com a sua irmã. Mas
+aqui está você de novo, hein, Billy?
+
+[20117] máx. 60 letras
+Ainda é leal ao Geese? Hah. Bem a sua cara.
+
+[20118] máx. 60 letras
+...Beleza, pode vir.
+
+[20119] máx. 60 letras
+Já chega, Billy. Para que você vive?
+Está tentando vingar um morto?
+
+[20120] máx. 60 letras
+E a sua irmã?
+
+[20121] máx. 60 letras
+Nisso você pode ter razão.
+
+[20122] máx. 60 letras
+É, pode vir... Eu sou o único que dá conta mesmo.
+
+[20123] máx. 60 letras
+Sério? Você não pode ser o meu próximo adversário!
+
+[20124] máx. 60 letras
+Então você me conhece? E você é...
+
+[20125] máx. 60 letras
+Fama não tem nada a ver com força.
+THE KING OF FIGHTERS sempre tem uns
+novatos surpreendentes. Não sabia?
+
+[20126] máx. 60 letras
+...porque você tem cara de ser um deles.
+
+[20127] máx. 60 letras
+Não me importa por que você está
+aqui, eu não vou te deixar vencer!
+
+[20128] máx. 60 letras
+Beleza, prepare-se.
+
+[20129] máx. 60 letras
+Mas o que...! E-Ela sumiu...
+
+[20130] máx. 60 letras
+Aha... então você é o meu último adversário?
+
+[20131] máx. 60 letras
+Kusiel? Está me dizendo que foi a Mephistopheles
+que patrocinou o último torneio, então...
+
+[20132] máx. 60 letras
+Cara! O KOF. Parece que todo mundo que
+patrocina isso é corrupto de algum jeito.
+
+[20133] máx. 60 letras
+Então me diga, o que vocês estão tramando?
+
+[20134] máx. 60 letras
+Corpos poderosos...?
+
+[20135] máx. 60 letras
+Material? Como assim?
+
+[20136] máx. 60 letras
+Olha só. Se não vai me dizer o que
+está acontecendo, não vou ficar aqui
+parado esperando levar uns tapas.
+
+[20137] máx. 60 letras
+...sem falar que deu trabalho chegar aqui.
+Você precisa saber com quem está lidando!
+
+[20138] máx. 60 letras
+O que achou dos meus punhos? Eles
+são o motivo de eu ser uma lenda.
+
+[20139] máx. 60 letras
+Um terráqueo? Só pode ser brincadeira. Não
+me diga que você é um desses alienígenas.
+
+[20140] máx. 60 letras
+Ele desapareceu! Primeiro aquela garota.
+Agora esse cara. Isso é esquisito demais!
+
+[20141] máx. 60 letras
+Nossa! Por essa eu não esperava!
+
+[20142] máx. 60 letras
+Cara. Essa foi por pouco.
+
+[20143] máx. 60 letras
+Ei, ei, o que foi? Algum problema?
+
+[20144] máx. 60 letras
+Até parece! Eu queria era ter
+enfrentado você na final, novato!
+
+[20145] máx. 60 letras
+Ah, não reclama. Por que não faz um dos meus
+sanduíches favoritos? Estou morrendo de fome.
+
+[20146] máx. 60 letras
+Nada. Só estava pensando em um velho amigo.
+
+[20147] máx. 60 letras
+É, ele era teimoso como eu e
+vivia assombrado pelo passado.
+
+[20148] máx. 60 letras
+Ei, novato? Por que essa cara? Você venceu!
+
+[20149] máx. 60 letras
+Assim como eu só posso viver a
+minha vida como Terry Bogard,
+
+[20150] máx. 60 letras
+você só pode viver a sua como Rock Howard.
+
+[20151] máx. 60 letras
+Olha, é assim. Geese Howard pode ser
+um homem que você odeia, mas o fato
+de você ser filho dele não muda.
+
+[20152] máx. 60 letras
+Eu sei que isso pode ser difícil para você.
+
+[20153] máx. 60 letras
+Rock, você não pode fugir da própria vida. E
+também não pode jogar esse peso em outra pessoa.
+
+[20154] máx. 60 letras
+Isso é... é uma coisa que
+você vai ter que encarar.
+
+[20155] máx. 60 letras
+Sabe... o que quero dizer é que, por mais que
+tente, você não consegue fugir do seu passado.
+
+[20156] máx. 60 letras
+Ah, faça o que quiser. Quer dizer,
+o que é que eu estou fazendo? Quem
+sou eu para te dizer como viver?
+
+[20157] máx. 60 letras
+Mulher dá medo. Vai por mim.
+
+[20158] máx. 60 letras
+Entendo a preocupação do Andy, mas eu nem
+precisava ter ido ver como ela estava.
+
+[20159] máx. 60 letras
+Ela não é do tipo que gosta de ser
+protegida por homem. Você vai sofrer, Andy.
+
+[20160] máx. 60 letras
+Eu dei o meu melhor. O seu... o seu
+espírito superou a minha força.
+
+[20161] máx. 60 letras
+Vingança não leva a nada. Vai por mim.
+Como faço você entender isso? Acredite.
+
+[20162] máx. 60 letras
+Tive que arriscar a minha vida para provar isso.
+
+[20163] máx. 60 letras
+Não é lenda. É bem real e
+ainda está sendo escrita.
+
+[20164] máx. 60 letras
+Puxa. Pega mais leve. Você
+está quase igual ao Kim.
+
+[20165] máx. 60 letras
+Ei, novato! Leva a sério!
+
+[20166] máx. 60 letras
+Bom trabalho! Que luta incrível!
+
+[20167] máx. 60 letras
+É. Mas, vai, não é tão ruim assim, é?
+
+[20168] máx. 60 letras
+Ei, finalmente de volta à ativa, Richard?
+
+[20169] máx. 60 letras
+Não dava para deixar isso com o seu aluno?
+
+[20170] máx. 60 letras
+Não é exagero. Você é mesmo um pesadelo.
+
+[20171] máx. 60 letras
+E quando foi que eu virei seu irmão mais velho?
+
+[20172] máx. 60 letras
+Puxa, isso É uma honra. Mas vou
+te vencer mesmo assim, querida.
+
+[20173] máx. 60 letras
+Hã? Não, não foi nada demais. Que situação.
+
+[20174] máx. 60 letras
+Certo, vamos ver a diferença
+entre a aluna e a professora.
+
+[20175] máx. 60 letras
+Com um irmão desses, a sua vida
+também não deve ter sido fácil.
+
+[20176] máx. 60 letras
+Se eu vencer, considere a minha conta paga!
+
+[20177] máx. 60 letras
+Lobos nunca dormem. Nunca.
+
+[20178] máx. 60 letras
+Garotinhas não deviam brincar com fogo.
+
+[20179] máx. 60 letras
+Beleza, pode vir!
+
+[20180] máx. 60 letras
+Que surpresa. Uma garota como
+você em um torneio desses?
+
+[20181] máx. 60 letras
+Bom, parece que não preciso me segurar com
+você. Algo me diz que você é muito boa.
+
+[20182] máx. 60 letras
+Que pena mesmo.
+
+[20183] máx. 60 letras
+Bom, eu também tenho uma reputação a
+zelar. Não posso perder aqui, sabe.
+
+[20184] máx. 60 letras
+Você foi mesmo durona. Mas acho que não era a
+sua vez. Sabe onde me achar para uma revanche.
+
+[20185] máx. 60 letras
+Passe no meu dojo quando quiser.
+
+[20186] máx. 60 letras
+Você não gosta de lutar? Então por que
+entrou em um torneio de lutadores?
+
+[20187] máx. 60 letras
+Favor? Você precisa de um favor?
+
+[20188] máx. 60 letras
+Ei, você aí, apareça. Não
+dá para se esconder de mim.
+
+[20189] máx. 60 letras
+Você também parece durão. É
+o meu próximo adversário?
+
+[20190] máx. 60 letras
+Kusiel? O que é isso?
+
+[20191] máx. 60 letras
+Entendi. Eu sabia que o patrocinador
+era meio estranho, mas... qual é a sua?
+
+[20192] máx. 60 letras
+Espera aí! Do que você está falando?
+Dar o meu corpo para você? Como assim?
+
+[20193] máx. 60 letras
+Nossa, você é maluco. Se quer um
+corpo forte, vai levantar peso, cara!
+
+[20194] máx. 60 letras
+Não existe atalho para ser o mais forte.
+
+[20195] máx. 60 letras
+Agora você sabe o que é o Kyokugen!
+
+[20196] máx. 60 letras
+Que tal treinar no meu dojo? Eu
+deixaria alguém como você muito forte.
+
+[20197] máx. 60 letras
+E-Ele sumiu...?
+
+[20198] máx. 60 letras
+Opa, opa, opa, que diabos está acontecendo
+aqui?! Lá se foi a minha cerimônia de campeão!
+
+[20199] máx. 60 letras
+Caramba! Mesmo para o THE KING OF FIGHTERS...
+isso saiu totalmente do controle.
+
+[20200] máx. 60 letras
+O que você está fazendo aqui?
+
+[20201] máx. 60 letras
+É, acho que é assim que as coisas acabam,
+né? Não parece que sempre acontece isso?
+
+[20202] máx. 60 letras
+Ah... infelizmente. Perdi o prêmio
+de novo, e o patrocinador sumiu.
+
+[20203] máx. 60 letras
+...Mas provei a força do estilo Kyokugen!
+Deu para ver pelo jeito que lutei na final,
+
+[20204] máx. 60 letras
+com certeza vamos ter o dobro de alunos.
+
+[20205] máx. 60 letras
+O quê? O que você quer dizer com isso?
+
+[20206] máx. 60 letras
+Hã?! Quer dizer que a final não foi...?
+
+[20207] máx. 60 letras
+Não acredito. Alguma ideia
+do que vou dizer para o pai?
+
+[20208] máx. 60 letras
+Ei, Yuri!
+
+[20209] máx. 60 letras
+Isso não importa! Mas o que...
+o que foi que você disse?
+
+[20210] máx. 60 letras
+Você treina todo dia para se
+exibir? Ou é tudo pelo dinheiro?
+
+[20211] máx. 60 letras
+Você acha mesmo que assim vai dominar o Kyokugen?
+
+[20212] máx. 60 letras
+Ah... ei, Yuri...
+
+[20213] máx. 60 letras
+Não, eu só estava... bem...
+
+[20214] máx. 60 letras
+Faz tempo mesmo que estamos nessa.
+
+[20215] máx. 60 letras
+É.
+
+[20216] máx. 60 letras
+Conheço alguém com golpes iguaizinhos aos seus.
+
+[20217] máx. 60 letras
+Oss!
+
+[20218] máx. 60 letras
+Com uma cara dessas, não dava para
+esquecer. Vem com tudo, esquisitão!
+
+[20219] máx. 60 letras
+Ora, veja só. Agora você não tem
+nada a perder. Bem irônico, não é?
+
+[20220] máx. 60 letras
+Para de falar e me deixa afundar a sua cara.
+
+[20221] máx. 60 letras
+Ei, você só pode ser... Luise Meyrink!
+A filha do professor Meyrink, não é?
+
+[20222] máx. 60 letras
+Que mundo pequeno... O que a filha única do
+famoso cientista de foguetes, o professor
+Meyrink, faz em um evento perigoso desses?
+
+[20223] máx. 60 letras
+Não importa, é? Bom, para nós
+importa você andar por aqui...
+
+[20224] máx. 60 letras
+Sem comentários. Não posso revelar
+a natureza da minha missão.
+
+[20225] máx. 60 letras
+E então, vai para casa agora?
+Ou vou ter que fazer você ir?
+
+[20226] máx. 60 letras
+Uau, impressionante. Você
+deve ser uma baita lutadora.
+
+[20227] máx. 60 letras
+Seus poderes são bem legais, mas daqui em
+diante é melhor deixar com os profissionais.
+
+[20228] máx. 60 letras
+Vá para casa e espere pelo seu pai.
+
+[20229] máx. 60 letras
+Não vou deixar nenhum sequestrador escapar,
+mas trazer os cientistas de volta em segurança
+
+[20230] máx. 60 letras
+é a nossa prioridade.
+
+[20231] máx. 60 letras
+Parece que... tem alguma coisa
+acontecendo no subterrâneo.
+
+[20232] máx. 60 letras
+Finalmente apareceu. O quê? Nem se apresenta?
+
+[20233] máx. 60 letras
+Kusiel?... É outra organização ligada
+à Addes, como a Mephistopheles, não é?
+
+[20234] máx. 60 letras
+Se você sabe disso, posso ir direto
+ao ponto. Vou perguntar na lata.
+
+[20235] máx. 60 letras
+Foram vocês que sequestraram os
+maiores cientistas do mundo?
+
+[20236] máx. 60 letras
+Que teoria. Então, o que vocês estão tramando?
+
+[20237] máx. 60 letras
+Hã? Do que se trata isso?
+
+[20238] máx. 60 letras
+Por mim, tudo bem. Vim aqui para
+acabar com gente como você mesmo.
+
+[20239] máx. 60 letras
+...Pode vir!!
+
+[20240] máx. 60 letras
+E aí... gostou dos meus punhos de napalm?
+
+[20241] máx. 60 letras
+Ainda quer ter a última palavra, é? Pode
+falar o quanto quiser lá no quartel-general.
+
+[20242] máx. 60 letras
+E-Ele sumiu...?!
+
+[20243] máx. 60 letras
+Droga! ...Destruição de provas...! Tomara
+que o meu parceiro tenha conseguido!
+
+[20244] máx. 60 letras
+Aquele cara fez mesmo uma bagunça enorme...!
+
+[20245] máx. 60 letras
+Ei, como foi?
+
+[20246] máx. 60 letras
+E os cientistas?
+
+[20247] máx. 60 letras
+Então eles nos passaram a perna, é?
+
+[20248] máx. 60 letras
+Droga! ...De volta à estaca zero.
+
+[20249] máx. 60 letras
+Não consegui cumprir a promessa.
+Ah, não é nada. Vamos para casa.
+
+[20250] máx. 60 letras
+Ei! Você está bem!
+
+[20251] máx. 60 letras
+Hã? O que houve? Depois de eu te dar
+a chance de levar toda a glória?
+
+[20252] máx. 60 letras
+Nada. Achei uma coisa que parecia um
+laboratório subterrâneo, mas estava vazio.
+
+[20253] máx. 60 letras
+Tentei juntar mais informações.
+Mas, de repente... Bum. E foi isso.
+
+[20254] máx. 60 letras
+Cara. Para onde levaram eles? ...A Addes é uma
+organização enorme, bem maior do que eu imaginava.
+
+[20255] máx. 60 letras
+Que tal comprar uns petiscos para
+o pessoal do quartel-general e ver
+se tem alguma novidade por lá?
+
+[20256] máx. 60 letras
+...É, eu também não.
+
+[20257] máx. 60 letras
+Leona! Você está bem?
+
+[20258] máx. 60 letras
+Caramba, você acabou mesmo com eles.
+
+[20259] máx. 60 letras
+Bom, cheguei ao subterrâneo. Achei um
+laboratório de pesquisa, mas todas as
+provas tinham sido retiradas.
+
+[20260] máx. 60 letras
+E todos os cientistas... parece que foram levados.
+
+[20261] máx. 60 letras
+Então me diga. O que você
+acha que eles estão tramando?
+
+[20262] máx. 60 letras
+Mar de estrelas...? Querem
+fazer uma viagem ao espaço?
+
+[20263] máx. 60 letras
+Nossa... estou falando sozinho, é?
+
+[20264] máx. 60 letras
+Espero que o fato de eu ser seu
+superior não te influencie.
+
+[20265] máx. 60 letras
+Um treino de artes marciais
+de vez em quando é legal, né?
+
+[20266] máx. 60 letras
+Que tal um treininho de artes marciais?
+
+[20267] máx. 60 letras
+O que houve, princesa? Fora de forma?
+
+[20268] máx. 60 letras
+Quem é você? Está tirando sarro de mim?
+
+[20269] máx. 60 letras
+Essa fala é minha.
+
+[20270] máx. 60 letras
+É mesmo? Para mim parece igual a sempre.
+
+[20271] máx. 60 letras
+Então que tal isto, fracassado?
+
+[20272] máx. 60 letras
+Você devia largar essa vida. Não é
+trabalho para gente que se respeita.
+
+[20273] máx. 60 letras
+Hã?
+
+[20274] máx. 60 letras
+Hã? Com quem você está me confundindo, gata?
+
+[20275] máx. 60 letras
+Senhor, o senhor voltou!
+
+[20276] máx. 60 letras
+Não trago boas notícias. O nosso
+esquadrão quase foi derrotado, mas
+conseguimos tirar todos de lá, senhor.
+
+[20277] máx. 60 letras
+Achamos uma espécie de laboratório
+subterrâneo, mas quase sem pistas,
+provavelmente porque estava totalmente vazio.
+
+[20278] máx. 60 letras
+Parece que tudo e todos tinham sido levados.
+
+[20279] máx. 60 letras
+De volta ao quartel-general?
+
+[20280] máx. 60 letras
+O que foi?
+
+[20281] máx. 60 letras
+Espera. Deixa eu adivinhar. Você deve ser a filha
+do professor Meyrink. Luise Meyrink, certo?
+
+[20282] máx. 60 letras
+O que eu queria mesmo saber é por que a filha do
+estimado professor Meyrink está neste torneio.
+
+[20283] máx. 60 letras
+Poderia explicar melhor?
+
+[20284] máx. 60 letras
+Seja como for, não posso
+deixar você andando por aqui.
+
+[20285] máx. 60 letras
+Sem comentários.
+
+[20286] máx. 60 letras
+Não acha que a senhora Meyrink ficaria arrasada
+se algo acontecesse com você E com o marido dela?
+
+[20287] máx. 60 letras
+Hmpf... Parece que você está aqui mesmo
+por um motivo, não só para se exibir...
+
+[20288] máx. 60 letras
+Já que perdeu para mim, o seu KOF acaba aqui.
+Vai ter que deixar a busca pelo seu pai conosco.
+
+[20289] máx. 60 letras
+Bom, tenho certeza de que o professor
+Meyrink ficaria comovido ao ouvir isso!
+
+[20290] máx. 60 letras
+Hmpf... Eu bem que senti que tinha
+alguma coisa no subterrâneo...
+
+[20291] máx. 60 letras
+Você parece um bom lutador. Quem é você?
+
+[20292] máx. 60 letras
+Kusiel? Me diga, é como a Mephistopheles?
+Não é uma das organizações ligadas à Addes?
+
+[20293] máx. 60 letras
+Se soltar agora os cientistas sequestrados
+e devolvê-los para mim, talvez eu te conte.
+
+[20294] máx. 60 letras
+Hmmm. O fruto do trabalho deles, é?
+O que... o que vocês estão tramando?
+
+[20295] máx. 60 letras
+O que isso quer dizer?
+
+[20296] máx. 60 letras
+Parece uma história interessante. Mas vai ter
+que terminar de contá-la atrás das grades.
+
+[20297] máx. 60 letras
+Você estava indo muito bem, mas
+parece que a sua sorte acaba aqui.
+
+[20298] máx. 60 letras
+Cala a boca! Se quer falar, fale no
+quartel-general, mas nada de advogado.
+
+[20299] máx. 60 letras
+Caramba?!
+
+[20300] máx. 60 letras
+Minha nossa, tomara que você escape dessa, Ralf!
+
+[20301] máx. 60 letras
+Você fez mesmo um estrago por aqui...
+
+[20302] máx. 60 letras
+Bom, infelizmente não peguei o chefão.
+
+[20303] máx. 60 letras
+Não pude fazer nada. Estou falando a
+verdade. Ele simplesmente sumiu no ar.
+
+[20304] máx. 60 letras
+E você, como se saiu? Os cientistas
+sequestrados deixaram alguma pista?
+
+[20305] máx. 60 letras
+Acho que levaram o material e o pessoal antes,
+para o caso de alguém como nós aparecer.
+
+[20306] máx. 60 letras
+Bom, pelo menos conseguimos destruir a base
+principal da Kusiel. Mas é duro voltar para
+o quartel-general de mãos vazias.
+
+[20307] máx. 60 letras
+Puxa, sei lá. Não sei se já quero
+voltar para o quartel-general.
+
+[20308] máx. 60 letras
+Não precisa pegar leve comigo
+só porque sou seu subordinado.
+
+[20309] máx. 60 letras
+Ai, ai...
+
+[20310] máx. 60 letras
+Vamos com muita calma.
+
+[20311] máx. 60 letras
+Está vendo do que eu falo?
+
+[20312] máx. 60 letras
+Você também está em missão? A vida é dura, né?
+
+[20313] máx. 60 letras
+Ralf, esse é um visual novo?
+
+[20314] máx. 60 letras
+O cara é tão parecido assim comigo?
+
+[20315] máx. 60 letras
+É, você está mesmo um pouco diferente.
+
+[20316] máx. 60 letras
+Esse cara não é moleza.
+
+[20317] máx. 60 letras
+Cansei de esperar.
+
+[20318] máx. 60 letras
+Estou ouvindo, mas não prometo nada. O que é?
+
+[20319] máx. 60 letras
+O que foi? Você veio até aqui
+só para me dizer para desistir?
+
+[20320] máx. 60 letras
+Você deve ter problemas sérios...
+
+[20321] máx. 60 letras
+Eu realmente não entendo. Pode
+me explicar do que está falando?
+
+[20322] máx. 60 letras
+Se não quer que eu siga em frente,
+precisa me vencer aqui. É simples assim.
+
+[20323] máx. 60 letras
+Sinto decepcionar, mas, como você
+perdeu, eu preciso seguir em frente.
+
+[20324] máx. 60 letras
+Não entendo o que quer dizer, mas não
+se preocupe comigo. Vou ficar bem.
+
+[20325] máx. 60 letras
+Tenho uma fé muito forte. E com essa
+fé posso superar qualquer coisa.
+
+[20326] máx. 60 letras
+Meu mestre me ensinou isso. Acredito nas
+palavras dele e vou buscar a vitória definitiva.
+
+[20327] máx. 60 letras
+Isto aqui é a final? Que coisa estranha.
+
+[20328] máx. 60 letras
+Você é o meu adversário... não é?
+
+[20329] máx. 60 letras
+Kusiel...? O que seria isso?
+
+[20330] máx. 60 letras
+Ah, entendi... agora sei por que
+consideram este torneio ilegal.
+
+[20331] máx. 60 letras
+Droga, nunca quis fazer parte da aposta
+de criaturas malignas como vocês...!
+
+[20332] máx. 60 letras
+Então qual é a sua intenção?
+
+[20333] máx. 60 letras
+Cale a boca, Jivatma!!!
+
+[20334] máx. 60 letras
+Eu, Chae Lim, vou esmagar a sua
+ambição maligna agora mesmo!
+
+[20335] máx. 60 letras
+Não entende? O mal nunca triunfa neste mundo!
+
+[20336] máx. 60 letras
+Você fala como se não fosse humano.
+
+[20337] máx. 60 letras
+O q-quê? Ele sumiu...
+
+[20338] máx. 60 letras
+Ele age igualzinho a um vilão...!
+
+[20339] máx. 60 letras
+Uá!
+
+[20340] máx. 60 letras
+Hã... O q-quê? Onde estou...?
+
+[20341] máx. 60 letras
+M-Mestre!
+
+[20342] máx. 60 letras
+O senhor me salvou, não foi, mestre?
+
+[20343] máx. 60 letras
+Que vergonha! Quase venci o Jivatma.
+Estive tão perto de derrotá-lo.
+
+[20344] máx. 60 letras
+Mestre...
+
+[20345] máx. 60 letras
+Sim, senhor!
+
+[20346] máx. 60 letras
+Vamos começar, tá?
+
+[20347] máx. 60 letras
+Vou mostrar a minha força no taekwondo!
+
+[20348] máx. 60 letras
+Uma luta satisfatória.
+
+[20349] máx. 60 letras
+Ufa... Esse foi um bom treino.
+
+[20350] máx. 60 letras
+Você devia escolher um caminho mais honrado.
+
+[20351] máx. 60 letras
+O mestre sempre fala de você
+e das suas habilidades.
+
+[20352] máx. 60 letras
+Ei, você! Que tal aprender taekwondo comigo?
+
+[20353] máx. 60 letras
+A honra é minha!
+
+[20354] máx. 60 letras
+O mal é algo que não posso perdoar.
+
+[20355] máx. 60 letras
+Vou aprender tudo o que
+puder lutando com um mestre.
+
+[20356] máx. 60 letras
+Vou mostrar tudo o que tenho!
+
+[20357] máx. 60 letras
+Finalmente apareceu? Para um novato, é
+muita coragem me fazer esperar tanto.
+
+[20358] máx. 60 letras
+Se estou preparada?
+
+[20359] máx. 60 letras
+Que não sei onde estou me metendo? É
+isso que está dizendo? Tenho certeza
+de que estou pronta, novato.
+
+[20360] máx. 60 letras
+Engraçado! Talvez você devesse
+seguir o próprio conselho!
+
+[20361] máx. 60 letras
+Bom, é isso. Boa sorte aí, novato!
+
+[20362] máx. 60 letras
+Não entendo... por que diabos está dizendo isso?
+
+[20363] máx. 60 letras
+Ninja que teme a morte não é ninja.
+Você não entende mesmo, não é?
+
+[20364] máx. 60 letras
+Eu esperava algo mais... está quieto
+demais. Isto é mesmo a final?
+
+[20365] máx. 60 letras
+Você é o meu...
+
+[20366] máx. 60 letras
+Kusiel...? O que é isso?
+
+[20367] máx. 60 letras
+Hmm... Entendi.
+
+[20368] máx. 60 letras
+Acho que entendi o que a Luise
+Meyrink estava tentando me dizer.
+
+[20369] máx. 60 letras
+Que vocês não passam de escória. Por
+que se dar a todo esse trabalho?
+
+[20370] máx. 60 letras
+Opa! Que atrevido, considerando que
+acabamos de nos conhecer. De qualquer
+forma, você não faz o meu tipo.
+
+[20371] máx. 60 letras
+Cara, você é patético, não é, senhor patrocinador?
+
+[20372] máx. 60 letras
+Você disse hoje? Acha mesmo que vai
+ter uma segunda vez? Está brincando?
+
+[20373] máx. 60 letras
+Ele desapareceu! Não pode ser!
+
+[20374] máx. 60 letras
+Ah, não!! Só pode ser
+brincadeira! Cadê o meu prêmio?!
+
+[20375] máx. 60 letras
+Ahh... Com o prêmio, eu e o Andy íamos
+tirar umas férias bem aconchegantes...
+
+[20376] máx. 60 letras
+Ei, mas cadê o Andy, afinal? Sei que
+ele precisa de um tempo sozinho, mas,
+
+[20377] máx. 60 letras
+nessas horas, ele podia pelo menos
+vir me apoiar. Por que não está aqui?
+
+[20378] máx. 60 letras
+...Quanto mais eu penso, mais eu fico furiosa...!
+
+[20379] máx. 60 letras
+Estou começando a achar que é tudo culpa do Andy!
+
+[20380] máx. 60 letras
+Aaaargh... Que loucura... Não
+acredito que esse cara sumiu.
+
+[20381] máx. 60 letras
+E ainda por cima, nada de
+prêmio! É tudo culpa do Andy!
+
+[20382] máx. 60 letras
+Estou oficialmente furiosa! Da próxima vez,
+eu e o Andy vamos entrar juntos no KOF!
+
+[20383] máx. 60 letras
+É isso. Vou reclamar e
+choramingar até ele aceitar.
+
+[20384] máx. 60 letras
+Você é...
+
+[20385] máx. 60 letras
+"Bem forte"? Quantos anos você tem? Você devia
+crescer... e aprender a pensar antes de falar!
+
+[20386] máx. 60 letras
+Ei, ei, você também é criança.
+
+[20387] máx. 60 letras
+Esse era um golpe ninja de Iga... Quem é você...?
+
+[20388] máx. 60 letras
+N... Não... e... espera... Eu ainda...
+
+[20389] máx. 60 letras
+Parece que você se meteu em uma encrenca.
+
+[20390] máx. 60 letras
+É... bom, vim até aqui para vencer
+você, mas parece que não está pronto.
+
+[20391] máx. 60 letras
+Hã? Está preocupado comigo? Ei,
+até que você é um amorzinho.
+
+[20392] máx. 60 letras
+No fim das contas, ela ainda é só uma criança.
+Da próxima vez, talvez eu a leve mais a sério...
+
+[20393] máx. 60 letras
+Ah, você é bonitinho, mas não como o Andy!
+
+[20394] máx. 60 letras
+Ei, grandão! Tudo bem?
+
+[20395] máx. 60 letras
+Mai Shiranui, mestra do estilo Shiranui, chegou!!
+
+[20396] máx. 60 letras
+...Você é tão legal, mas o
+seu irmão é tão babaca!!
+
+[20397] máx. 60 letras
+Geese... é você? ...Não pode ser!?
+
+[20398] máx. 60 letras
+Você é o meu tipo de adversário.
+
+[20399] máx. 60 letras
+...Você é mesmo a irmã mais nova dele?
+
+[20400] máx. 60 letras
+Hoje em dia é difícil achar bons novatos.
+
+[20401] máx. 60 letras
+Pense em mim como um clássico difícil. Azar o seu!
+
+[20402] máx. 60 letras
+Lá vem a Mai Shiranui!
+
+[20403] máx. 60 letras
+Acha que consegue mesmo... me fazer suar?
+
+[20404] máx. 60 letras
+Parece que você tem uns poderes misteriosos.
+
+[20405] máx. 60 letras
+Hã? Este planeta? Do que você está falando?
+
+[20406] máx. 60 letras
+Claro que não!
+
+[20407] máx. 60 letras
+Lá vem a Athena!
+
+[20408] máx. 60 letras
+Hã... você está bem?
+
+[20409] máx. 60 letras
+Quer um favor? Bom, se eu puder ajudar...
+
+[20410] máx. 60 letras
+Sim! A Athena vai vencer!
+
+[20411] máx. 60 letras
+Este lugar dá medo. É esta a arena da final?
+
+[20412] máx. 60 letras
+Minha nossa, você é...?
+
+[20413] máx. 60 letras
+Então me diga. O que é Kusiel?
+
+[20414] máx. 60 letras
+Eu imaginei...
+
+[20415] máx. 60 letras
+Sinto algo maligno em você. Você
+não é humano. Não é, não é mesmo?
+
+[20416] máx. 60 letras
+Responda! O que é você? Diga, por
+que está organizando este torneio?
+
+[20417] máx. 60 letras
+Se for assim, eu pertenço a todos os meus
+fãs. Se um dia eu for de uma pessoa só...
+
+[20418] máx. 60 letras
+...aí eu deixo de ser idol.
+
+[20419] máx. 60 letras
+Por que segue o caminho do mal quando tem
+um poder tão grande para usar no bem?
+
+[20420] máx. 60 letras
+Mesmo assim, as pessoas podem seguir
+o caminho do bem com a própria força
+e vontade. Até gente como você!
+
+[20421] máx. 60 letras
+Ele se teletransportou. Como conseguiu?
+
+[20422] máx. 60 letras
+Teletransporte!
+
+[20423] máx. 60 letras
+Depois de tudo isso, não consegui encontrá-los.
+
+[20424] máx. 60 letras
+Com licença, eu conheço você de algum lugar?
+
+[20425] máx. 60 letras
+Paz mundial? Soa familiar. Acho
+que me lembro de alguém assim...
+
+[20426] máx. 60 letras
+Você vai ter que me desculpar. T-Tenho uma
+reunião sobre o meu próximo show. Desculpa!
+
+[20427] máx. 60 letras
+O que você quer que eu diga?
+
+[20428] máx. 60 letras
+Será que... você ainda está no colégio, Kyo?
+
+[20429] máx. 60 letras
+É porque eu sou a eterna idol de todo mundo!
+
+[20430] máx. 60 letras
+Athena Asamiya está chegando!
+
+[20431] máx. 60 letras
+A Athena... está pronta.
+
+[20432] máx. 60 letras
+Você está bem, Ryo? Uau. Que bagunça, hein?
+
+[20433] máx. 60 letras
+Você disse "como sempre"? O quê? Então
+quer dizer que nos enganaram de novo...?
+
+[20434] máx. 60 letras
+Bom, eu diria que, com a sua
+força, isso até seria possível...
+
+[20435] máx. 60 letras
+Bom... é... parece que era
+provavelmente uma transmissão pirata.
+Eles invadiram o sinal da TV aberta...
+
+[20436] máx. 60 letras
+E a imagem ficou toda bagunçada na semifinal...
+
+[20437] máx. 60 letras
+Não aparecemos nada na TV!
+
+[20438] máx. 60 letras
+Nem um pouco. Pelo menos já me aqueci bem.
+
+[20439] máx. 60 letras
+Tem certeza de que não precisa se aquecer?
+
+[20440] máx. 60 letras
+Hã? Como assim, você não é lutadora?
+
+[20441] máx. 60 letras
+Não sei o que você está tramando, mas
+estou pronta e não vou me segurar!
+
+[20442] máx. 60 letras
+Acho que exagerei... você está bem?
+
+[20443] máx. 60 letras
+Um favor? Peça, e aí eu te digo...
+
+[20444] máx. 60 letras
+Hmmm, não ponha tanta pressão em mim...
+
+[20445] máx. 60 letras
+Hah. Não se preocupe. Vencer vai ser moleza.
+
+[20446] máx. 60 letras
+Hã? É aqui que vai ser a final?
+
+[20447] máx. 60 letras
+Quem é você? Por acaso você...
+você é o meu último adversário?
+
+[20448] máx. 60 letras
+Só pode ser brincadeira! Que ótimo! O
+KOF patrocinado por mais uma gangue?
+
+[20449] máx. 60 letras
+Acho que não estou entendendo... Por
+que se dar a todo esse trabalho?
+
+[20450] máx. 60 letras
+Que pena! Quem você pensa que eu sou?
+Acha mesmo que sou tão barata assim? A
+ponto de entrar na sua gangue nojenta?
+
+[20451] máx. 60 letras
+Estou com tudo! E agora, o que
+acha do meu estilo Kyokugen?
+
+[20452] máx. 60 letras
+Como assim, hoje? O que te faz ter tanta
+certeza de que vai ter outra chance?!
+
+[20453] máx. 60 letras
+Ora, vejam só... que mau perdedor!
+
+[20454] máx. 60 letras
+CARAMBA!... Ele sumiu...?!
+
+[20455] máx. 60 letras
+Espera aí. Aaaah!
+
+[20456] máx. 60 letras
+Ah! ...Por que tudo acaba assim? Eu
+venci, mas aposto que nem passou na TV.
+
+[20457] máx. 60 letras
+E o prêmio...
+
+[20458] máx. 60 letras
+Buááá!
+
+[20459] máx. 60 letras
+Ryo, o que você está fazendo aqui?
+
+[20460] máx. 60 letras
+Vocês... vocês me pegaram...
+Nem sei o que dizer...
+
+[20461] máx. 60 letras
+Quer dizer, você e o papai
+deviam ser mais profissionais.
+
+[20462] máx. 60 letras
+O único motivo de vocês ainda terem um dojo é que
+
+[20463] máx. 60 letras
+eu apareço na TV para trazer alunos.
+
+[20464] máx. 60 letras
+Brincadeirinha.
+
+[20465] máx. 60 letras
+...Ryo, na verdade você veio porque
+estava preocupado comigo, né?
+
+[20466] máx. 60 letras
+...Ryo, vamos para casa.
+
+[20467] máx. 60 letras
+Ei, se entrar agora no nosso dojo
+Kyokugen, dou desconto na mensalidade.
+
+[20468] máx. 60 letras
+Sério? Mas o meu karatê Kyokugen
+é um pouco diferente, sabia?
+
+[20469] máx. 60 letras
+Hiá!
+
+[20470] máx. 60 letras
+Você é sempre tão sério. Por que
+não relaxa um pouco? ...Sorria.
+
+[20471] máx. 60 letras
+Ei, Ryo?! Quando foi que você ficou
+tão legal? O que deu em você?
+
+[20472] máx. 60 letras
+sério mesmo...!
+
+[20473] máx. 60 letras
+V-Você é um fantasma?
+
+[20474] máx. 60 letras
+Minha intuição diz que quem
+está amaldiçoado é você.
+
+[20475] máx. 60 letras
+Ryo... Você está cada dia
+mais parecido com o papai.
+
+[20476] máx. 60 letras
+Ei, calma aí, esquisitão!
+
+[20477] máx. 60 letras
+Eu estava te procurando, Kyo.
+
+[20478] máx. 60 letras
+Pare de choramingar. Logo tudo
+vai acabar. Muito em breve.
+
+[20479] máx. 60 letras
+E o que você tem com isso?
+
+[20480] máx. 60 letras
+Hmm. Nunca pensei nisso.
+
+[20481] máx. 60 letras
+Mas, se eu matar você com estas
+mãos, enfim vou dormir bem.
+
+[20482] máx. 60 letras
+Isso me basta.
+
+[20483] máx. 60 letras
+É só isso que tem a dizer?
+
+[20484] máx. 60 letras
+Vou transformar você em cinzas.
+Cinzas de um vermelho ardente.
+
+[20485] máx. 60 letras
+O que foi? Está com medo de mim?
+
+[20486] máx. 60 letras
+Não aja como se me conhecesse. Eu não gosto disso.
+
+[20487] máx. 60 letras
+Vou entrar no seu jogo. Pode vir.
+
+[20488] máx. 60 letras
+Moleque.
+
+[20489] máx. 60 letras
+Eu? Capturado?
+
+[20490] máx. 60 letras
+Que coisa ridícula.
+
+[20491] máx. 60 letras
+Então, qual é a sua?
+
+[20492] máx. 60 letras
+Então você é o meu próximo adversário?
+
+[20493] máx. 60 letras
+Não sei que boatos você ouviu,
+mas está começando a me irritar.
+
+[20494] máx. 60 letras
+O quê...?
+
+[20495] máx. 60 letras
+Do que está falando? Você é louco.
+
+[20496] máx. 60 letras
+Apenas morra. É o final perfeito para você.
+
+[20497] máx. 60 letras
+Mas o que...?
+
+[20498] máx. 60 letras
+Vir até mim mostra que você
+tem coragem, afinal, Kyo.
+
+[20499] máx. 60 letras
+O que VOCÊ vai fazer?
+
+[20500] máx. 60 letras
+Então essa é a sua última canção?
+
+[20501] máx. 60 letras
+Vou reduzir você a cinzas.
+Cinzas manchadas de sangue!
+
+[20502] máx. 60 letras
+Pobre idiota. Se recuasse agora,
+eu não teria que te matar.
+
+[20503] máx. 60 letras
+Você quer morrer, não quer?!
+
+[20504] máx. 60 letras
+Vou dar um fim em tudo.
+
+[20505] máx. 60 letras
+Já está na hora de você morrer.
+
+[20506] máx. 60 letras
+Você só pode ser a filha do cientista sequestrado,
+o mundialmente famoso professor Meyrink.
+
+[20507] máx. 60 letras
+Por que uma garota como você está
+em um torneio violento desses?
+
+[20508] máx. 60 letras
+Opa, alguém está de mau humor. Bom,
+tenho um trabalho a fazer. Agradeço
+se não ficar no meu caminho.
+
+[20509] máx. 60 letras
+Bom, talvez... pense o que quiser.
+Só me deixe fazer o meu trabalho.
+
+[20510] máx. 60 letras
+Ou pretende continuar?
+
+[20511] máx. 60 letras
+Minha nossa. Mas o que... o que é você?
+
+[20512] máx. 60 letras
+Ainda estou em forma, hein? Sei que está
+preocupada com o professor, mas deixe comigo.
+
+[20513] máx. 60 letras
+Certo, vou me lembrar disso.
+
+[20514] máx. 60 letras
+O que está na superfície é só enfeite. Acho
+que o que importa está todo no subterrâneo.
+
+[20515] máx. 60 letras
+Ah, nada. Só me perdi. Ei, quem é você?
+
+[20516] máx. 60 letras
+Kusiel? Não é uma das organizações
+violentas da Addes, que treina assassinos?
+
+[20517] máx. 60 letras
+Mais ou menos isso. E então, onde estão
+os cientistas que vocês sequestraram?
+
+[20518] máx. 60 letras
+Bom, está na cara que vocês não ligam
+para a paz mundial. Qual é o seu plano?
+
+[20519] máx. 60 letras
+Hã? O que é isso?
+
+[20520] máx. 60 letras
+Dá um tempo. Os vilões sempre ficam tão
+dramáticos quando estão para morrer.
+
+[20521] máx. 60 letras
+Pronto. E agora, como se sente?
+
+[20522] máx. 60 letras
+Certo, hora de falar, amigo. Onde está o
+professor e qual é a verdade por trás da Addes?
+
+[20523] máx. 60 letras
+Inacreditável. Ele sumiu!
+
+[20524] máx. 60 letras
+Cara, tudo vai ficar enterrado nos
+escombros. Isso não é nada bom.
+
+[20525] máx. 60 letras
+Se ao menos eu tivesse descoberto o
+paradeiro dos cientistas sequestrados.
+
+[20526] máx. 60 letras
+Soiree Meira? Veja só. O que quer de mim?
+
+[20527] máx. 60 letras
+Sinto muito pelo que houve com o
+Fate. Mas a verdade é que eu não
+o matei. Foi aquela assassina.
+
+[20528] máx. 60 letras
+Ai, ai, é verdade que eu dei ao Fate
+algumas informações sobre a Mephistopheles,
+mas foi só um negócio simples.
+
+[20529] máx. 60 letras
+Ele queria a informação. Não é
+como se tivéssemos usado o Fate.
+
+[20530] máx. 60 letras
+É mesmo? Se é assim, vou ter que acabar com você.
+
+[20531] máx. 60 letras
+Mesmo que você perca, com esta
+luta ficamos quites, certo?
+
+[20532] máx. 60 letras
+Você não sabe nem da metade, irmão.
+
+[20533] máx. 60 letras
+Beleza!! Mostre tudo o que você tem!
+
+[20534] máx. 60 letras
+Não, cara, não é nada.
+
+[20535] máx. 60 letras
+...você venceu, não venceu?
+
+[20536] máx. 60 letras
+Bom, se você perdesse tão fácil,
+eu ficaria bem decepcionado.
+
+[20537] máx. 60 letras
+Eu sei. Perdi no meio do
+caminho. Pode me crucificar!
+
+[20538] máx. 60 letras
+Ei, o que foi?
+
+[20539] máx. 60 letras
+Um amigo?
+
+[20540] máx. 60 letras
+Cara, que droga... Odeio lutar com mulheres!
+
+[20541] máx. 60 letras
+Hã? Do que está falando?
+Você com certeza parece uma.
+
+[20542] máx. 60 letras
+Quer dizer, odeio ter que me segurar.
+Mulher chora por qualquer coisa.
+
+[20543] máx. 60 letras
+É o que vamos ver, não é?
+
+[20544] máx. 60 letras
+D-Desculpa. Odeio vencer mulheres. Você está bem?
+
+[20545] máx. 60 letras
+A-Até mais.
+
+[20546] máx. 60 letras
+Tudo bem. Eu não ligo mesmo.
+
+[20547] máx. 60 letras
+Então este é o palco final...?
+
+[20548] máx. 60 letras
+Odeio que me chamem assim. Quem é você?
+Não pode ser o meu adversário da final.
+
+[20549] máx. 60 letras
+Kusiel? O quê?
+
+[20550] máx. 60 letras
+Ah, cara, que droga. De novo, não.
+
+[20551] máx. 60 letras
+Nem fale o nome dele! Eu... não sou Geese Howard!
+
+[20552] máx. 60 letras
+Cale a boca! Vou lutar contra o meu
+destino e o meu nome! Não vou perder!
+
+[20553] máx. 60 letras
+Tá... que seja.
+
+[20554] máx. 60 letras
+Só pode ser brincadeira!
+Isso é tudo o que você tem?
+
+[20555] máx. 60 letras
+Você... Já chega. Eu...!
+
+[20556] máx. 60 letras
+O quê? Não...
+
+[20557] máx. 60 letras
+Que diabos é isso?... Nem parece que eu venci.
+
+[20558] máx. 60 letras
+Aquele idiota... Como ele consegue
+me derrubar desse jeito...?
+
+[20559] máx. 60 letras
+Eu... Eu vou ter que carregar o
+peso dele pelo resto da vida?
+
+[20560] máx. 60 letras
+Ei, cara, agradeço mesmo por tudo o que
+me contou, mas, sabe... a sua infância
+foi diferente da minha. Muito diferente.
+
+[20561] máx. 60 letras
+Vamos para casa, Terry... para Southtown.
+
+[20562] máx. 60 letras
+Certo. Vou mostrar que os
+meus dias de novato acabaram!
+
+[20563] máx. 60 letras
+Qual é, Terry? Você é mesmo o Lobo Lendário?
+
+[20564] máx. 60 letras
+Geese! É você!
+
+[20565] máx. 60 letras
+Você não conhece nem uma fração
+do sofrimento da minha mãe.
+
+[20566] máx. 60 letras
+Karatê Kyokugen? Conheço outra
+pessoa que usa esse estilo!
+
+[20567] máx. 60 letras
+Sempre à espreita, pelo visto.
+
+[20568] máx. 60 letras
+Então... quer tentar?
+
+[20569] máx. 60 letras
+Você é meu, e da minha mãe...!
+
+[20570] máx. 60 letras
+Eu senti que alguém estava me observando.
+
+[20571] máx. 60 letras
+Você precisa saber: é linda demais.
+
+[20572] máx. 60 letras
+Então, que tal me apresentar
+o verdadeiro karatê Kyokugen?
+
+[20573] máx. 60 letras
+Prepare-se para a minha... fúria!
+
+[20574] máx. 60 letras
+Você fala como se não tivesse nada
+a ver com isso. Seu pai não estava
+entre os cientistas desaparecidos?
+
+[20575] máx. 60 letras
+Então não tenho motivo para me conter.
+
+[20576] máx. 60 letras
+Devo avisar que vou colocar a minha
+missão acima dos seus sentimentos.
+
+[20577] máx. 60 letras
+Não precisa se preocupar. Nós
+cuidaremos do professor Meyrink.
+
+[20578] máx. 60 letras
+Lutamos justamente para evitar que isso aconteça.
+
+[20579] máx. 60 letras
+Mesmo sem informação suficiente sobre
+eles, eu vou, se é o que devo fazer.
+
+[20580] máx. 60 letras
+Não está na superfície, então
+deve estar embaixo. Certo?
+
+[20581] máx. 60 letras
+Quem é você?
+
+[20582] máx. 60 letras
+Kusiel? Uma das organizações ligadas à Addes?
+
+[20583] máx. 60 letras
+Quem faz as perguntas sou eu.
+Responda. Vocês levaram o professor
+Meyrink e o professor Makishima?
+
+[20584] máx. 60 letras
+O que exatamente vocês planejam fazer?
+
+[20585] máx. 60 letras
+Você é um sonhador. Na realidade,
+os seus planos acabam aqui.
+
+[20586] máx. 60 letras
+Cumprindo a missão.
+
+[20587] máx. 60 letras
+Você não pode vencer.
+
+[20588] máx. 60 letras
+Se quer dizer alguma coisa,
+diga no quartel-general.
+
+[20589] máx. 60 letras
+Desertor...?
+
+[20590] máx. 60 letras
+E o subterrâneo?
+
+[20591] máx. 60 letras
+Que pena...
+
+[20592] máx. 60 letras
+Para o distante mar de estrelas...
+
+[20593] máx. 60 letras
+Ele disse que ia partir para o mar de estrelas...
+
+[20594] máx. 60 letras
+Voltando ao quartel-general.
+
+[20595] máx. 60 letras
+Você vai se arrepender.
+
+[20596] máx. 60 letras
+Entendido.
+
+[20597] máx. 60 letras
+Enfim, continuo a minha missão.
+
+[20598] máx. 60 letras
+Entendido. Vou tratar você com luvas de pelica.
+
+[20599] máx. 60 letras
+Pode ser.
+
+[20600] máx. 60 letras
+Eri? Quem é essa?
+
+[20601] máx. 60 letras
+Não garanto que você sobreviva.
+
+[20602] máx. 60 letras
+Então você entrou no torneio mesmo assim. Acho
+que já tem idade para tomar as suas decisões.
+
+[20603] máx. 60 letras
+...então você sabia.
+
+[20604] máx. 60 letras
+Uau, Soiree. Estou impressionado
+que você tenha percebido isso.
+
+[20605] máx. 60 letras
+É, você ou eu: o mais forte
+deve proteger Southtown.
+
+[20606] máx. 60 letras
+Você ficou mais forte, Soiree.
+
+[20607] máx. 60 letras
+Você está bem?
+
+[20608] máx. 60 letras
+O Fate está olhando por nós,
+e não vou decepcioná-lo.
+
+[20609] máx. 60 letras
+Bom ver você de novo, Fräulein.
+Luise Meyrink, correto?
+
+[20610] máx. 60 letras
+Que pena encontrá-la aqui. O que está
+tentando dizer? Fale. O que você sabe?
+
+[20611] máx. 60 letras
+Meu passado?
+
+[20612] máx. 60 letras
+Eu não quero lutar com uma mulher,
+mas também não vou embora.
+
+[20613] máx. 60 letras
+Vamos, linda, me diga do que está falando.
+
+[20614] máx. 60 letras
+Sumiu?
+
+[20615] máx. 60 letras
+Judeim? Está me chamando de Judeim?
+
+[20616] máx. 60 letras
+Kusiel? O que restou da Mephistopheles?
+
+[20617] máx. 60 letras
+Addes... então eles estão por trás disso.
+
+[20618] máx. 60 letras
+Você acha?
+
+[20619] máx. 60 letras
+Não faço ideia do que está dizendo.
+Mas vou te dizer uma coisa.
+
+[20620] máx. 60 letras
+Enquanto eu viver, nunca vou perdoar
+você por chamar o Fate de idiota.
+
+[20621] máx. 60 letras
+Agora me conte tudo. Por que me chama
+de Judeim? Onde está o líder da Addes?
+
+[20622] máx. 60 letras
+Ele?
+
+[20623] máx. 60 letras
+O q-que é isso? Argh!
+
+[20624] máx. 60 letras
+Onde estou...?
+
+[20625] máx. 60 letras
+O que está acontecendo aqui? Diga!
+Por que estou aqui? O que houve?
+
+[20626] máx. 60 letras
+Espera. Ainda estou confuso. A última coisa que
+lembro é que venci aquele cara, e depois...
+
+[20627] máx. 60 letras
+É mesmo! Onde está o Soiree? Ele já devia ter
+chegado. Estou com um mau pressentimento.
+
+[20628] máx. 60 letras
+Como assim? Soiree? Onde está o Soiree?
+
+[20629] máx. 60 letras
+A Addes o pegou? Por que ele?
+
+[20630] máx. 60 letras
+Isto... isto é...!
+
+[20631] máx. 60 letras
+Então você está aqui.
+
+[20632] máx. 60 letras
+Eu não te mandaria ir embora.
+Você encontrou aquela mulher?
+
+[20633] máx. 60 letras
+Também tenho essa sensação. Mas não sei
+se é por você que ela está esperando.
+
+[20634] máx. 60 letras
+Talvez devesse parar de espalhar
+boatos. Agora, vamos logo com isso.
+
+[20635] máx. 60 letras
+Eu sempre dou tudo de mim quando luto com você.
+
+[20636] máx. 60 letras
+Tenha cuidado, Soiree.
+
+[20637] máx. 60 letras
+Soiree! Onde você está, Soiree?
+
+[20638] máx. 60 letras
+Você sabe para onde o Soiree foi?
+
+[20639] máx. 60 letras
+Diga. O que está acontecendo
+aqui? O que você sabe sobre nós?
+
+[20640] máx. 60 letras
+Lien Neville, a assassina
+que pertence ao Duke, hein?
+
+[20641] máx. 60 letras
+Tanto faz.
+
+[20642] máx. 60 letras
+Você matou o Fate, e foi o Duke que deu a ordem.
+Ou vai me dizer que estou errado de novo?
+
+[20643] máx. 60 letras
+Também não tenho tempo. Diga o que
+disser, vou fazer o que preciso fazer.
+
+[20644] máx. 60 letras
+Peça desculpas ao Fate no inferno.
+
+[20645] máx. 60 letras
+Cale a boca!! Você matou o
+Fate com um truque sujo.
+
+[20646] máx. 60 letras
+Não! O Fate fazia de tudo para negociar
+com o Duke. Homem honrado que era,
+tentou evitar sangue derramado à toa.
+
+[20647] máx. 60 letras
+Você venceu o Soiree e chegou até
+aqui? É melhor do que eu pensava.
+
+[20648] máx. 60 letras
+Parece que você sabe mais sobre
+mim do que eu. Conte mais.
+
+[20649] máx. 60 letras
+Não quero, mas acho que vou ter
+que usar a força para saber mais.
+
+[20650] máx. 60 letras
+E se eu perder?
+
+[20651] máx. 60 letras
+Diga o que aconteceu lá. E onde... onde
+está o Soiree? O Soiree ainda está lá?
+
+[20652] máx. 60 letras
+O que está dizendo? Soiree. Onde está o Soiree?!
+
+[20653] máx. 60 letras
+Você disse Addes?
+
+[20654] máx. 60 letras
+Você não terá piedade. ...desculpe.
+
+[20655] máx. 60 letras
+É só isso? Que decepção.
+
+[20656] máx. 60 letras
+Está me vendo, Fate?
+
+[20657] máx. 60 letras
+Hora de escrever o seu epitáfio.
+
+[20658] máx. 60 letras
+Você melhorou, mas falta instinto assassino.
+
+[20659] máx. 60 letras
+Pode pedir desculpas ao Fate depois.
+
+[20660] máx. 60 letras
+Se apagou, hein? Boa ideia.
+
+[20661] máx. 60 letras
+Bom, vamos ver essa força tão lendária.
+
+[20662] máx. 60 letras
+Olá, beleza asiática!
+
+[20663] máx. 60 letras
+Duke... Seu...!
+
+[20664] máx. 60 letras
+Eu jurava que você tinha uma loja na
+East Island. Vou ter que passar lá.
+
+[20665] máx. 60 letras
+Se quer ser tratada como uma dama de verdade,
+
+[20666] máx. 60 letras
+é melhor repensar os seus modos e as suas roupas.
+
+[20667] máx. 60 letras
+Tenho tanta coisa para te perguntar.
+
+[20668] máx. 60 letras
+Geese Howard?! Isto é... um sonho?
+
+[20669] máx. 60 letras
+Você não é um simples barman, é...?
+
+[20670] máx. 60 letras
+Aquela cidade... não é mais sua para governar.
+
+[20671] máx. 60 letras
+Não quero ofender, mas só pode ser brincadeira.
+
+[20672] máx. 60 letras
+Não tenho piedade, mesmo que você seja mulher.
+
+[20673] máx. 60 letras
+Deixe-me ver... a sua força.
+
+[20674] máx. 60 letras
+O Fate está me vendo. Por isso não posso perder.
+
+[20675] máx. 60 letras
+Eu... vou fazer você sentir
+o gosto amargo da derrota...
+
+[20676] máx. 60 letras
+Opa... por que é que eu sempre te
+vejo em lugares esquisitos como este?
+
+[20677] máx. 60 letras
+Bom... eu só não queria ficar de fora da diversão.
+Vai, você sabe que estou sempre com você, mano.
+
+[20678] máx. 60 letras
+Eu te respeito demais por se arriscar assim.
+
+[20679] máx. 60 letras
+É. Se vencermos uma batalha dessas,
+ninguém vai duvidar da nossa força.
+
+[20680] máx. 60 letras
+E, se vencermos, nenhum idiota vai se atrever
+a mexer com a nossa cidade. ...certo?
+
+[20681] máx. 60 letras
+Então... vamos nessa.
+
+[20682] máx. 60 letras
+Heh, heh... Ainda não estou no seu nível, Alba.
+
+[20683] máx. 60 letras
+Agora vai.
+
+[20684] máx. 60 letras
+Não se preocupe comigo. Vou para
+casa e deixo a Ann cuidar de mim.
+
+[20685] máx. 60 letras
+Agora que me deu essa surra, é
+melhor não perder para ninguém.
+
+[20686] máx. 60 letras
+Claro que vou. Não vai me mandar voltar
+depois de eu ter chegado até aqui, vai?
+Quero ficar e te dar cobertura.
+
+[20687] máx. 60 letras
+Não. ...Mas tenho mesmo a sensação de que
+ela está me esperando em algum lugar.
+
+[20688] máx. 60 letras
+Ei, pode parar aí. Dar em cima das
+garotas? Esse trabalho é meu, não
+seu... você nem gosta de garotas mesmo.
+
+[20689] máx. 60 letras
+Certo. Essa vai ser uma
+briga de família divertida.
+
+[20690] máx. 60 letras
+Alba, você me deixou vencer, não deixou?
+
+[20691] máx. 60 letras
+Mas o verdadeiro "King" tem que ser você, não eu.
+
+[20692] máx. 60 letras
+Meu sonho é ver você se tornar o "King"
+desta cidade. E agora que você é,
+
+[20693] máx. 60 letras
+vou ter tempo para fazer as coisas de que gosto!
+
+[20694] máx. 60 letras
+Eu sei. Eu sei. ...Não se preocupe, já vi
+lutas o bastante para saber me cuidar.
+
+[20695] máx. 60 letras
+Boa noite! Ou devo dizer "Guten
+Abend"... minha pequena Fräulein?
+
+[20696] máx. 60 letras
+Entendo. Sempre deixo as mulheres à vontade. É
+da minha natureza. A propósito, você está linda.
+
+[20697] máx. 60 letras
+Então, bela dama, por que não
+me conta um pouco sobre você?
+
+[20698] máx. 60 letras
+Quanto mais misteriosa você faz tudo
+parecer, mais eu quero que me conte!
+
+[20699] máx. 60 letras
+...Mesmo você sendo uma gata, não
+gosto que me digam o que fazer!
+
+[20700] máx. 60 letras
+Eu dou umas palmadas em garotinhas
+egoístas como você. Cuidado, docinho!
+
+[20701] máx. 60 letras
+E-Ela sumiu...?!
+
+[20702] máx. 60 letras
+Judeim...? Mas o que...? Está falando de mim?
+
+[20703] máx. 60 letras
+Ei... Cuidado com o que diz. Acho que você não
+quer me deixar com raiva... não ia gostar.
+
+[20704] máx. 60 letras
+Então me diga, quem é você, afinal?
+
+[20705] máx. 60 letras
+Hã? O que está dizendo...?
+
+[20706] máx. 60 letras
+Argh... M-Mas o que...?
+
+[20707] máx. 60 letras
+Eu sou...
+
+[20708] máx. 60 letras
+Eu sou... Eu sou Soiree Meira, de Southtown!
+
+[20709] máx. 60 letras
+Você é dramático demais...
+
+[20710] máx. 60 letras
+Deixo as perguntas para depois.
+Está pronto para lutar?
+
+[20711] máx. 60 letras
+Você disse de novo, né... Quem é
+você? Quem é Judeim? Quem é Kusiel?
+
+[20712] máx. 60 letras
+Do que diabos você está falando?...
+
+[20713] máx. 60 letras
+Só pode ser brincadeira. É muito mais
+fácil arrancar tudo de você aqui mesmo...
+
+[20714] máx. 60 letras
+Ugh. D-De novo, não!
+
+[20715] máx. 60 letras
+Auh...! Eu, eu...!
+
+[20716] máx. 60 letras
+Uooooooaaaah!!!
+
+[20717] máx. 60 letras
+Não se faça de boba. Você sabe
+muito bem o que eu quero.
+
+[20718] máx. 60 letras
+Se você não tivesse contado a ele aquela
+história estranha, o Fate não teria morrido!
+
+[20719] máx. 60 letras
+Acha mesmo que sou burro a ponto
+de acreditar numa história dessas?
+
+[20720] máx. 60 letras
+Tenho que acabar com você. Senão,
+nunca mais poderia encarar o Fate!
+
+[20721] máx. 60 letras
+É. Vou cumprir a minha palavra. Acho que estamos
+quites. ...Não importa, vou vencer mesmo.
+
+[20722] máx. 60 letras
+Quer dançar comigo? Dizem
+que sou um ótimo dançarino.
+
+[20723] máx. 60 letras
+Ah, qual é o problema? A gente não se vê há
+tanto tempo. Você age como se nem me conhecesse.
+
+[20724] máx. 60 letras
+Como pode ser tão fria?
+
+[20725] máx. 60 letras
+Estou cansado dessas frases vagas. Vamos
+simplificar... Se eu vencer, você dança comigo.
+
+[20726] máx. 60 letras
+O que me diz?
+
+[20727] máx. 60 letras
+cara... você não queria mesmo dançar comigo.
+
+[20728] máx. 60 letras
+Gosto ainda mais de você. Da
+próxima vez a gente dança, certo?
+
+[20729] máx. 60 letras
+Ora, ora, a atração principal.
+
+[20730] máx. 60 letras
+Você não estava pronto para
+lutar com alguém como eu.
+
+[20731] máx. 60 letras
+Bom, não posso dizer que não esperava por isso.
+
+[20732] máx. 60 letras
+Ei, mano, parece que você
+está um pouco tenso demais.
+
+[20733] máx. 60 letras
+Foi você quem matou o Fate?
+
+[20734] máx. 60 letras
+Vou te tratar como a garotinha malvada que
+você é... e começar com umas belas palmadas!
+
+[20735] máx. 60 letras
+Credo... você é um estraga-prazeres! Tem
+que relaxar e curtir a vida como eu!
+
+[20736] máx. 60 letras
+Capoeira lá da terra natal? Interessante!
+
+[20737] máx. 60 letras
+Opa... e aí, gata! Hoje pode
+ser o meu dia de sorte!
+
+[20738] máx. 60 letras
+Ah, conta. E quero saber de tudo.
+
+[20739] máx. 60 letras
+É sério? Você devia estar morto!
+
+[20740] máx. 60 letras
+Hã? Você andou malhando?
+
+[20741] máx. 60 letras
+Então essa é a tal nova capoeira
+de que todo mundo fala?!
+
+[20742] máx. 60 letras
+Isso é trabalho para um exorcista,
+mas acho que vai ter que ser comigo.
+
+[20743] máx. 60 letras
+Você só tem papo mesmo, não é?
+
+[20744] máx. 60 letras
+Será que você acompanha o meu jogo de pernas?
+
+[20745] máx. 60 letras
+Você está enganado. Não sou
+a gatinha daquele homem.
+
+[20746] máx. 60 letras
+Essa informação é confidencial.
+
+[20747] máx. 60 letras
+Não tenho tempo para conversa. Volte para
+o gueto, seu cão. Aqui não é o seu lugar.
+
+[20748] máx. 60 letras
+Esqueça o Fate. Ele não teve sorte.
+
+[20749] máx. 60 letras
+Truque sujo? Ora. Foi o Fate que tentou
+assassinar o Duke. Isso, sim, é sujo!
+
+[20750] máx. 60 letras
+Talvez o Fate fosse um homem
+honrado. Talvez até demais.
+
+[20751] máx. 60 letras
+Eu o respeitava e lutei com ele um contra um.
+Duke e os capangas dele não encostaram um dedo.
+
+[20752] máx. 60 letras
+Eu o venci na luta justa que ele
+queria, e ele morreu. Essa é a verdade.
+
+[20753] máx. 60 letras
+Se não gostou da história, volte
+quando estiver mais forte. Da próxima
+vez, mando você para onde o Fate está.
+
+[20754] máx. 60 letras
+Se eu fosse você, teria mais
+cuidado ao me dar as costas.
+
+[20755] máx. 60 letras
+Sim, uma vida agradável, mas
+cheia de arrependimentos.
+
+[20756] máx. 60 letras
+O jeito como vivo foi decidido no
+dia em que você matou os meus pais.
+
+[20757] máx. 60 letras
+Não, obrigada.
+
+[20758] máx. 60 letras
+Prefiro mandar você para a sua terra
+natal, direto de volta ao inferno.
+
+[20759] máx. 60 letras
+Diga uma coisa. Quando matou os meus
+pais, por que não me matou também?
+
+[20760] máx. 60 letras
+Não imaginou que um dia eu mataria você?
+
+[20761] máx. 60 letras
+Quem faz as perguntas sou eu. Responda.
+
+[20762] máx. 60 letras
+Irmã?
+
+[20763] máx. 60 letras
+Você me salvou para compensar a morte da sua irmã?
+
+[20764] máx. 60 letras
+Você é?
+
+[20765] máx. 60 letras
+Você é da Addes?
+
+[20766] máx. 60 letras
+Jivatma, da Kusiel?
+
+[20767] máx. 60 letras
+Foi você...?!
+
+[20768] máx. 60 letras
+Ele sumiu...!
+
+[20769] máx. 60 letras
+Você não vai escapar tão fácil. Tenho muito a
+perguntar sobre aquele cara, a Kusiel e a Addes.
+
+[20770] máx. 60 letras
+Não posso voltar atrás. Agora sei
+para onde dirigir a minha vingança.
+
+[20771] máx. 60 letras
+Eu...
+
+[20772] máx. 60 letras
+Eu me pareço mesmo com a sua irmã?
+
+[20773] máx. 60 letras
+Como se atreve? Foi você quem me criou assim!
+
+[20774] máx. 60 letras
+Eu vou.
+
+[20775] máx. 60 letras
+Infelizmente não sou santa a ponto de parar agora.
+Graças à educação que uma certa pessoa me deu.
+
+[20776] máx. 60 letras
+Não tenho interesse no torneio. Só quero
+te matar. É a única coisa que me importa.
+
+[20777] máx. 60 letras
+Hoje vinguei a morte da minha mãe e do meu pai.
+
+[20778] máx. 60 letras
+Eu sei.
+
+[20779] máx. 60 letras
+Lembre-se da minha imagem antes
+de adormecer... para sempre.
+
+[20780] máx. 60 letras
+Não, espere!
+
+[20781] máx. 60 letras
+Por que você simplesmente não
+me matou? Agora e há 15 anos!
+
+[20782] máx. 60 letras
+Que fique claro: enquanto eu
+viver, vou sempre te perseguir!
+
+[20783] máx. 60 letras
+Espere, Duke! Espere.
+
+[20784] máx. 60 letras
+Já terminou os seus assuntos?
+
+[20785] máx. 60 letras
+Um trabalho que vai fazer
+você trair a Addes? O que é?
+
+[20786] máx. 60 letras
+Não tente me dar sermão. Sabe,
+acabei de perceber que...
+
+[20787] máx. 60 letras
+simplesmente matar você não bastaria
+para vingar a morte dos meus pais.
+
+[20788] máx. 60 letras
+Você... você só cumpre as ordens do seu chefe.
+
+[20789] máx. 60 letras
+Bom, na verdade, vou. Aceito
+qualquer informação ligada à Addes!
+
+[20790] máx. 60 letras
+Uma velha história?
+
+[20791] máx. 60 letras
+Hora de dormir, garotinho.
+
+[20792] máx. 60 letras
+Você foi uma perda de tempo.
+
+[20793] máx. 60 letras
+É você que quer me enfrentar?
+
+[20794] máx. 60 letras
+E daí?
+
+[20795] máx. 60 letras
+Chega de conversa. Vamos ver esses
+métodos militares de assassinato.
+
+[20796] máx. 60 letras
+Como você quer morrer? Mando você
+para o inferno do jeito que preferir.
+
+[20797] máx. 60 letras
+Hoje é o seu dia de sorte: vai ser
+sacrificado por uma mulher como eu.
+
+[20798] máx. 60 letras
+Olá, garotão. Sim, vou te
+levar ao céu... literalmente.
+
+[20799] máx. 60 letras
+É mesmo?
+
+[20800] máx. 60 letras
+Tanto faz. Tem certeza de que sabe lutar?
+
+[20801] máx. 60 letras
+Está na hora de acabar com isso.
+
+[20802] máx. 60 letras
+Ah, é? Você vai ver do que eu sou capaz.
+
+[20803] máx. 60 letras
+Aguenta tudo o que eu tenho para dar?
+
+[20804] máx. 60 letras
+Acha mesmo que consegue
+satisfazer uma mulher como eu?
+
+[20805] máx. 60 letras
+Uau! Que magia! Como você
+fez isso? Vai. Conta! Conta!
+
+[20806] máx. 60 letras
+Não, NÃO!! Era magia! A
+Mignon sabe que era magia!!
+
+[20807] máx. 60 letras
+A Mignon está com tanta inveja de você!
+
+[20808] máx. 60 letras
+Você não está sendo justa. Eu preciso,
+preciso arrancar de você o segredo da magia!
+
+[20809] máx. 60 letras
+Às vezes posso usar magia de emergência em
+ocasiões especiais como esta, quando a paz
+mundial está em jogo! Para trás e cuidado!
+
+[20810] máx. 60 letras
+O quê? O que aconteceu com a sua
+magia? Você não é uma bruxa?
+
+[20811] máx. 60 letras
+Ah, você não é bruxa? Não entendi.
+Mas, se a Mignon venceu, fico FELIZ!
+
+[20812] máx. 60 letras
+A Mignon vai buscar a paz do mundo
+inteiro! Nãããão, brincadeirinha!
+
+[20813] máx. 60 letras
+Lá vem a Mignon, apóstola da
+paz! Ei, cadê todo mundo?
+
+[20814] máx. 60 letras
+Uá! Um feiticeiro do m-mal! Você tem
+mesmo cara de quem usa magia negra!
+
+[20815] máx. 60 letras
+Ooh! Você é tão mau a ponto de zombar
+da Mignon? Não tenho certeza, mas
+acho que foi isso! Você me esnobou!
+
+[20816] máx. 60 letras
+Aaaargh! Que raiva!
+
+[20817] máx. 60 letras
+Ah! Acho que fui esnobada de novo.
+
+[20818] máx. 60 letras
+Hã, um ataque repentino à minha
+pureza? A Mignon está em perigo!
+
+[20819] máx. 60 letras
+E-Em uma situação dessas...!
+
+[20820] máx. 60 letras
+É o meu destino te destruir. A Mignon é
+neta da bruxa lendária! Proteja-me, ó vovó!
+
+[20821] máx. 60 letras
+A Mignon vai... A Mignon vai... grrrr.
+A Mignon vai derrotar esse cara e
+trazer a paz mundial em nome da vovó.
+
+[20822] máx. 60 letras
+Gira, gira, gira e gira de
+novo! A Mignon arrasa! Uhuu!
+
+[20823] máx. 60 letras
+Ha, ha, ha... você se distraiu com
+toda a magia e todo o charme místico
+da Mignon... haaa... Brincadeirinha!
+
+[20824] máx. 60 letras
+O quê?! Outra supermagia?!
+
+[20825] máx. 60 letras
+Ah, não! A Mignon está em crise de
+novo! Mas desta vez não tem graça!
+
+[20826] máx. 60 letras
+Hiiiaaaah!
+
+[20827] máx. 60 letras
+Ufa! Achei que era o meu fim.
+É um milagre eu estar viva.
+
+[20828] máx. 60 letras
+É tão difícil conquistar a paz mundial.
+Venci o feiticeiro do mal, mas ainda
+tenho muito chão pela frente.
+
+[20829] máx. 60 letras
+Ninon! O que você está fazendo aqui...?
+
+[20830] máx. 60 letras
+Isso é coisa que se diga à sua irmã
+mais velha? O que há com você? Por
+que é sempre tão má e insensível?
+
+[20831] máx. 60 letras
+Aiii! Não irrite a Mignon desse jeito de novo...!
+
+[20832] máx. 60 letras
+Hmmpf. Vou, sim!!
+
+[20833] máx. 60 letras
+Ah, a Ninon virou uma bruxinha
+delinquente! O que eu faço?
+
+[20834] máx. 60 letras
+E... espera! Não posso deixá-la ir assim!
+Antes da paz mundial, preciso dar um jeito
+na minha família! Espera, volta, Ninon!
+
+[20835] máx. 60 letras
+Ahá! Finalmente te achei. Hu-hu!
+
+[20836] máx. 60 letras
+O que é mais forte, o seu poder psíquico ou
+os meus poderes mágicos? Vamos descobrir!
+
+[20837] máx. 60 letras
+Ora! Como você é grossa! Não se lembra
+de mim? Eu sou a Mignon, a bruxa
+genial que trabalha pela paz mundial!
+
+[20838] máx. 60 letras
+Eu sou Mignon Beart! Não
+me diga que não se lembra!
+
+[20839] máx. 60 letras
+Ah! Pior ainda! Trabalho pela paz mundial e você
+nem se lembra de mim? Nunca vou te perdoar! Vem!
+
+[20840] máx. 60 letras
+Está tentando se exibir na minha frente?
+Aiii! Estou tão mor-ti-fi-ca-da!
+
+[20841] máx. 60 letras
+Acho que também tenho que marcar os meus shows! A
+Mignon tem que aparecer mais do que essa garota!
+
+[20842] máx. 60 letras
+Com a beleza e a magia da Mignon, o povo do
+mundo vai conhecer a verdadeira felicidade!
+
+[20843] máx. 60 letras
+Com vocês, Mignon Beart, a feiticeira do século!
+
+[20844] máx. 60 letras
+Prazer em conhecer você. Eu sou Mignon Beart!
+
+[20845] máx. 60 letras
+Uhuuu!
+
+[20846] máx. 60 letras
+A Mignon venceu de lavada!
+
+[20847] máx. 60 letras
+Meu poder mágico e milagroso arrasa!
+
+[20848] máx. 60 letras
+Vitória perfeita!
+
+[20849] máx. 60 letras
+Ai! Ai, ui, ai!
+
+[20850] máx. 60 letras
+A Mignon fez besteira de novo!
+
+[20851] máx. 60 letras
+Ei! Não foi você que me chamou de criança?
+
+[20852] máx. 60 letras
+Mmmmm! Está me tratando como criança de novo!
+
+[20853] máx. 60 letras
+Agora vamos ver o que é mais forte: o
+seu poder psíquico ou a magia da Mignon.
+
+[20854] máx. 60 letras
+Que magia incrível! Como você fez isso?!
+
+[20855] máx. 60 letras
+Duas irmãs em uma batalha entre
+o bem e o mal. Hi, hi, hi...
+
+[20856] máx. 60 letras
+Entendeu agora? A sua irmã mais velha arrasa!
+
+[20857] máx. 60 letras
+Aaaargh! Essa garota me deixa tão brava!
+
+[20858] máx. 60 letras
+Vou te mostrar de quem é a melhor magia!
+
+[20859] máx. 60 letras
+A Mignon não pode perder de jeito nenhum!
+
+[20860] máx. 60 letras
+A Mignon está chamativa demais desta
+vez também? Você acha que exagerei?
+
+[20861] máx. 60 letras
+Por que você veio? Se tivesse ficado
+longe, teria tido uma vida agradável.
+
+[20862] máx. 60 letras
+Viver por vingança? Que tédio.
+
+[20863] máx. 60 letras
+Então vou mandar você direto para os seus pais.
+
+[20864] máx. 60 letras
+...Para que quer saber?
+
+[20865] máx. 60 letras
+Eu já tive... uma irmã.
+
+[20866] máx. 60 letras
+Sem pais, sem parentes, tudo o que eu tinha era
+a minha irmã. Mas ela morreu há mais de 20 anos.
+
+[20867] máx. 60 letras
+Vá em frente, ria de mim. Fui ingênuo.
+Jurei lealdade à organização, acreditando
+que salvariam a minha irmã doente.
+
+[20868] máx. 60 letras
+O que está fazendo? Me mate e vá embora.
+
+[20869] máx. 60 letras
+Não está pensando em desafiar a Addes, está?
+
+[20870] máx. 60 letras
+Não. A minha irmã era mais graciosa.
+
+[20871] máx. 60 letras
+Bom... não sei o tamanho da Addes. Só
+conheço o chefe, e ele é muito poderoso.
+
+[20872] máx. 60 letras
+Alguém com um poder ainda maior que o de Jivatma.
+
+[20873] máx. 60 letras
+...Você ainda vai?
+
+[20874] máx. 60 letras
+Foi você quem chegou até aqui...?
+
+[20875] máx. 60 letras
+Fui eu quem te treinou para ser uma assassina.
+
+[20876] máx. 60 letras
+Acha que pode me derrotar?
+
+[20877] máx. 60 letras
+Por que quer saber? Ou quer que
+eu acabe com a sua vida agora?
+
+[20878] máx. 60 letras
+Faça o que quiser. A vida é sua.
+
+[20879] máx. 60 letras
+Mas não tenho tempo para isso. Tenho
+coisas a fazer. Se quer a minha vida,
+espere eu terminar os meus assuntos.
+
+[20880] máx. 60 letras
+O que você acha que sabe?
+
+[20881] máx. 60 letras
+Não diga mais nada...!
+
+[20882] máx. 60 letras
+Seja lá o que você acha que
+sabe, não é da sua conta.
+
+[20883] máx. 60 letras
+Ela... sumiu.
+
+[20884] máx. 60 letras
+Você. ...Limpei a sua sujeira,
+como mandou. Devia ficar feliz.
+
+[20885] máx. 60 letras
+Não me chame assim... me dá nojo.
+
+[20886] máx. 60 letras
+O quê? Que dispositivo? Como assim?
+
+[20887] máx. 60 letras
+Hmpf... Está dizendo que não precisa mais de mim?
+
+[20888] máx. 60 letras
+Deixe-me perguntar uma coisa.
+
+[20889] máx. 60 letras
+Minha irmã... a organização ia curá-la
+e, em troca, virei cobaia do "Projeto".
+
+[20890] máx. 60 letras
+Foi a doença que a matou?
+
+[20891] máx. 60 letras
+Qual é a graça?
+
+[20892] máx. 60 letras
+Hmpf.
+
+[20893] máx. 60 letras
+Jalange...? O cirurgião que me
+transformou. O que ele sabe?
+
+[20894] máx. 60 letras
+Sinto muito, mas vai ter que esperar
+a sua vez. Surgiu outra coisa.
+
+[20895] máx. 60 letras
+Você sempre foi intrometida
+demais. É um péssimo hábito.
+
+[20896] máx. 60 letras
+E daí? Pretende esmagar a própria Addes?
+
+[20897] máx. 60 letras
+Vou contar uma velha história.
+
+[20898] máx. 60 letras
+É sobre mim, antes de ganhar esta
+cicatriz no pescoço. Eu já tive uma irmã.
+
+[20899] máx. 60 letras
+Faz mais de 20 anos...
+
+[20900] máx. 60 letras
+Queime nas chamas do Hades!
+
+[20901] máx. 60 letras
+Espero que consiga me divertir...
+
+[20902] máx. 60 letras
+Você não está no meu nível. Entendeu?
+
+[20903] máx. 60 letras
+Saia da minha frente. Você não vale nada.
+
+[20904] máx. 60 letras
+Vingar a morte do Fate? Hmpf, não me faça
+rir. Quem dera você estivesse à altura dele.
+
+[20905] máx. 60 letras
+...você está morto.
+
+[20906] máx. 60 letras
+Não me importaria de te dar a minha vida um dia.
+
+[20907] máx. 60 letras
+Mas, infelizmente, hoje não é o dia.
+
+[20908] máx. 60 letras
+Lutando pela sua irmãzinha? Hmpf... que engraçado.
+
+[20909] máx. 60 letras
+Hmpf... você devia dar mais valor a eles.
+
+[20910] máx. 60 letras
+Procurando companhia, mocinha? Eu só
+posso... só posso levá-la ao inferno!
+
+[20911] máx. 60 letras
+Eu não traí a organização. Se
+quer saber, foi ela que me traiu.
+
+[20912] máx. 60 letras
+Esse é um belo pesadelo. Nada mau.
+
+[20913] máx. 60 letras
+Você sempre foi um espertinho, não é?
+
+[20914] máx. 60 letras
+Mostre o que você tem.
+
+[20915] máx. 60 letras
+Ah, vou mandar você de volta...
+direto para o inferno!
+
+[20916] máx. 60 letras
+Mostre que não é só conversa.
+
+[20917] máx. 60 letras
+Você devia saber o seu lugar.
+
+[20918] máx. 60 letras
+Seguindo os passos do Fate? Se é o que você quer.
+
+[20919] máx. 60 letras
+Bom, pelo menos no papo você luta muito bem.
+
+[20920] máx. 60 letras
+Com estes punhos, não há nada
+que eu não possa pulverizar!
+
+[20921] máx. 60 letras
+Ah, você está vivo.
+
+[20922] máx. 60 letras
+É, só eu.
+
+[20923] máx. 60 letras
+Ele disse que ia continuar porque achou uma pista.
+
+[20924] máx. 60 letras
+Aham. Ele disse que não era para
+crianças... Mas eu não sou mais criança.
+
+[20925] máx. 60 letras
+O que é isso, tio?
+
+[20926] máx. 60 letras
+Mas a Sela sempre te chama assim, de tio.
+
+[20927] máx. 60 letras
+Como eu devo te chamar?
+
+[20928] máx. 60 letras
+Tá bom.
+
+[20929] máx. 60 letras
+Hah! Quem é você?
+
+[20930] máx. 60 letras
+É, isso mesmo, mas quem é você? Eu sou...
+
+[20931] máx. 60 letras
+Eu sou a Kula.
+
+[20932] máx. 60 letras
+Acho que estamos no mesmo barco.
+
+[20933] máx. 60 letras
+Bom, você foi criada só para lutar. E eu também.
+
+[20934] máx. 60 letras
+Sabe, você vai ficar com rugas se viver com
+raiva desse jeito. Devia sorrir um pouco.
+
+[20935] máx. 60 letras
+Pronto, terminei.
+
+[20936] máx. 60 letras
+Q-Quem é você?
+
+[20937] máx. 60 letras
+Porque o meu tio disse que, se eu ajudasse,
+ia comprar um montão de sorvete para mim.
+
+[20938] máx. 60 letras
+Não, ele não é meu tio de
+verdade. Eu só chamo ele de tio.
+
+[20939] máx. 60 letras
+E fui eu que disse que queria entrar.
+Queria me exercitar um pouco e ouvi
+dizer que o K' também ia entrar.
+
+[20940] máx. 60 letras
+Então, se não tomar cuidado, você vai perder.
+
+[20941] máx. 60 letras
+Ela sumiu.
+
+[20942] máx. 60 letras
+...É com você que eu vou lutar?
+
+[20943] máx. 60 letras
+Aham. Não ligo para essas histórias. Você...
+já ouviu falar do professor Makishima?
+
+[20944] máx. 60 letras
+Ei, pode soltar ele para mim? Senão,
+não consigo terminar o meu trabalho.
+
+[20945] máx. 60 letras
+Não vai devolver ele?
+
+[20946] máx. 60 letras
+Eu... eu não sou uma arma!
+
+[20947] máx. 60 letras
+Mesmo assim, eu não sou uma arma!
+
+[20948] máx. 60 letras
+Eu... eu odeio você!
+
+[20949] máx. 60 letras
+Me diz, onde está o professor Makishima?
+
+[20950] máx. 60 letras
+Hã? Ele não está aqui?
+
+[20951] máx. 60 letras
+Agora ele também sumiu.
+
+[20952] máx. 60 letras
+Puxa vida! Eu odeio isso!
+
+[20953] máx. 60 letras
+É, como eu disse... o professor e os
+outros foram levados para outro lugar.
+
+[20954] máx. 60 letras
+...ou, se não foi isso, a esta
+altura já morreram todos.
+
+[20955] máx. 60 letras
+Sabe... não é culpa minha.
+
+[20956] máx. 60 letras
+Tá! Estou indo. Até mais.
+
+[20957] máx. 60 letras
+Você é... você é tão bonitinho,
+mas está sempre tão bravo!
+
+[20958] máx. 60 letras
+Viu? Lá vai você de novo!
+
+[20959] máx. 60 letras
+Tchau, tchau!
+
+[20960] máx. 60 letras
+Era isso que você queria?
+
+[20961] máx. 60 letras
+A Kula não vai desistir... Diana.
+
+[20962] máx. 60 letras
+Tá, vamos lá!
+
+[20963] máx. 60 letras
+Eu arraso! Brincadeirinha.
+
+[20964] máx. 60 letras
+Se eu vencer, ganho um prêmio?
+
+[20965] máx. 60 letras
+Eca, odeio fogo.
+
+[20966] máx. 60 letras
+Tudo bem, vou me esforçar um pouquinho.
+
+[20967] máx. 60 letras
+Vamos nessa, K'!
+
+[20968] máx. 60 letras
+Vamos, tio!
+
+[20969] máx. 60 letras
+Você é como eu, uma arma humana, né?
+
+[20970] máx. 60 letras
+Você me dá um pouco de medo.
+
+[20971] máx. 60 letras
+Ora, há quanto tempo, herói de Southtown!
+
+[20972] máx. 60 letras
+Quem dera eu pudesse ter ficado por lá...
+Mas agora um moleque diz que é o King de
+Southtown, e isso me ferve o sangue.
+
+[20973] máx. 60 letras
+Então tive que vir ver com os meus
+próprios olhos esse tal de King.
+
+[20974] máx. 60 letras
+...Com quem acha que está falando?
+Não se atreva a falar comigo assim!
+
+[20975] máx. 60 letras
+Vou cuidar daquele moleque na hora certa. Mas
+primeiro deixa eu te apresentar o meu bastão!
+
+[20976] máx. 60 letras
+Heh... Hoje vou me divertir um pouco com você!
+
+[20977] máx. 60 letras
+Maldito. Por que... por que
+diabos você ainda está vivo?!
+
+[20978] máx. 60 letras
+Foi você que levou o Geese
+à morte! Agora vai pagar.
+
+[20979] máx. 60 letras
+Cale a boca! Não se atreva a me dar sermão!
+Você vivia tentando vingar o seu pai.
+
+[20980] máx. 60 letras
+Você não tem o direito de me dizer o que fazer.
+
+[20981] máx. 60 letras
+Nunca vou te perdoar enquanto eu
+viver, e um dia vou te destruir!
+
+[20982] máx. 60 letras
+Não me trate com pena! Terry! Seu verme!
+
+[20983] máx. 60 letras
+Você... você me deixou vencer, não
+foi? Por que não lutou para valer?
+
+[20984] máx. 60 letras
+Vá se danar. Não preciso da sua
+pena. Pare de zombar de mim!
+
+[20985] máx. 60 letras
+Seu veeeeerme!
+
+[20986] máx. 60 letras
+Você nunca vai ter o meu perdão. Mas hoje é
+o seu dia de sorte. Vamos nos ver de novo.
+
+[20987] máx. 60 letras
+Sentido? Não penso nisso
+quando luto. Mas acho que...
+
+[20988] máx. 60 letras
+eu luto para que vocês, ratinhos, nunca esqueçam o
+verdadeiro poder do lutador supremo, Geese Howard!
+
+[20989] máx. 60 letras
+É por isso.
+
+[20990] máx. 60 letras
+Cale a boca! Você é irritante!!
+Se não veio lutar, dê o fora!
+
+[20991] máx. 60 letras
+Cale a boca! Droga.
+
+[20992] máx. 60 letras
+O que está acontecendo?
+
+[20993] máx. 60 letras
+Quem é?!
+
+[20994] máx. 60 letras
+Então é você que vai tentar me enfrentar?
+
+[20995] máx. 60 letras
+Kusiel, você disse?
+
+[20996] máx. 60 letras
+Entendi... então é você o moleque
+que anda bagunçando a cidade de
+Geese Howard. Você me dá nojo.
+
+[20997] máx. 60 letras
+Heh... Sei que o Geese não ia gostar de
+saber que estou fazendo isso aqui e agora.
+
+[20998] máx. 60 letras
+Ele provavelmente deixaria para lá. Mas
+eu preciso manter vivo o nome dele!
+
+[20999] máx. 60 letras
+Vou fazer o que bem entender. Não é da sua conta!
+
+[21000] máx. 60 letras
+Eu não mandei você cuidar da sua vida?
+
+[21001] máx. 60 letras
+Hmpf. Mas olha só que bonitão, hein?
+
+[21002] máx. 60 letras
+Tenho orgulho de continuar lutando pelo
+nome de Geese Howard! Mesmo agora.
+
+[21003] máx. 60 letras
+Está... está brincando? Aquele cara não é humano?
+
+[21004] máx. 60 letras
+E-Eu devia ter parado de falar
+e acabado com ele de uma vez!!
+
+[21005] máx. 60 letras
+O que foi, Lilly? Por que você veio até aqui?
+
+[21006] máx. 60 letras
+Não precisa se preocupar,
+Lilly. Não faça essa cara.
+
+[21007] máx. 60 letras
+Desculpa por ter te deixado sozinha.
+Pronto, vamos para casa agora.
+
+[21008] máx. 60 letras
+Mal posso esperar.
+
+[21009] máx. 60 letras
+É, preciso me comportar por um tempo.
+
+[21010] máx. 60 letras
+Ah... nada.
+
+[21011] máx. 60 letras
+Quem é o próximo?
+
+[21012] máx. 60 letras
+Ei, ei, ei!
+
+[21013] máx. 60 letras
+Fracassado!
+
+[21014] máx. 60 letras
+Vou te arrebentar todo!
+
+[21015] máx. 60 letras
+Argggh! Droga!!
+
+[21016] máx. 60 letras
+Fazia tempo que eu não me soltava assim!
+
+[21017] máx. 60 letras
+Você continua sendo a escória, seu miserável!
+
+[21018] máx. 60 letras
+Peça desculpas ao Geese quando morrer!
+
+[21019] máx. 60 letras
+Tenho contas a acertar com
+você. E está na hora de pagar!
+
+[21020] máx. 60 letras
+Olha quem fala!
+
+[21021] máx. 60 letras
+Você... é uma vergonha! Southtown
+é do Geese! Para sempre!
+
+[21022] máx. 60 letras
+É cem anos cedo demais para
+você mandar naquela cidade!
+
+[21023] máx. 60 letras
+O Geese está te esperando no além.
+
+[21024] máx. 60 letras
+Você está mesmo à altura dos passos
+do Lobo Lendário? Vamos descobrir.
+
+[21025] máx. 60 letras
+Patético. Na sua idade, o Geese
+era muito mais durão que você.
+
+[21026] máx. 60 letras
+Quanto tempo. Que tal comemorarmos o reencontro?
+
+[21027] máx. 60 letras
+Que diabos você está fazendo aqui?
+
+[21028] máx. 60 letras
+Ainda sou o seu servo fiel.
+
+[21029] máx. 60 letras
+Mesmo que seja um fantasma, não faz
+diferença. Para mim, você ainda é o Geese.
+
+[21030] máx. 60 letras
+Como sempre, você me dá nojo.
+Seu hipócrita metido a herói!
+
+[21031] máx. 60 letras
+Desculpa, Lilly. Ainda tenho coisas para fazer.
+
+[21032] máx. 60 letras
+Você também esqueceu. Esqueceu quem
+é o verdadeiro chefe de Southtown.
+
+[21033] máx. 60 letras
+Cara, você me dá arrepios.
+
+[21034] máx. 60 letras
+Uau. Não acredito que você chegou até aqui!
+
+[21035] máx. 60 letras
+Quer saber? Eu nem ligo para qual é o seu nome.
+
+[21036] máx. 60 letras
+Vou te usar como o meu saco de pancadas por um
+tempo. Para que eu ia querer saber o seu nome?
+
+[21037] máx. 60 letras
+Já disse que não me interessa quem você é.
+Vou quebrar todos os ossos do seu corpo...
+
+[21038] máx. 60 letras
+...e mostrar que fui feita para ser
+a melhor lutadora que você já viu!
+
+[21039] máx. 60 letras
+Não pode ser! Eu sou o último modelo.
+Não posso estar ultrapassada.
+
+[21040] máx. 60 letras
+No mesmo barco...?
+
+[21041] máx. 60 letras
+Não! Eu sou totalmente diferente
+de você! Você é só, só uma...
+
+[21042] máx. 60 letras
+Achei você!
+
+[21043] máx. 60 letras
+Foi você! Como teve coragem de fazer
+isso enquanto eu estava apagada?!
+
+[21044] máx. 60 letras
+Ah, por que não cala a boca? Só me deixa em paz!!
+
+[21045] máx. 60 letras
+Lá vou eu de novo. Quem diabos
+você acha que me deixou tão brava?
+
+[21046] máx. 60 letras
+Você desviou bem, estilo Shiranui.
+
+[21047] máx. 60 letras
+Estou achando que você até que é forte.
+
+[21048] máx. 60 letras
+Estou cansada de idiotas que acham que podem
+mandar em mim só porque são mais velhos. E daí?
+
+[21049] máx. 60 letras
+Adulto é tudo idiota, mas criança
+também consegue me tirar do sério.
+
+[21050] máx. 60 letras
+Sabe, você ainda pode se arrepender do que disse.
+
+[21051] máx. 60 letras
+Vai se arrepender porque vai
+perder para esta criança aqui.
+
+[21052] máx. 60 letras
+Eu avisei... perdeu para uma
+criança. Lá, lá, lá, lá, lá, lá.
+
+[21053] máx. 60 letras
+Até parece que eu ia te contar
+alguma coisa sobre mim.
+
+[21054] máx. 60 letras
+Você devia saber que o nosso destino é
+nascer e viver no anonimato. Bom, o meu não.
+
+[21055] máx. 60 letras
+Ah, você se esforça demais. Não quero
+ficar perto de perdedores, sabe.
+
+[21056] máx. 60 letras
+É que perdedor só espalha azar.
+Que tal treinar um pouco mais?
+
+[21057] máx. 60 letras
+Te dou uma revanche quando você quiser.
+
+[21058] máx. 60 letras
+Você... você é a Luise Meyrink, não é? Acertei?
+
+[21059] máx. 60 letras
+Não dava para me chamar de algo mais adequado?
+Algo mais na linha de... hã... Assassina.
+
+[21060] máx. 60 letras
+Não me importa quem você é. Não me importa o
+que sabe, então faça um favor e cale a boca!
+
+[21061] máx. 60 letras
+Minhas ordens são te matar, não
+importa quem fique no caminho.
+
+[21062] máx. 60 letras
+Ah, é mesmo. Ele não fazia o meu tipo.
+
+[21063] máx. 60 letras
+Ela sumiu?
+
+[21064] máx. 60 letras
+Como você queria. Acabei com todo mundo.
+
+[21065] máx. 60 letras
+Não estou insatisfeita. Só estou com
+tédio. Todo mundo era tão fraco.
+
+[21066] máx. 60 letras
+Se é assim, como posso dizer? É como um tiro
+que falhou. É assim que me sinto. Que tédio.
+
+[21067] máx. 60 letras
+Hã? Seu adversário?
+
+[21068] máx. 60 letras
+Como assim? Do que você está falando?
+
+[21069] máx. 60 letras
+Espera aí! Você acabou de me
+dizer uma coisa indecente?
+
+[21070] máx. 60 letras
+É sério? Então vou te encher de pancada!
+
+[21071] máx. 60 letras
+Vou acabar com você agora
+mesmo! Que bela cobaia, hein?
+
+[21072] máx. 60 letras
+Ora, obrigada.
+
+[21073] máx. 60 letras
+Nossa, que péssima atitude a sua.
+
+[21074] máx. 60 letras
+Opa, só estou tentando entrar
+no clima. Mas foi demais?
+
+[21075] máx. 60 letras
+Se pensar bem, isso faz de
+mim uma ninja solitária.
+
+[21076] máx. 60 letras
+Estou totalmente ferrada! O que eu faço?
+
+[21077] máx. 60 letras
+Bom, já que sabe tanto, também deve saber que
+estou bem ocupada. Então me deixa em paz.
+
+[21078] máx. 60 letras
+...Ou quer que eu te arrebente de novo?
+
+[21079] máx. 60 letras
+...Ah, não. Preciso sair daqui.
+
+[21080] máx. 60 letras
+Não quero te ajudar. Você também não devia dar
+o fora daqui? Esses caras são bem malvados.
+
+[21081] máx. 60 letras
+Hmm... Só achei que ia ser triste se você morresse
+sem ter uma revanche comigo. Até mais, Shiranui!
+
+[21082] máx. 60 letras
+É. Boa luta!
+
+[21083] máx. 60 letras
+Cara, você é muito fraco!
+
+[21084] máx. 60 letras
+Certo, vamos nos divertir!
+
+[21085] máx. 60 letras
+Você é um saco!
+
+[21086] máx. 60 letras
+Sistema ativado... confirmado.
+
+[21087] máx. 60 letras
+Você pode ser durão.
+
+[21088] máx. 60 letras
+Ah, puxa!
+
+[21089] máx. 60 letras
+Parece que é um duelo! Engraçado.
+
+[21090] máx. 60 letras
+Que bela ninja! Você chama mais atenção que tudo!
+
+[21091] máx. 60 letras
+Vocês são tão legais.
+
+[21092] máx. 60 letras
+Hmpf! Por que não guarda os
+seus pesadelos para você?
+
+[21093] máx. 60 letras
+"Com vocês, Mignon Beart!" Que esquisitona!
+
+[21094] máx. 60 letras
+Manda ver, Shiranui!
+
+[21095] máx. 60 letras
+Você dá medo. É uma verdadeira máquina
+de lutar, né? E é tão durona assim?
+
+[21096] máx. 60 letras
+Mas eu acho que sou mais forte que você.
+
+[21097] máx. 60 letras
+Hã? Você disse que quer testar a minha força?
+
+[21098] máx. 60 letras
+Trabalhar para um fracote como
+você ia dar curto no meu sistema!
+
+[21099] máx. 60 letras
+Vá para o inferno.
+
+[21100] máx. 60 letras
+Lá vai. É um duelo!
+
+[21101] máx. 60 letras
+Ah, é, aposto que você se acha
+irresistível com as mulheres. Acertei?
+
+[21102] máx. 60 letras
+Bonitinhos como você não sabem
+o que é ser homem de verdade!
+
+[21103] máx. 60 letras
+Não gosto de crianças, porque elas não entendem.
+
+[21104] máx. 60 letras
+S-Se eu vencer, você... tem que sair comigo.
+
+[21105] máx. 60 letras
+Vai, combinado. Sai comigo!
+
+[21106] máx. 60 letras
+Então, que tal me passar o seu e-mail? Pode ser?
+
+[21107] máx. 60 letras
+A derrota é sua, fracassado! Brincadeirinha.
+
+[21108] máx. 60 letras
+Cara, a minha popularidade está acabando comigo.
+
+[21109] máx. 60 letras
+Morra na escuridão!
+
+[21110] máx. 60 letras
+É uma pena encontrá-lo aqui, Alba Meira.
+
+[21111] máx. 60 letras
+O seu passado.
+
+[21112] máx. 60 letras
+Não quero matá-lo aqui. Você não sabe de nada.
+
+[21113] máx. 60 letras
+Se quer viver a sua vida como humano,
+apenas... vá embora daqui agora.
+
+[21114] máx. 60 letras
+Vou lhe dizer uma coisa.
+
+[21115] máx. 60 letras
+Tenho certeza de que um dia você
+vai se arrepender do que faz aqui.
+
+[21116] máx. 60 letras
+Southtown, a uma boa distância do centro.
+
+[21117] máx. 60 letras
+O que você acha que aconteceu? Provavelmente já
+viu isso antes, e é por isso que está aqui...
+
+[21118] máx. 60 letras
+Eu o trouxe para cá para
+salvá-lo. Está satisfeito?
+
+[21119] máx. 60 letras
+Sinto muito, mas ele não está mais aqui.
+
+[21120] máx. 60 letras
+Talvez o Soiree esteja... nas mãos da Addes.
+
+[21121] máx. 60 letras
+Quase esqueço a minha missão quando
+vejo você. Você é engraçado.
+
+[21122] máx. 60 letras
+Às vezes, não saber tudo pode fazer você feliz.
+Principalmente se não se lembra de nada.
+
+[21123] máx. 60 letras
+É melhor não saber... bem melhor do que
+perder a vida que tem agora.
+Principalmente se não se lembra de nada,
+
+[21124] máx. 60 letras
+você pode seguir com a sua
+vida. Devia ir embora agora.
+
+[21125] máx. 60 letras
+Parece que ele não está mais aqui.
+
+[21126] máx. 60 letras
+Não faço ideia de para onde ele foi. O
+Soiree pode estar em qualquer lugar.
+
+[21127] máx. 60 letras
+É uma longa história. Não sei por onde começar...
+
+[21128] máx. 60 letras
+Eu... hã... nós...
+
+[21129] máx. 60 letras
+Não é magia... Enfim, você vai continuar...?
+
+[21130] máx. 60 letras
+Ei, me escute...
+
+[21131] máx. 60 letras
+Do que você está falando?
+
+[21132] máx. 60 letras
+Já disse que não é magia. Você me deixa louca...
+
+[21133] máx. 60 letras
+Ei! Espere aí. Aonde você vai?
+
+[21134] máx. 60 letras
+Desculpe. ...mas tenho... mais um favor a pedir.
+
+[21135] máx. 60 letras
+Quero que você desista deste torneio agora mesmo.
+
+[21136] máx. 60 letras
+Não posso dizer o motivo... mas, quanto mais forte
+você é, menos quero que siga por esse caminho.
+
+[21137] máx. 60 letras
+Se esse é o único jeito...
+
+[21138] máx. 60 letras
+Você é mesmo forte. Mas essa
+força também é a sua fraqueza.
+
+[21139] máx. 60 letras
+Eu nunca... vi um humano lançar fogo dos
+dedos. Este planeta é cheio de humanos únicos.
+
+[21140] máx. 60 letras
+Não é nada. Só estou falando sozinha. Enfim,
+você não veio aqui para bater papo, veio?
+
+[21141] máx. 60 letras
+Espere!
+
+[21142] máx. 60 letras
+Não é isso. Já que você vai em frente,
+não se atreva a perder para mais ninguém.
+
+[21143] máx. 60 letras
+Você...
+
+[21144] máx. 60 letras
+Não. ...Só me surpreendi...
+com o fardo que você carrega.
+
+[21145] máx. 60 letras
+Que pena... não posso brincar com você. Também
+preciso vencer aqui. Não terei piedade.
+
+[21146] máx. 60 letras
+Espere... Você não pode ir além daqui.
+
+[21147] máx. 60 letras
+Você não pode ir... e se...
+e se capturarem você...
+
+[21148] máx. 60 letras
+Um monstro terrível pode nascer...
+
+[21149] máx. 60 letras
+Sou, sim. Então pegue leve comigo, Herr Bogard.
+
+[21150] máx. 60 letras
+Eu sou Luise Meyrink.
+
+[21151] máx. 60 letras
+A sua fama o precede. Existe alguém no
+torneio que NÃO conheça o seu nome?
+
+[21152] máx. 60 letras
+Eu nunca quis estar neste evento.
+Espero que seja o primeiro e o último.
+
+[21153] máx. 60 letras
+Por mim, tudo bem. Vou seguir em frente
+depois de derrotar "O Lobo Lendário".
+
+[21154] máx. 60 letras
+Eu pareço uma mulher?
+
+[21155] máx. 60 letras
+Bom, você não devia se preocupar
+com isso na luta... ou... só queria
+
+[21156] máx. 60 letras
+ter uma desculpa caso perdesse?
+
+[21157] máx. 60 letras
+Bom, não sei, não. Como sabe que
+sou eu quem vai acabar chorando?
+
+[21158] máx. 60 letras
+É... consegui sem chorar.
+
+[21159] máx. 60 letras
+Um momento.
+
+[21160] máx. 60 letras
+...Desculpe por ter zombado de você.
+
+[21161] máx. 60 letras
+Desculpe, qual é a diferença? Importa
+se você é um novato neste torneio?
+
+[21162] máx. 60 letras
+E você? Está pronto para continuar? Não
+tem medo dos adversários... que o esperam?
+
+[21163] máx. 60 letras
+...avisá-lo TALVEZ não seja o bastante...
+
+[21164] máx. 60 letras
+Você devia perder para mim aqui.
+Seria para o seu próprio bem.
+
+[21165] máx. 60 letras
+Este é o meu último aviso. Se dá valor
+à sua vida, vá embora imediatamente.
+
+[21166] máx. 60 letras
+O quê? Aqui não é o meu lugar?
+
+[21167] máx. 60 letras
+Bom, não sei, não. Mas tenho mais motivos
+para seguir em frente do que qualquer um.
+
+[21168] máx. 60 letras
+O vencedor decide tudo. O mais forte
+fica com tudo. ...simples, mas verdade.
+
+[21169] máx. 60 letras
+Obrigada, mas não. Eu não gosto de lutar.
+
+[21170] máx. 60 letras
+Tenho os meus motivos...
+
+[21171] máx. 60 letras
+...Sei que é estranho, mas, se não
+se importa, tenho um favor a pedir.
+
+[21172] máx. 60 letras
+Sim... É um favor... que só posso
+pedir a você, "O Dragão Invencível".
+
+[21173] máx. 60 letras
+...Faça o que fizer, não perca na final.
+
+[21174] máx. 60 letras
+Fiz você esperar?
+
+[21175] máx. 60 letras
+Tudo bem... Não sou mesmo grande lutadora.
+
+[21176] máx. 60 letras
+Bom, vamos logo com isso.
+
+[21177] máx. 60 letras
+É... Estou bem... é melhor do que parece.
+
+[21178] máx. 60 letras
+Isso mesmo, mas... o que você tem
+a ver comigo? Não conheço nenhum
+mercenário assustador como você.
+
+[21179] máx. 60 letras
+Isso não importa. E não sou obrigada a responder.
+
+[21180] máx. 60 letras
+Então quer dizer que você também está
+procurando os cientistas sequestrados?
+
+[21181] máx. 60 letras
+Você também pode escolher voltar para casa.
+
+[21182] máx. 60 letras
+Não, o meu pai não importa. Mas você
+precisa capturar quem o sequestrou.
+
+[21183] máx. 60 letras
+Por favor, encontre os sequestradores,
+ou estaremos todos em grande perigo!
+
+[21184] máx. 60 letras
+Não posso ficar parada sem fazer
+nada. E, além disso, sei me proteger.
+
+[21185] máx. 60 letras
+Já encontrou os cientistas sequestrados pela
+organização misteriosa, pequena mercenária?
+
+[21186] máx. 60 letras
+Sim... Mas não posso deixar os meus
+sentimentos atrapalharem agora.
+
+[21187] máx. 60 letras
+Você está me assustando.
+
+[21188] máx. 60 letras
+Porque estou pensando em você nas mãos deles.
+
+[21189] máx. 60 letras
+Eles precisam... de mais do
+que um intelecto superior.
+
+[21190] máx. 60 letras
+Não estou preocupada só com o meu
+pai... se não fizermos nada...
+
+[21191] máx. 60 letras
+...estaremos em grande perigo muito em breve.
+
+[21192] máx. 60 letras
+Você não conhece a verdade
+terrível por trás deles...
+
+[21193] máx. 60 letras
+Bom, você também tem. Este planeta
+é cheio de pessoas únicas.
+
+[21194] máx. 60 letras
+É. Acho que sim.
+
+[21195] máx. 60 letras
+Nunca vi um humano lançar fogo dos dedos...
+este planeta é cheio de humanos únicos.
+
+[21196] máx. 60 letras
+Ah, então você está aqui
+procurando o professor Makishima?
+
+[21197] máx. 60 letras
+Não sabemos nada um do outro.
+
+[21198] máx. 60 letras
+Bom, está claro que você não é humano.
+
+[21199] máx. 60 letras
+Aham... Então você precisa do
+professor Makishima, certo?
+
+[21200] máx. 60 letras
+Eu também vim até aqui pelo meu
+pai. Não posso voltar agora.
+
+[21201] máx. 60 letras
+Sim, mas... eu conheço você? Não
+conheço nenhum humano tão grande.
+
+[21202] máx. 60 letras
+Então parece que você também
+procura os cientistas sequestrados.
+
+[21203] máx. 60 letras
+É. Esse trabalho é grande demais para você.
+
+[21204] máx. 60 letras
+Que triste...
+
+[21205] máx. 60 letras
+Não percebe? Eles estão usando você. A
+organização está fazendo você de tola.
+
+[21206] máx. 60 letras
+Sei que você carrega um fardo
+pesado e está cheia de tristeza.
+
+[21207] máx. 60 letras
+Vejo a sombra de uma menininha
+no fundo da sua alma...
+
+[21208] máx. 60 letras
+Esta batalha... o que ela significa para você?
+
+[21209] máx. 60 letras
+Isso é importante para você?
+
+[21210] máx. 60 letras
+A minha batalha tem um significado
+claro. Ao contrário da sua.
+
+[21211] máx. 60 letras
+Eu sou Luise Meyrink. Os amigos me chamam de Lu. O
+que uma garota como você faz em um lugar destes?
+
+[21212] máx. 60 letras
+O seu tio é terrível. Mandar a própria
+sobrinha para um evento violento como este?
+
+[21213] máx. 60 letras
+Entendo... Você não é só uma criança.
+
+[21214] máx. 60 letras
+É, vou me lembrar disso.
+
+[21215] máx. 60 letras
+Aham. ...Você é o meu adversário?
+
+[21216] máx. 60 letras
+Você acha que é.
+
+[21217] máx. 60 letras
+Quem?
+
+[21218] máx. 60 letras
+Só para você saber... eu até o acho divertido. Mas
+não tenho interesse em você nem nas suas cantadas.
+
+[21219] máx. 60 letras
+Talvez ainda dê tempo. Você precisa
+voltar... ficar com os seus amigos. Se
+não se lembrar de nada, estará a salvo.
+
+[21220] máx. 60 letras
+Assim pelo menos pode viver a vida que tem
+agora. Não quero lutas desnecessárias.
+
+[21221] máx. 60 letras
+Está bem. ...Se você vencer, eu danço com você.
+
+[21222] máx. 60 letras
+Se está procurando um par para dançar, tente outra
+pessoa. Desculpe, mas não posso dançar com você.
+
+[21223] máx. 60 letras
+Você nunca aprende...
+
+[21224] máx. 60 letras
+Você... diria a mesma coisa se
+soubesse... que não sou humana?
+
+[21225] máx. 60 letras
+...Às vezes a ignorância traz felicidade.
+
+[21226] máx. 60 letras
+O seu irmão é um rapaz alegre e interessante.
+
+[21227] máx. 60 letras
+Então você também chegou até aqui.
+
+[21228] máx. 60 letras
+E se eu disser não?
+
+[21229] máx. 60 letras
+Vocês são mesmo irmãos... O
+Soiree disse a mesma coisa.
+
+[21230] máx. 60 letras
+Bom... vou simplificar. Se você
+vencer, eu conto o que quer saber.
+
+[21231] máx. 60 letras
+Vá embora daqui imediatamente.
+
+[21232] máx. 60 letras
+Você precisa voltar para a sua cidade com
+o seu irmão. É para o seu próprio bem.
+
+[21233] máx. 60 letras
+Fizemos um acordo. Agora vá,
+antes que seja tarde demais.
+
+[21234] máx. 60 letras
+Você é... Jivatma, não é?
+
+[21235] máx. 60 letras
+Não posso fazer isso.
+
+[21236] máx. 60 letras
+Não posso deixar elementos perigosos
+como vocês à solta. Mesmo que eu tenha
+que persegui-los pela Via Láctea,
+
+[21237] máx. 60 letras
+o meu dever é eliminar todos vocês.
+
+[21238] máx. 60 letras
+Sim. ...Um dia até os humanos deste planeta
+vencerão a gravidade e logo poderão navegar...
+
+[21239] máx. 60 letras
+...pelo grande mar de estrelas. Posso
+esperar 1.000 ou 10.000 anos por isso.
+
+[21240] máx. 60 letras
+Você acabou de dizer que nenhuma civilização
+desta Terra pode criar uma nave assim?
+
+[21241] máx. 60 letras
+Ah, não... então é você quem está
+sequestrando cientistas do mundo todo??
+
+[21242] máx. 60 letras
+...Você só me deixou mais
+decidida a acabar com você.
+
+[21243] máx. 60 letras
+Você deveria... morrer neste planeta.
+
+[21244] máx. 60 letras
+Onde estão os seus outros amigos?
+
+[21245] máx. 60 letras
+Então vou acabar com você
+agora... Você matou Zoans demais.
+
+[21246] máx. 60 letras
+Você jamais poderá ser perdoado.
+
+[21247] máx. 60 letras
+O que você disse? Não...
+
+[21248] máx. 60 letras
+Eu devia ter imaginado...
+
+[21249] máx. 60 letras
+Acalme-se. ...Isso não combina com você.
+
+[21250] máx. 60 letras
+Vá para casa. É para o seu próprio bem.
+
+[21251] máx. 60 letras
+Há coisas nesta Terra que os
+humanos ainda não devem tocar.
+
+[21252] máx. 60 letras
+Gostaria que você fosse embora...
+mas sei que é esperar demais.
+
+[21253] máx. 60 letras
+Eliminada tão cedo assim...?
+
+[21254] máx. 60 letras
+Isto não pode ser aprendido...
+principalmente por humanos.
+
+[21255] máx. 60 letras
+Certas coisas é melhor não saber.
+
+[21256] máx. 60 letras
+Fique como está e nunca
+revele quem você realmente é.
+
+[21257] máx. 60 letras
+Por favor, seja gentil comigo.
+
+[21258] máx. 60 letras
+Eu entendo isso... agora que encontrei você.
+
+[21259] máx. 60 letras
+O primeiro...
+
+[21260] máx. 60 letras
+Desculpe, mas isso não é da sua conta.
+
+[21261] máx. 60 letras
+Ah, esta estrela tem tantas maravilhas.
+
+[21262] máx. 60 letras
+Este não é lugar para pessoas como vocês.
+
+[21263] máx. 60 letras
+Você... será que é próximo de nós?
+
+[21264] máx. 60 letras
+Este não é lugar para você.
+
+[21265] máx. 60 letras
+Saber tudo nem sempre significa felicidade.
+
+[21266] máx. 60 letras
+Fascinante.
+
+[21267] máx. 60 letras
+Eu também tenho motivos para seguir em frente.
+
+[21268] máx. 60 letras
+Ela escapou. Sorte a dela, ou estaria morta.
+
+[21269] máx. 60 letras
+Não me diga que não se lembra de mim.
+
+[21270] máx. 60 letras
+Se isso é uma piada, não tem graça, Judeim.
+
+[21271] máx. 60 letras
+Quem mais está aqui?
+
+[21272] máx. 60 letras
+É difícil de acreditar. Mas você
+não se lembra mesmo de nada, não é?
+
+[21273] máx. 60 letras
+É estranho me apresentar depois
+de tudo o que aconteceu.
+
+[21274] máx. 60 letras
+Eu sou Jivatma, "A Garra das
+Trevas", senhor da Kusiel.
+
+[21275] máx. 60 letras
+Hmpf... Mephistopheles. Eles não passam
+de ferramentas controladas pela Addes.
+
+[21276] máx. 60 letras
+Não é possível que ainda queira vingar
+a morte daquele idiota do Fate.
+Garanto que ele não vale a pena.
+
+[21277] máx. 60 letras
+Parece que não tenho escolha a não ser
+pegá-lo aqui. Mas vai ficar um pouco feio.
+
+[21278] máx. 60 letras
+Se esqueceu tudo, estou prestes a
+lembrá-lo. Somos como parentes, você
+e eu, Judeim. Precisamos da sua força
+
+[21279] máx. 60 letras
+para ver o dia em que cruzaremos o mar de
+estrelas e voltaremos para casa em triunfo.
+
+[21280] máx. 60 letras
+Muito bem. Fique à vontade para me
+divertir! Faz séculos que não luto
+com Judeim, "A Presa das Trevas".
+
+[21281] máx. 60 letras
+Esse é o Judeim que eu conheço.
+
+[21282] máx. 60 letras
+Hah, ha, ha... Não precisa se
+preocupar. Um dia ele virá ver você.
+
+[21283] máx. 60 letras
+Hmpf... Espero que possamos olhar para o mesmo
+céu estrelado quando nos virmos de novo.
+
+[21284] máx. 60 letras
+Ela escapou? Típico da
+sempre sábia e rápida Lakia.
+
+[21285] máx. 60 letras
+É verdade que você não se
+lembra mesmo de nada, Judeim?
+
+[21286] máx. 60 letras
+Mesmo não tendo sido culpa sua,
+é uma pena vê-lo assim, Judeim.
+
+[21287] máx. 60 letras
+Parece que você perdeu a memória em um
+trágico acidente. Mas originalmente
+você é do nosso lado, e...
+
+[21288] máx. 60 letras
+Aquela mulher, Luise Meyrink, é nossa
+inimiga. Por mais estranho que pareça.
+
+[21289] máx. 60 letras
+Então lembre-se dos gloriosos dias de
+batalha, Soiree Meira, nosso camarada.
+
+[21290] máx. 60 letras
+Judeim, a Garra das Trevas.
+
+[21291] máx. 60 letras
+Acho que vou ter que tratá-lo com
+brutalidade, mas esse é o NOSSO jeito.
+
+[21292] máx. 60 letras
+Muito bem. Venha, se acha que pode
+me derrotar nesse estado decadente!
+
+[21293] máx. 60 letras
+Se quer saber, precisa voltar para nós. A
+Addes é o lugar onde você deve estar agora.
+
+[21294] máx. 60 letras
+Nós o receberemos bem, camarada Judeim. O dia de
+cruzarmos de novo o mar de estrelas está próximo.
+
+[21295] máx. 60 letras
+Será que ainda se preocupa com o homem
+que tentou matar há poucos segundos?
+
+[21296] máx. 60 letras
+Ele fala em jurar lealdade à
+organização, mas acaba por traí-la.
+
+[21297] máx. 60 letras
+É MESMO muito ingênuo. Só me resta rir.
+
+[21298] máx. 60 letras
+A Addes é a enorme sombra que cobre este
+planeta. Acha que o líder dela se revelaria
+tão facilmente a gente como você?
+
+[21299] máx. 60 letras
+Fui eu quem mandou o Duke aniquilar a
+organização dos seus pais há 15 anos.
+Se eu dissesse isso, o que você faria?
+
+[21300] máx. 60 letras
+Hmpf... uma assassina que não controla
+a própria raiva é totalmente inútil.
+
+[21301] máx. 60 letras
+Vou me livrar dos dois agora: você, o
+traidor, e você, que foi salva pelo traidor.
+
+[21302] máx. 60 letras
+O trabalho da Kusiel deve ser
+sempre executado com perfeição.
+
+[21303] máx. 60 letras
+Incrível uma garotinha como você chegar tão longe.
+
+[21304] máx. 60 letras
+Você parece ter pontos de
+vista um tanto excêntricos.
+
+[21305] máx. 60 letras
+E se eu tivesse feito isso?
+
+[21306] máx. 60 letras
+Ora, ora... como uma garotinha como você
+pôde chegar tão longe? E, além desse fato
+notável, também precisamos admitir que...
+
+[21307] máx. 60 letras
+Se você é a humana mais forte do mundo,
+precisamos rever os nossos conceitos.
+
+[21308] máx. 60 letras
+Hmpf, muito bem. Essa magia que você
+tanto elogia talvez dê um material
+de pesquisa bem interessante.
+
+[21309] máx. 60 letras
+Venha com o papai ganhar um docinho.
+
+[21310] máx. 60 letras
+Você está um pouco enganada.
+
+[21311] máx. 60 letras
+É mesmo incrível ver uma pessoa
+tão infantil ser tão forte.
+
+[21312] máx. 60 letras
+Vou me lembrar disso. Nós... nós
+nos veremos de novo, mocinha.
+
+[21313] máx. 60 letras
+Bom, esta é a arena da sua última luta.
+A sua batalha também termina aqui.
+
+[21314] máx. 60 letras
+Aham. Além de ser o seu adversário,
+também sou o patrocinador desta
+festinha. É um prazer conhecê-la.
+
+[21315] máx. 60 letras
+Eu sou Jivatma, líder da Kusiel.
+
+[21316] máx. 60 letras
+A organização secreta Addes comanda
+o submundo deste planeta. Eu? Sou só
+um dos burocratas que trabalham lá.
+
+[21317] máx. 60 letras
+Apostar nesta batalha? Não abri este
+torneio por um motivo tão fútil.
+
+[21318] máx. 60 letras
+Foi simplesmente para reunir os espécimes
+mais poderosos, e paramos por aí.
+
+[21319] máx. 60 letras
+Mesmo que você esteja prestes a morrer,
+não posso contar mais do que isso.
+
+[21320] máx. 60 letras
+Os dois conceitos, o bem e o mal,
+foram criados por vocês, humanos.
+
+[21321] máx. 60 letras
+Hu, hu... um dia você vai entender.
+Uma única coisa governa este mundo.
+
+[21322] máx. 60 letras
+É algo que supera os míseros conceitos de bem e
+mal. O que governa é o poder puro e absoluto!
+
+[21323] máx. 60 letras
+Como havíamos previsto, é você.
+
+[21324] máx. 60 letras
+Mephistopheles e Kusiel são subordinadas da
+Addes, mais conhecida como a organização
+que comanda o submundo deste planeta.
+
+[21325] máx. 60 letras
+Entende o que estou dizendo?
+
+[21326] máx. 60 letras
+Precisamos de corpos poderosos. Esse é o
+motivo de termos organizado este evento...
+
+[21327] máx. 60 letras
+para reunir, de uma só vez, os corpos
+dos maiores lutadores deste planeta.
+
+[21328] máx. 60 letras
+Poucos lutadores atendem aos nossos padrões.
+Mas fique feliz. Você passou no teste.
+
+[21329] máx. 60 letras
+Veja bem, são as suas chamas, conhecidas
+como os Três Tesouros Sagrados. Foi isso
+que despertou a nossa curiosidade.
+
+[21330] máx. 60 letras
+Você não precisa saber. Deixe conosco. Basta
+nos fornecer os seus corpos. Os corpos dos
+melhores lutadores têm tanto potencial.
+
+[21331] máx. 60 letras
+Você é muito bom. Quem diria que eu seria
+vencido por um mero terráqueo mortal?
+
+[21332] máx. 60 letras
+Vou pensar na melhor resposta e
+digo da próxima vez que nos virmos.
+
+[21333] máx. 60 letras
+A verdade é que, queira ou não, nós
+vamos encontrá-lo de novo. Acredite!
+
+[21334] máx. 60 letras
+Você parece tão entediado quanto dizem os boatos.
+
+[21335] máx. 60 letras
+É isso. O que realmente desejamos
+é um material como você.
+
+[21336] máx. 60 letras
+Parece que a sua força vem da onda
+de emoção que o leva à loucura...
+
+[21337] máx. 60 letras
+Mas, mesmo sem essa emoção, o seu
+corpo beira a perfeição. Vamos fazer
+você nos entregar esse corpo exemplar.
+
+[21338] máx. 60 letras
+Hu, hu. Você acha que venceu?
+
+[21339] máx. 60 letras
+Queira ou não, garanto que apareceremos
+de novo diante de você. Acredite!
+
+[21340] máx. 60 letras
+Mephistopheles e Kusiel não passam de ramos
+da Addes, que comanda o submundo da Terra...
+
+[21341] máx. 60 letras
+...Todos vêm da mesma raiz.
+
+[21342] máx. 60 letras
+A força do "Lobo Lendário" desafia a imaginação.
+O seu corpo será o nosso novo material.
+
+[21343] máx. 60 letras
+Quer ser tratado com brutalidade?
+
+[21344] máx. 60 letras
+Por que não? Mas isso vou guardar em segredo.
+
+[21345] máx. 60 letras
+De fato. Bem-vindo, filho de Geese Howard.
+
+[21346] máx. 60 letras
+Isso não soa como o filho de Geese Howard. O seu
+pai criou o King of Fighters original, não foi?
+
+[21347] máx. 60 letras
+Mas você não conseguiu escapar
+desse destino, conseguiu?
+
+[21348] máx. 60 letras
+Tudo o que você é se deve ao
+seu pai. Como pode negar isso?
+
+[21349] máx. 60 letras
+É mesmo? Se é assim, mostre-me
+a força de Rock Howard.
+
+[21350] máx. 60 letras
+E eu decidirei se você serve
+para ser o nosso novo material.
+
+[21351] máx. 60 letras
+Que triste... Se aceitasse o seu destino,
+você seria o lutador mais poderoso.
+
+[21352] máx. 60 letras
+Pense nisso. Até o nosso próximo encontro...
+
+[21353] máx. 60 letras
+Isso mesmo. Este é o palco final. E a
+sua batalha está prestes a acabar aqui.
+
+[21354] máx. 60 letras
+O que você acha que entendeu?
+
+[21355] máx. 60 letras
+Claro. Seja qual for a sua aparência, só nos
+interessam a força e as habilidades do seu corpo.
+
+[21356] máx. 60 letras
+Reconheço a sua força. Hoje a derrota é minha.
+
+[21357] máx. 60 letras
+Hmpf, um dia a verdade vai
+horrorizá-la. Nós somos imortais.
+
+[21358] máx. 60 letras
+Exatamente o que eu esperava de quem
+chamam de "O Dragão Invencível"...
+
+[21359] máx. 60 letras
+"O Dragão Invencível"... Fico profundamente grato
+por nos fornecer um corpo tão bem treinado.
+
+[21360] máx. 60 letras
+Eu sabia que você era durão.
+Mas nunca achei que perderia.
+
+[21361] máx. 60 letras
+É um convite tentador, mas vai ter
+que esperar até o próximo encontro.
+
+[21362] máx. 60 letras
+Não quero ser confundido com
+gente como a Mephistopheles.
+
+[21363] máx. 60 letras
+A Kusiel é uma organização que forma
+guerreiros realmente fortes. É um
+dos ramos mais importantes da Addes.
+
+[21364] máx. 60 letras
+Procurando alguma coisa?
+
+[21365] máx. 60 letras
+Sou o patrocinador deste evento. "A Garra das
+Trevas", líder da Kusiel. Eu sou Jivatma.
+
+[21366] máx. 60 letras
+Bem informado como sempre. Então a sua
+participação deve ser parte de uma missão
+especial, a sua especialidade, certo?
+
+[21367] máx. 60 letras
+Não é bem um sequestro. É como se eles
+trabalhassem juntos para descobrir o
+auge do conhecimento humano.
+
+[21368] máx. 60 letras
+...Naturalmente, o fruto do
+trabalho deles virá para nós.
+
+[21369] máx. 60 letras
+Só o que queremos é embarcar em nossa
+viagem pelo vasto mar de estrelas.
+
+[21370] máx. 60 letras
+Você nunca vai entender. Não adianta continuar
+falando. Vamos acabar logo com isso?
+
+[21371] máx. 60 letras
+A sua força é impressionante.
+Sinceramente, eu não esperava por isso.
+
+[21372] máx. 60 letras
+Não importa o que eu diga, você não vai
+acreditar. A verdade está atrás de nós.
+
+[21373] máx. 60 letras
+Ah, você consegue sentir? Você
+deve ser uma Psycho Soldier!
+
+[21374] máx. 60 letras
+De fato... é difícil defini-la como lutadora.
+
+[21375] máx. 60 letras
+O professor Makishima? É um dos intelectos
+mais eminentes do nosso planeta. Ele
+trabalha pelo nosso objetivo.
+
+[21376] máx. 60 letras
+Acha que vamos devolvê-lo tão facilmente?
+
+[21377] máx. 60 letras
+À força, é? Muito bem. O seu corpo tem
+grande valor como objeto de pesquisa.
+
+[21378] máx. 60 letras
+Hu, hu. Você achou que o
+deixaríamos aqui para sempre?
+
+[21379] máx. 60 letras
+Não é só a Kusiel que serve à Addes. A nossa
+organização é mais poderosa do que você imagina.
+
+[21380] máx. 60 letras
+Não me surpreende. Ela é uma mulher que faz
+isso. Ouvi dizer que não é uma simples humana.
+
+[21381] máx. 60 letras
+Aham. Bom trabalho. Uma pena a
+Lakia ter escapado, mas acontece.
+
+[21382] máx. 60 letras
+Sinceramente, não achei que o seu
+poder fosse tão grande, "Tipo D".
+
+[21383] máx. 60 letras
+Com licença. Está na hora de lhe dar
+a maior honra para alguém da Addes.
+
+[21384] máx. 60 letras
+Você será o nosso novo dispositivo, "Tipo D".
+
+[21385] máx. 60 letras
+É isto que significa!
+
+[21386] máx. 60 letras
+Não, você ainda me é útil. Para ser
+exato, preciso desse corpo poderoso com
+uma habilidade de luta tão incrível.
+
+[21387] máx. 60 letras
+Quem imaginaria que eu perderia para
+uma cobaia que nós modificamos? Isso
+nunca me passou pela cabeça.
+
+[21388] máx. 60 letras
+Mesmo tendo renascido como um humano poderoso,
+você ainda é assombrado pelo passado... hu, hu.
+
+[21389] máx. 60 letras
+Se quer saber a resposta, procure
+Jalange. Isso, se sair daqui vivo.
+
+[21390] máx. 60 letras
+Por que se preocupar em cumprir
+um dever para com um morto?
+
+[21391] máx. 60 letras
+Acha mesmo que Geese Howard
+lhe agradece lá do túmulo?
+
+[21392] máx. 60 letras
+Tolo. Não é inútil lutar pelo nome de Geese
+Howard? Encare os fatos. Ninguém se importa.
+
+[21393] máx. 60 letras
+O povo de Southtown já começou a esquecê-lo, e
+a cidade está voltando ao normal sem o Geese.
+
+[21394] máx. 60 letras
+Por mais que você lute, a realidade
+da morte do Geese não vai mudar.
+
+[21395] máx. 60 letras
+É mesmo? Bom, então vou fazer você me
+mostrar esse poder que desafia a realidade.
+
+[21396] máx. 60 letras
+Com esse poder, você poderia chefiar uma
+organização, agora que o Geese se foi.
+
+[21397] máx. 60 letras
+Não tem desejos? ...Você devia perceber que
+a ambição torna as pessoas mais fortes.
+
+[21398] máx. 60 letras
+Magnífico. O seu corpo foi criado como
+arma e tem habilidades especiais que
+serão extremamente úteis para nós.
+
+[21399] máx. 60 letras
+Por mais que tente negar, uma força
+dessas não existe em um mero humano.
+
+[21400] máx. 60 letras
+Acha que o fato de você ter sido criada vai mudar?
+
+[21401] máx. 60 letras
+Ah, que pena. Mas preciso
+fazer o que tem que ser feito.
+
+[21402] máx. 60 letras
+O que foi? Alguma coisa a desagrada?
+
+[21403] máx. 60 letras
+Significa que a sua habilidade
+é grande a esse ponto.
+
+[21404] máx. 60 letras
+De fato... é um pensamento
+extravagante e arrogante. E então,
+como se sente em ser meu adversário?
+
+[21405] máx. 60 letras
+Como recompensa pelo seu esforço, vou
+satisfazer o seu ego por um momento.
+
+[21406] máx. 60 letras
+Você quer enfrentar um adversário forte,
+não quer? Vença-me e sobreviverá.
+
+[21407] máx. 60 letras
+Ou perca e me entregue o seu
+corpo. São as suas duas opções.
+
+[21408] máx. 60 letras
+As interpretações eu deixo com você.
+Mas eu preciso mesmo do seu corpo.
+
+[21409] máx. 60 letras
+Hu, hu. Você está muito além do modelo
+padrão. E a sua habilidade não é nada má.
+
+[21410] máx. 60 letras
+Deixe-me celebrar a sua partida. Para
+traidores como você, jamais haverá descanso.
+
+[21411] máx. 60 letras
+Não, JÁ é tarde demais. Que
+golpe de sorte inesperado.
+
+[21412] máx. 60 letras
+Vou deixá-lo dormir um pouco. Primeiro,
+preciso resolver a nossa conversinha.
+
+[21413] máx. 60 letras
+É a primeira vez que a encontro nesta
+forma, Lakia. Ou devo dizer Luise Meyrink?
+
+[21414] máx. 60 letras
+A curiosidade fez você nos perseguir com tanta
+obstinação. Devia ter nos deixado em paz.
+
+[21415] máx. 60 letras
+Suponha que você tenha sucesso e consiga
+eliminar todos nós. O que vai fazer depois?
+
+[21416] máx. 60 letras
+Nem sequer é possível construir uma
+nave para sair deste sistema solar.
+
+[21417] máx. 60 letras
+E, como a única Zoan restante, você ficaria
+neste planeta. Suportaria a solidão?
+
+[21418] máx. 60 letras
+Então você tem mesmo paciência.
+
+[21419] máx. 60 letras
+Se embarcar na nave que nós fizemos, estará
+em casa em menos de 1.000 anos, sabia?
+
+[21420] máx. 60 letras
+Seria outra história se nós os ajudássemos.
+
+[21421] máx. 60 letras
+Sim. Com o conhecimento que temos, seria
+mais do que possível para eles criar algo
+além do nível de civilização deste planeta.
+
+[21422] máx. 60 letras
+Na verdade, a Addes já tem inúmeras tecnologias
+que os humanos deste planeta não possuem.
+
+[21423] máx. 60 letras
+Que tal? Por que não esquece essa
+missão boba e se junta a nós?
+
+[21424] máx. 60 letras
+Não, você vai descansar eternamente
+neste planeta estrangeiro.
+
+[21425] máx. 60 letras
+Eu pretendia chamar o Judeim, mas
+quem diria que você apareceria?
+
+[21426] máx. 60 letras
+Meus planos foram completamente arruinados.
+
+[21427] máx. 60 letras
+Mesmo derrotado, eu, "A Garra das Trevas",
+jamais vou entregar os meus camaradas.
+
+[21428] máx. 60 letras
+Você não devia ficar por aqui. Talvez
+tenha despertado "A Presa das Trevas".
+
+[21429] máx. 60 letras
+Você é tão frágil.
+
+[21430] máx. 60 letras
+Revoltantemente fraco. Nem vale a pena considerar.
+
+[21431] máx. 60 letras
+Você devia parar e saborear este último momento.
+
+[21432] máx. 60 letras
+O banquete da destruição começou. Trema de medo!
+
+[21433] máx. 60 letras
+E pensar que eu pretendia vencer isto...
+
+[21434] máx. 60 letras
+Ah, se é isso que deseja, é isso que terá.
+
+[21435] máx. 60 letras
+O que nos espera é o belo mar de estrelas.
+
+[21436] máx. 60 letras
+Você esqueceu mesmo aquela saudade
+enlouquecedora de casa, Judeim?
+
+[21437] máx. 60 letras
+Diga, não acha que traidores
+merecem um castigo apropriado?
+
+[21438] máx. 60 letras
+É a mesma coisa.
+
+[21439] máx. 60 letras
+Arrancar a vitória das garras da
+derrota, tendo chegado até aqui.
+
+[21440] máx. 60 letras
+Não posso permitir que você me atrapalhe.
+
+[21441] máx. 60 letras
+Você tem um corpo fraco, Lakia...
+
+[21442] máx. 60 letras
+Não quero me prender a
+noções de justiça e maldade.
+
+[21443] máx. 60 letras
+Acho que já nos vimos antes... não é?
+
+[21444] máx. 60 letras
+Você é adorável. Mas não
+passa de uma humana fraca...
+
+[21445] máx. 60 letras
+Parece que você treina desde pequeno.
+
+[21446] máx. 60 letras
+Não tenho interesse em almas penadas.
+
+[21447] máx. 60 letras
+Eu sou um bom exemplo de como
+você pode ficar forte se treinar.
+
+[21448] máx. 60 letras
+Você está mais para vira-lata do que para hiena.
+
+[21449] máx. 60 letras
+Saiba disto: você não pode escapar dos seus atos.
+
+[21450] máx. 60 letras
+A sua viagem para a morte não
+será triste se alguém for junto.
+
+[21451] máx. 60 letras
+Então venha, inseto fraco deste planetinha.
+
+[21452] máx. 60 letras
+Então saiba disto: o seu destino inescapável...
+
+[21453] máx. 60 letras
+Você sabia?
+
+[21454] máx. 60 letras
+É, fiquei de olho em você de longe.
+
+[21455] máx. 60 letras
+Acalme-se.
+
+[21456] máx. 60 letras
+A sua habilidade melhorou e a sua técnica
+evoluiu. Ver você lutar me convenceu: o
+meu treino era tudo o que faltava.
+
+[21457] máx. 60 letras
+Bom, estão nos esperando no
+dojang. Vamos para casa.
+
+[21458] máx. 60 letras
+Bom treino.
+
+[21459] máx. 60 letras
+Você não é nada mau.
+
+[21460] máx. 60 letras
+Eu não perdoo o mal! Hah!
+
+[21461] máx. 60 letras
+Vamos!
+
+[21462] máx. 60 letras
+Todo o meu esforço... Que arrependimento!
+
+[21463] máx. 60 letras
+Muito bem. Mostre o que você tem!
+
+[21464] máx. 60 letras
+Eu não perdoo o mal!
+
+[21465] máx. 60 letras
+A vitória de quem merece é minha!
+
+[21466] máx. 60 letras
+Não se pode destruir uma sombra...
+
+[21467] máx. 60 letras
+Contemple... o meu poder das trevas!
+
+[21468] máx. 60 letras
+Hanzo Hattori... às... suas ordens.
+
+[21469] máx. 60 letras
+M... Maldição!
+
+[21470] máx. 60 letras
+Você... com essas artes ninja
+modernas... vamos ver se funcionam.
+
+[21471] máx. 60 letras
+O destino de um ninja é morrer nas sombras.
+
+[21472] máx. 60 letras
+Agora... defenda a sua honra... lute!
+
+[21473] máx. 60 letras
+Seu fantasma vingativo... não adianta,
+nem um demônio pode me derrotar...
+
+[21474] máx. 60 letras
+Aceite o seu destino e morra...!
+
+[21475] máx. 60 letras
+É que...
+
+[21476] máx. 60 letras
+Que bom! Quando a gente chegar em casa,
+faço uma omelete! Sei que você adora.
+
+[21477] máx. 60 letras
+O que você disse, Billy?
+
+[21478] máx. 60 letras
+Oba, eu venci!
+
+[21479] máx. 60 letras
+Ah, não... acho que deixei a roupa no varal!
+
+[21480] máx. 60 letras
+Ufa... Estou suando. Preciso lavar
+a roupa assim que chegar em casa.
+
+[21481] máx. 60 letras
+Com o meu varal na mão,
+ninguém me vence! ...Eu acho.
+
+[21482] máx. 60 letras
+Você devia separar as cores e as
+estampas na hora de lavar! É o básico!
+
+[21483] máx. 60 letras
+Ah, não... acabou!
+
+[21484] máx. 60 letras
+Lavar roupa deixa os braços bem fortes.
+Isso vai fazer de você um homem de verdade.
+
+[21485] máx. 60 letras
+Com licença! Queria pedir desculpas pelo
+trabalho que o meu irmão deu a você.
+
+[21486] máx. 60 letras
+Que tal? Ainda sou bom demais, hein?
+
+[21487] máx. 60 letras
+Você não entende o ritmo
+refinado da capoeira. Que pena!
+
+[21488] máx. 60 letras
+Logo você vai apreciar a harmonia
+e a complexidade da capoeira.
+
+[21489] máx. 60 letras
+Preciso voltar para trás do balcão.
+Então vamos acabar logo com isso.
+
+[21490] máx. 60 letras
+Cara, você precisa treinar.
+
+[21491] máx. 60 letras
+Passe no meu café qualquer
+hora. Eu te pago uma bebida.
+
+[21492] máx. 60 letras
+Ah, é? Bom, que bom que você gostou.
+
+[21493] máx. 60 letras
+Ei, já não está na hora de pagar a sua conta?
+
+[21494] máx. 60 letras
+V-Você é...
+
+[21495] máx. 60 letras
+Morra.
+
+[21496] máx. 60 letras
+Nos vemos no seu pesadelo.
+
+[21497] máx. 60 letras
+Você vai me obedecer.
+
+[21498] máx. 60 letras
+Eu sou o seu pesadelo...
+
+[21499] máx. 60 letras
+Para quem vive demais, a vida não passa de
+um sonho. Como esta visão diante de você.
+
+[21500] máx. 60 letras
+Pois bem. Bem-vindo ao seu pesadelo. Aproveite!
+
+[21501] máx. 60 letras
+Um sujeito como você é o líder?
+Southtown deve estar mesmo na pior.
+
+[21502] máx. 60 letras
+Você treme diante de um pesadelo? Que fracote.
+
+[21503] máx. 60 letras
+A mesma conversa de sempre.
+
+[21504] máx. 60 letras
+Nossa, não acredito que você conseguiu.
+Queria que tivesse se dado mal.
+
+[21505] máx. 60 letras
+Mignon, você nem de longe age como
+irmã. Só sabe tagarelar sobre si mesma.
+
+[21506] máx. 60 letras
+Usar a sua magia pela paz mundial.
+Bom, na escola e nos esportes,
+
+[21507] máx. 60 letras
+eu sempre fui melhor que você. Você também
+sabe disso. E, como bruxa, também sou melhor.
+
+[21508] máx. 60 letras
+Nós duas sabemos, Mignon: você nunca
+vai ser tão boa quanto a vovó.
+
+[21509] máx. 60 letras
+Você não me convence. Então
+olha, vou provar agora mesmo.
+
+[21510] máx. 60 letras
+Comparada a você... eu tenho muito
+mais chance de ser como a vovó.
+
+[21511] máx. 60 letras
+Não é difícil viver sendo tão fraca?
+
+[21512] máx. 60 letras
+Uh! Que idiota!
+
+[21513] máx. 60 letras
+Eu sei: há uma sombra escura nos seus ombros.
+
+[21514] máx. 60 letras
+Sou diferente da minha irmã.
+
+[21515] máx. 60 letras
+Sorte sua. O tempo estava do seu lado!
+
+[21516] máx. 60 letras
+A sua magia branca ridícula não
+vence as minhas artes das trevas.
+
+[21517] máx. 60 letras
+Você... também faz o meu tipo. Hi, hi, hi...
+
+[21518] máx. 60 letras
+Você... vai ser mandado para o
+vazio pela minha magia negra.
+
+[21519] máx. 60 letras
+Bom, se precisar jogar uma maldição
+em alguém, eu faço para você.
+
+[21520] máx. 60 letras
+Tudo bem. Eu estou bem!
+
+[21521] máx. 60 letras
+M-Missão cumprida!
+
+[21522] máx. 60 letras
+Primeiro-sargento Fiolina Germi em serviço!
+
+[21523] máx. 60 letras
+O quê? N-Não posso usar os Metal Slugs?
+
+[21524] máx. 60 letras
+N-Não... Eu me esforcei tanto...
+
+[21525] máx. 60 letras
+É... parece mesmo que sim.
+
+[21526] máx. 60 letras
+Uau! Você é a cara do Marco!
+
+[21527] máx. 60 letras
+Uau! Você até parece o Tarma...
+
+[21528] máx. 60 letras
+Você... você não se parece nada com a Eri.
+
+[21529] máx. 60 letras
+Ah! Eu já esperava por essa!
+
+[21530] máx. 60 letras
+Bela vitória!
+
+[21531] máx. 60 letras
+Hoje é o seu dia de sorte. É
+que hoje você luta comigo.
+
+[21532] máx. 60 letras
+É a minha vez! Lá vou eu!
+
+[21533] máx. 60 letras
+Buuuuu!
+
+[21534] máx. 60 letras
+Se eu dissesse que você foi o
+meu primeiro amor, acreditaria?
+
+[21535] máx. 60 letras
+Está deslumbrado porque eu sou gata demais?
+
+[21536] máx. 60 letras
+Você é tão bonito que dá vontade de morder.
+
+[21537] máx. 60 letras
+Talvez seja impressão minha, mas
+não acha que já passou do seu auge?
+
+[21538] máx. 60 letras
+Sabe, antes de dar sermão, por
+que não cuida dos seus garotos?
+
+[21539] máx. 60 letras
+Eles paqueram garotas por toda parte!
+
+[21540] máx. 60 letras
+Não pode ser. Você não pode ser O Geese Howard!
+
+[21541] máx. 60 letras
+Se acha que conhece o
+Kyokugen, está muito enganado.
+
+[21542] máx. 60 letras
+É por isso que não consigo largar isto, certo?
+
+[21543] máx. 60 letras
+Você perdeu o juízo?
+
+[21544] máx. 60 letras
+Não tenha medo dos meus punhos... só morra!
+
+[21545] máx. 60 letras
+Você vai conhecer o meu Kyokugen!!!
+
+[21546] máx. 60 letras
+Lutador do Kyokugen!!!
+
+[21547] máx. 60 letras
+Parece que fiz você esperar.
+
+[21548] máx. 60 letras
+Beleza! Vamos começar o show.
+
+[21549] máx. 60 letras
+Não vou ser o seu puxa-saco!
+Hiá, hah, hah, hah, hah!
+
+[21550] máx. 60 letras
+Não fique tão triste por perder para mim, meu bem!
+
+[21551] máx. 60 letras
+Ora, ora, parece que chegou a
+hora de estes punhos rugirem.
+
+[21552] máx. 60 letras
+Eu me livro de tudo na conversa. Uns
+chamam de puxar saco, mas consigo o
+que quero... Eu sou o Hyena!
+
+[21553] máx. 60 letras
+Eu sabia... minha sorte acabou de vez.
+
+[21554] máx. 60 letras
+Já está na hora de você ver do que
+eu sou feito, seu insignificante!
+
+[21555] máx. 60 letras
+Veja, novato, o verdadeiro poder do Hyena!
+
+[21556] máx. 60 letras
+Ei! Você acha que eu sou fraco demais, não é?
+
+[21557] máx. 60 letras
+Sua bruxa! Vou te mostrar como eu sou forte!
+
+[21558] máx. 60 letras
+Que tal? Eu sou forte, hein?
+
+[21559] máx. 60 letras
+Minha nossa, nunca achei que
+fosse mesmo enfrentar você.
+
+[21560] máx. 60 letras
+O destino é mesmo cruel. Não é, King Duke?
+
+[21561] máx. 60 letras
+G-Geese Howard?! Você devia
+estar morto há muito tempo!
+
+[21562] máx. 60 letras
+Sou muito mais durão do que pareço.
+
+[21563] máx. 60 letras
+Heh, heh. ...Sentiu queimar?
+
+[21564] máx. 60 letras
+Eu sou o campeão!
+
+[21565] máx. 60 letras
+E aí!
+
+[21566] máx. 60 letras
+Tente me fazer suar desta vez!
+
+[21567] máx. 60 letras
+E então... que tal um pouco de contato?
+
+[21568] máx. 60 letras
+De que cor são as suas chamas?
+
+[21569] máx. 60 letras
+Some daqui, esquisitão!
+
+[21570] máx. 60 letras
+Você é que nem fumaça, não
+vai embora nunca, Yagami!
+
+[21571] máx. 60 letras
+Hmpf! Acho que me esquentei um pouco demais...
+
+[21572] máx. 60 letras
+Vou acabar totalmente com você...
+
+[21573] máx. 60 letras
+Umpf.
+
+[21574] máx. 60 letras
+Deixe a vitória comigo!
+
+[21575] máx. 60 letras
+Lá vou eu.
+
+[21576] máx. 60 letras
+Uooh...!
+
+[21577] máx. 60 letras
+Vamos acabar com isso!!!
+
+[21578] máx. 60 letras
+Eu me empolguei demais...
+
+[21579] máx. 60 letras
+Eu devia ter ficado de fora desta...
+
+[21580] máx. 60 letras
+Mal posso esperar por esta luta!
+
+[21581] máx. 60 letras
+...Você é um alvo ambulante!
+
+[21582] máx. 60 letras
+Nunca mais encoste em mim.
+
+[21583] máx. 60 letras
+Você é um desperdício de espaço.
+
+[21584] máx. 60 letras
+Você é um disco riscado.
+
+[21585] máx. 60 letras
+Você não tem como vencer! Um cretino como você!
+
+[21586] máx. 60 letras
+O lendário lobo solitário? Que hilário!
+
+[21587] máx. 60 letras
+Só eu, sozinho...
+
+[21588] máx. 60 letras
+já é mais do que suficiente...
+
+[21589] máx. 60 letras
+É sério...? Homem monstro.
+
+[21590] máx. 60 letras
+Hm? Você é novo...? Um cadáver novo.
+
+[21591] máx. 60 letras
+Não vou esquecer essa sua cara feia...
+
+[21592] máx. 60 letras
+Que saco! Agora fiquei bravo!
+
+[21593] máx. 60 letras
+Cara, você é um saco. Quem é você, idiota?
+
+[21594] máx. 60 letras
+Levanta!
+
+[21595] máx. 60 letras
+Beleza!
+
+[21596] máx. 60 letras
+Você está bem, Rockster?
+
+[21597] máx. 60 letras
+Vamos nessa!
+
+[21598] máx. 60 letras
+E aí, gracinha.
+
+[21599] máx. 60 letras
+E aí, novato!
+
+[21600] máx. 60 letras
+Seu bobão!
+
+[21601] máx. 60 letras
+Vamos! Leva a sério!
+
+[21602] máx. 60 letras
+Ah, qual é!
+
+[21603] máx. 60 letras
+Leva a sério!
+
+[21604] máx. 60 letras
+Calma aí! Beleza?
+
+[21605] máx. 60 letras
+Calma aí!
+
+[21606] máx. 60 letras
+Beleza?
+
+[21607] máx. 60 letras
+Bom... vamos nessa!
+
+[21608] máx. 60 letras
+Droga, só isso?
+
+[21609] máx. 60 letras
+Kyokugen... engole essa!
+
+[21610] máx. 60 letras
+Yuri! Está na hora de ser mais feminina!
+
+[21611] máx. 60 letras
+Ei! Ei! Pode vir!
+
+[21612] máx. 60 letras
+Iááá!
+
+[21613] máx. 60 letras
+Eu sou durão mesmo.
+
+[21614] máx. 60 letras
+Você tem garra. Isso eu reconheço.
+
+[21615] máx. 60 letras
+Moleque!!!
+
+[21616] máx. 60 letras
+Isto não é parque de diversões, garoto!
+
+[21617] máx. 60 letras
+Cala a boca e mostra o que sabe!
+
+[21618] máx. 60 letras
+Que comecem os jogos!
+
+[21619] máx. 60 letras
+Certo! Aqui a gente joga para valer!
+
+[21620] máx. 60 letras
+Chega de papo furado e pode vir!
+
+[21621] máx. 60 letras
+Eu... fiz besteira.
+
+[21622] máx. 60 letras
+Droga! Droga! Ooooh! Piedade!
+
+[21623] máx. 60 letras
+Gyah-hah! Vou te mostrar o
+que é ser homem de verdade.
+
+[21624] máx. 60 letras
+Tira esses óculos escuros!! Moleque!
+
+[21625] máx. 60 letras
+Você é bem durão.
+
+[21626] máx. 60 letras
+Missão cumprida.
+
+[21627] máx. 60 letras
+Sem ressentimentos,
+
+[21628] máx. 60 letras
+Não me leve a mal.
+
+[21629] máx. 60 letras
+Parece que finalmente posso lutar a sério...
+
+[21630] máx. 60 letras
+Hmpf. Acho que te subestimei...
+
+[21631] máx. 60 letras
+Um osso duro de roer... como sempre...
+
+[21632] máx. 60 letras
+Esse aí parece profissional.
+
+[21633] máx. 60 letras
+...Arrogância não é coragem, garoto.
+
+[21634] máx. 60 letras
+Você é muito bom.
+
+[21635] máx. 60 letras
+Uoooooaaaa!
+
+[21636] máx. 60 letras
+Finalmente você apareceu!
+
+[21637] máx. 60 letras
+Eu detesto o mal.
+
+[21638] máx. 60 letras
+Você me pegou desprevenida.
+
+[21639] máx. 60 letras
+Lá vou eu!
+
+[21640] máx. 60 letras
+Esse cara... entende do assunto.
+
+[21641] máx. 60 letras
+Iêêêi! A melhor do Japão!
+
+[21642] máx. 60 letras
+Vem, grandão.
+
+[21643] máx. 60 letras
+Ooh? Deslumbrado com a minha beleza?
+
+[21644] máx. 60 letras
+Doeu...?
+
+[21645] máx. 60 letras
+Desculpa. Me faz a vontade!
+
+[21646] máx. 60 letras
+Oooh. Você é tão levado.
+
+[21647] máx. 60 letras
+Mai, como uma borboleta.
+
+[21648] máx. 60 letras
+Uh, hu, hu. Com elogios você consegue tudo.
+
+[21649] máx. 60 letras
+Mas não vai se livrar dos roxos!
+
+[21650] máx. 60 letras
+Consegui.
+
+[21651] máx. 60 letras
+Legal!
+
+[21652] máx. 60 letras
+Boa luta!
+
+[21653] máx. 60 letras
+Ops. Desculpa.
+
+[21654] máx. 60 letras
+Com vocês
+
+[21655] máx. 60 letras
+Vamos começar.
+
+[21656] máx. 60 letras
+Hã? O quê? Não pode ser?!
+
+[21657] máx. 60 letras
+Superchoque...!
+
+[21658] máx. 60 letras
+Lá... vem... a Athena...
+
+[21659] máx. 60 letras
+Pode me passar a conversa,
+mas vou te bater mesmo assim.
+
+[21660] máx. 60 letras
+Boa sorte... Vamos lá!
+
+[21661] máx. 60 letras
+É, a Yuri venceu!
+
+[21662] máx. 60 letras
+Isso!
+
+[21663] máx. 60 letras
+Moleza!
+
+[21664] máx. 60 letras
+Ooh... olá!
+
+[21665] máx. 60 letras
+Eu... enfrento você.
+
+[21666] máx. 60 letras
+É só baixar a guarda e...
+
+[21667] máx. 60 letras
+Não acreditoooo!
+
+[21668] máx. 60 letras
+Vou abalar o seu mundo.
+
+[21669] máx. 60 letras
+Maninho... levanta os punhos!
+
+[21670] máx. 60 letras
+Hu, hu, hu...
+
+[21671] máx. 60 letras
+Hah, hah, hah...
+
+[21672] máx. 60 letras
+Haaah, hah, hah...
+
+[21673] máx. 60 letras
+Deite-se e morra.
+
+[21674] máx. 60 letras
+Hoje é o seu último dia! Você está extinto...
+
+[21675] máx. 60 letras
+Suma... peixe pequeno!
+
+[21676] máx. 60 letras
+O tal cara lendário... bah!...
+
+[21677] máx. 60 letras
+Vou acabar com a sua dor.
+
+[21678] máx. 60 letras
+Ande logo com isso.
+
+[21679] máx. 60 letras
+É só isso que tem a dizer...? Pois bem!
+
+[21680] máx. 60 letras
+Desapareça!
+
+[21681] máx. 60 letras
+Hmpf... Que engodo!!!
+
+[21682] máx. 60 letras
+Meu sangue... ele ferve...
+
+[21683] máx. 60 letras
+Você tem arrependimentos...? E o que me importa?!!
+
+[21684] máx. 60 letras
+O golpe de misericórdia!
+
+[21685] máx. 60 letras
+Calma... Estou só brincando!
+
+[21686] máx. 60 letras
+Ufa!
+
+[21687] máx. 60 letras
+Ei, este é só o meu trabalho.
+
+[21688] máx. 60 letras
+Certo, vamos acabar com isso.
+
+[21689] máx. 60 letras
+Pois bem...
+
+[21690] máx. 60 letras
+Então acho que vou começar.
+
+[21691] máx. 60 letras
+Eu te encontrei...
+
+[21692] máx. 60 letras
+Vou acabar com isso aqui!!
+
+[21693] máx. 60 letras
+Nada mau.
+
+[21694] máx. 60 letras
+Você está muito afiado ultimamente.
+
+[21695] máx. 60 letras
+Você é bem mais forte do que dizem.
+
+[21696] máx. 60 letras
+Ufa! Você é bem durão.
+
+[21697] máx. 60 letras
+Esse cara talvez seja de verdade.
+
+[21698] máx. 60 letras
+Você está bem afiado, garoto.
+
+[21699] máx. 60 letras
+Isso é o melhor que sabe fazer?!
+
+[21700] máx. 60 letras
+...Até mais, fracassado.
+
+[21701] máx. 60 letras
+Qual é, Terry? E você se diz o campeão?
+
+[21702] máx. 60 letras
+Vou te mandar para o espaço!
+
+[21703] máx. 60 letras
+Não consigo conter a fúria do meu sangue!
+
+[21704] máx. 60 letras
+Cuidado!
+
+[21705] máx. 60 letras
+Quem... diabos é você?
+
+[21706] máx. 60 letras
+Se eu vou lutar... não vou me segurar.
+
+[21707] máx. 60 letras
+Nada de moleza para você, Terry!
+
+[21708] máx. 60 letras
+S-Só isso...?
+
+[21709] máx. 60 letras
+M-... Meu sangue... ferve...
+
+[21710] máx. 60 letras
+Isto... deve bastar...
+
+[21711] máx. 60 letras
+Você... não tem como vencer.
+
+[21712] máx. 60 letras
+Missão
+
+[21713] máx. 60 letras
+cumprida.
+
+[21714] máx. 60 letras
+Continuando a missão...
+
+[21715] máx. 60 letras
+Solicito reforços.
+
+[21716] máx. 60 letras
+Eu consigo controlar o poder,
+
+[21717] máx. 60 letras
+mas não dependo dele.
+
+[21718] máx. 60 letras
+Objetivo confirmado!
+
+[21719] máx. 60 letras
+Missão... fracassada...
+
+[21720] máx. 60 letras
+...É melhor afiar os seus sentidos!
+
+[21721] máx. 60 letras
+...Você devia aprender a negociar a sua vida.
+
+[21722] máx. 60 letras
+...Não quer fugir agora?
+
+[21723] máx. 60 letras
+Que piada...
+
+[21724] máx. 60 letras
+Você não parece tão durão.
+
+[21725] máx. 60 letras
+Se é só isso... você nunca vai chegar ao chefão!
+
+[21726] máx. 60 letras
+Por mais que lute...
+
+[21727] máx. 60 letras
+Vai me mostrar o que tem...?
+
+[21728] máx. 60 letras
+Eu... Eu perdi...
+
+[21729] máx. 60 letras
+A sua força... é de verdade...
+
+[21730] máx. 60 letras
+Iáááá!!!
+
+[21731] máx. 60 letras
+É aqui... que os seus dias acabam!
+
+[21732] máx. 60 letras
+Nunca vi você antes... Você é durão?
+
+[21733] máx. 60 letras
+Você devia entregar a alma aqui...
+
+[21734] máx. 60 letras
+pelas minhas mãos!!!
+
+[21735] máx. 60 letras
+Minha intenção é clara. Você já era.
+
+[21736] máx. 60 letras
+Vou derrotar você... e chegar ao topo...
+
+[21737] máx. 60 letras
+Lá vou eu... Soiree...
+
+[21738] máx. 60 letras
+Você tem o mesmo cheiro que nós.
+
+[21739] máx. 60 letras
+Conheço bem a sua força. Quando eu
+te derrotar, quem manda sou eu.
+
+[21740] máx. 60 letras
+Ar de ameaça no lugar de perfume. Gostei!
+
+[21741] máx. 60 letras
+...A beleza asiática é algo
+que eu devia apreciar mais.
+
+[21742] máx. 60 letras
+...Se não lutar com o coração,
+você vai se machucar.
+
+[21743] máx. 60 letras
+É sério? Seu grande bobão!
+
+[21744] máx. 60 letras
+Ah, cara. Só isso?
+
+[21745] máx. 60 letras
+Nossa! Mostra o que você tem de verdade! Que tal?
+
+[21746] máx. 60 letras
+Que jogo de pernas mais
+fantasmagórico você tem aí!
+
+[21747] máx. 60 letras
+Foi uma estreia agitada e sensacional!
+
+[21748] máx. 60 letras
+Ei, cara, não me venha com essa!
+
+[21749] máx. 60 letras
+Parece que você ficou manso como um gatinho, hein?
+
+[21750] máx. 60 letras
+Você é uma bala na cabeça. Um relâmpago.
+
+[21751] máx. 60 letras
+Esses golpes monótonos devem
+vir de um cérebro anestesiado.
+
+[21752] máx. 60 letras
+Se quer encontrar o seu falecido Potchi,
+por que não vai direto para casa, garoto?
+
+[21753] máx. 60 letras
+Já começou! Agora não tem para onde fugir.
+
+[21754] máx. 60 letras
+Com um jogo de pernas caprichoso
+desses, você tem que ficar esperto.
+
+[21755] máx. 60 letras
+Só porque é novato não quer
+dizer que vou aliviar. Pode vir!
+
+[21756] máx. 60 letras
+Uau! É sério?
+
+[21757] máx. 60 letras
+Tcharam! Chegou a hora do Soiree!
+
+[21758] máx. 60 letras
+Desculpa a demora.
+
+[21759] máx. 60 letras
+Minha nossa. Você está tão
+tenso. Bom... Vamos começar!
+
+[21760] máx. 60 letras
+Ah, e de onde você saiu? A saída é por ali!
+
+[21761] máx. 60 letras
+O-ho! Você está procurando
+encrenca. Vai se arrepender.
+
+[21762] máx. 60 letras
+Só estou brincando com você.
+
+[21763] máx. 60 letras
+Então você é o chefão do submundo desta cidade?
+Menino mau merece umas palmadas no bumbum!
+
+[21764] máx. 60 letras
+Uaaaaah! Uá! Uá!
+
+[21765] máx. 60 letras
+Para quem está apontando?!! Vou acabar com você!
+
+[21766] máx. 60 letras
+Uma luta entre irmãos é uma boa mudança de ares.
+
+[21767] máx. 60 letras
+Você sabe mesmo como dizer
+as coisas. É bem a sua cara.
+
+[21768] máx. 60 letras
+Mal posso esperar para ver você pedindo
+desculpas enquanto cospe sangue.
+
+[21769] máx. 60 letras
+Ooooh. Estou tremendo.
+
+[21770] máx. 60 letras
+Vai me dar a honra de ver você em ação?
+
+[21771] máx. 60 letras
+Uhuuu! Achei uma gatinha nova! Vem brincar comigo!
+
+[21772] máx. 60 letras
+Gata à vista! Quer me experimentar?
+
+[21773] máx. 60 letras
+Desculpa. Você é meu, camarada!
+
+[21774] máx. 60 letras
+Ei! Você é bem bonitinha! Hoje
+deve ser o meu dia de sorte!
+
+[21775] máx. 60 letras
+Ooh, boa. É. Assim está ótimo.
+De repente fiquei animado!
+
+[21776] máx. 60 letras
+Kah-ooooh! O sangue nas minhas
+veias grita: "Acabe com ele logo!"
+
+[21777] máx. 60 letras
+Aaaah. Estou todo arrepiado! Vou curtir isto.
+
+[21778] máx. 60 letras
+Vou dividir esta alegria com você. Vamos lá!
+
+[21779] máx. 60 letras
+Ooooh. Você parece durão. Vou dar tudo de mim!
+
+[21780] máx. 60 letras
+Que tristeza. Você é tão rabugento!
+Vou te mostrar o que é diversão!
+
+[21781] máx. 60 letras
+Desculpa a demora. As garotas não me
+deixavam sair. Foi horrível. SÓ QUE NÃO!
+
+[21782] máx. 60 letras
+...Você é algum tipo de hiena, por acaso?
+
+[21783] máx. 60 letras
+Acho que o grandão é o mais assustador de todos...
+
+[21784] máx. 60 letras
+Que vista linda!
+
+[21785] máx. 60 letras
+Seu idiota.
+
+[21786] máx. 60 letras
+Durma tranquilo na sua depressão.
+
+[21787] máx. 60 letras
+Você é só um vira-lata, latindo à toa desse jeito.
+
+[21788] máx. 60 letras
+Não pode acabar... assim...
+
+[21789] máx. 60 letras
+Vou fazer você desaparecer agora.
+
+[21790] máx. 60 letras
+Andar por aqui... você deve ser mesmo um tolo.
+
+[21791] máx. 60 letras
+Foi tudo um... sonho passageiro...
+
+[21792] máx. 60 letras
+Eu... vou garantir que você nunca me esqueça...
+
+[21793] máx. 60 letras
+Para vencer... eu uso qualquer método...
+
+[21794] máx. 60 letras
+Tralalá, lalá!
+
+[21795] máx. 60 letras
+A Mignon é dura na queda!
+
+[21796] máx. 60 letras
+O quê? A Mignon venceu?
+
+[21797] máx. 60 letras
+A Mignon conseguiu! A Mignon conseguiu!
+
+[21798] máx. 60 letras
+Iêêêêi!
+
+[21799] máx. 60 letras
+Oiiii.
+
+[21800] máx. 60 letras
+Já acabou?
+
+[21801] máx. 60 letras
+Opa!
+
+[21802] máx. 60 letras
+Lá vem a Mignon!
+
+[21803] máx. 60 letras
+Cheguei, a Mignon!
+
+[21804] máx. 60 letras
+Aiiiii!!!
+
+[21805] máx. 60 letras
+A Mignon fez besteirinha.
+
+[21806] máx. 60 letras
+P-P-Pode vir!
+
+[21807] máx. 60 letras
+Prazer em conhecer!
+
+[21808] máx. 60 letras
+Eu me chamo Mignon!
+
+[21809] máx. 60 letras
+Ah, a Mignon está...
+
+[21810] máx. 60 letras
+Idiota! Idiota! Idiota!
+
+[21811] máx. 60 letras
+A Mignon... está bonita?! A Mignon está bonita?!
+
+[21812] máx. 60 letras
+Está bonita! ...Iêêêê!!!
+
+[21813] máx. 60 letras
+A Mignon... não gosta de gente assim...
+
+[21814] máx. 60 letras
+C-Criança?! Tratar a Mignon como
+criança... A Mignon ficou bravinha!!!
+
+[21815] máx. 60 letras
+Você, você não é nada.
+
+[21816] máx. 60 letras
+Hah, vem!!!
+
+[21817] máx. 60 letras
+Uuu-gaaaaaah!!!!
+
+[21818] máx. 60 letras
+Vou te esmagar.
+
+[21819] máx. 60 letras
+Uuu-gaaaaaaah!
+
+[21820] máx. 60 letras
+Você é muito boa...
+
+[21821] máx. 60 letras
+Exatamente o que eu esperava
+da mulher em quem confio...
+
+[21822] máx. 60 letras
+Cá entre nós, não achei que
+você chegaria tão longe...
+
+[21823] máx. 60 letras
+Mas de agora em diante vou dar tudo de mim!!!
+
+[21824] máx. 60 letras
+Porém... você vai pagar o
+preço... com o seu sangue!
+
+[21825] máx. 60 letras
+Hmpf... Você devia saber o seu lugar...
+
+[21826] máx. 60 letras
+Vou calar você... para sempre!
+
+
+;;;;;;;; Falas de vitória e dicas (tela de título, lutas) - ainda em inglês ;;;;;;;;
+[21827] máx. 60 letras
+Hah.
+
+[21828] máx. 60 letras
+Ryo!
+
+[21829] máx. 60 letras
+Material?
+
+[21830] máx. 60 letras
+Terry!
+
+[21831] máx. 60 letras
+Terry...?
+
+[21832] máx. 60 letras
+Ack...!
+
+[21833] máx. 60 letras
+Argh...!
+
+[21834] máx. 60 letras
+Soiree...
+
+[21835] máx. 60 letras
+Kusiel? Jivatma?
+
+[21836] máx. 60 letras
+Duke!
+
+[21837] máx. 60 letras
+Kusiel?
+
+[21838] máx. 60 letras
+Hah!
+
+[21839] máx. 60 letras
+Alba!
+
+[21840] máx. 60 letras
+Nein...!
+
+[21841] máx. 60 letras
+Billy...
+
+[21842] máx. 60 letras
+Billy!
+
+[21843] máx. 60 letras
+Hah, hah, hah, hah, hah, hah, hah, hah!
+
+[21844] máx. 60 letras
+Tch!
+
+[21845] máx. 60 letras
+Ah, hah, hah, hah, hah, hah! Ah, hah, hah.
+
+[21846] máx. 60 letras
+Ha!
+
+[21847] máx. 60 letras
+Ho-hoh!
+
+[21848] máx. 60 letras
+Swoosh.
+
+[21849] máx. 60 letras
+Haaaaaaaaaaa!!!
+
+[21850] máx. 60 letras
+Athena!!!
+
+[21851] máx. 60 letras
+Sah!
+
+[21852] máx. 60 letras
+Ehhhhh...
+
+[21853] máx. 60 letras
+Hah, hah, hah, hah!
+
+[21854] máx. 60 letras
+Aaaaaaaaaaaah!!!
+
+[21855] máx. 60 letras
+Nyah, ha, ha, ha, ha
+
+
+;;;;;;;; Prólogo da História ;;;;;;;;
+[21856] máx. 60 letras
+O último “THE KING OF FIGHTERS” aconteceu em
+Southtown. Com a vitória de Alba Meira sobre o “King”
+Duke na final, Duke e a “Mephistopheles” sumiram da
+cidade. A queda repentina dessa enorme organização
+levou o caos ao submundo. Mas, com o esforço do novo
+“King” Alba, do seu irmão Soiree e de dois amigos,
+Southtown voltou a caminhar para a paz.
+Então, um dia, uma mulher misteriosa apareceu
+diante de Alba e Soiree. De olhar curioso, ela
+parecia bela e frágil ao mesmo tempo. Era a
+primeira vez que se viam, mas os dois sentiram um
+estranho déjà-vu. Depois de falar em uma língua
+estrangeira que eles não entendiam, ela soltou um
+suspiro cheio de significado e desapareceu.
+Desde que conheceram aquela bela mulher, os dois
+passaram a ter sonhos estranhos. Ao acordar, o sonho
+parecia familiar, nostálgico, e lembrava o céu
+estrelado que viram em Schwarzwald quando crianças,
+mas nenhum outro detalhe voltava. Era só um sonho,
+mas ambos sabiam que algo os impedia de encerrar o
+assunto assim, e essa irritação, como brasa ardendo
+por dentro, continuava a atormentá-los.
+Quem era a bela mulher que tinham encontrado?
+Enquanto mantinham a paz em Southtown, as
+dúvidas de Alba e Soiree só aumentavam.
+E então, quando os dois começavam a esquecer a
+dura batalha que viveram, chegaram convites para
+um novo “KOF”. No torneio atual, com arenas em
+Southtown e no mundo todo, muitos lutadores deviam
+participar, como da última vez. E, entre eles, os
+gêmeos esperavam encontrar Lien e Duke, os dois
+que mataram Fate. Como se tivessem esquecido a
+sombra da bela mulher gravada em suas mentes, os
+dois mergulham nos preparativos para a luta.
+
+[21857] máx. 60 letras
+Ela tinha visto os amigos caírem um após o outro
+e, quando viu o pai e a mãe, que lutaram para que
+ela escapasse, morrerem diante dos seus olhos, a
+menina se entregou às emoções e perseguiu o
+assassino. No instante seguinte, percebeu a força
+imensa dele, caindo no chão coberta de sangue.
+Lien Neville e Duke: foi assim que se conheceram.
+Hoje Lien sabe por que os pais tiveram que morrer. O
+pai dela, que liderava um grupo de elite de
+assassinos, era famoso no submundo e foi pressionado
+a entrar em uma organização maior, a “Addes”, mas
+recusou. Por essa recusa, ele, a esposa e os amigos
+foram exterminados, sem restar ninguém. Lien sabia de
+muitas organizações absorvidas ou destruídas assim
+pela “Addes”. De certo modo, nada disso podia ser
+evitado. Neste mundo sem ordem nem lei, onde a força
+é a razão, a fraqueza é o maior dos vícios. Só os
+fortes sobrevivem, e vivem apenas até serem esmagados
+por alguém mais forte. E agora Lien acredita que, por
+isso, os próprios pais não passavam de fracos.
+Mesmo com essa compreensão, a tristeza e a raiva
+pela perda dos pais estão longe de sumir. Sem
+tê-los vingado ainda, Lien conseguiu viver à
+mercê do inimigo e, desde a infância, segue
+acreditando que um dia ela mesma vai matar Duke.
+Lien ainda não sabe por que Duke lhe ensinou os
+métodos dos assassinos. Mas, vendo nisso um golpe de
+sorte do destino, continua a afiar com dedicação a
+sua arte de matar. Só pode encarar Duke em silêncio
+enquanto suporta as provações que ele impõe, jurando
+que um dia vai traí-lo, ela, a menina treinada pelo
+assassino da própria família. E então...
+“THE KING OF FIGHTERS”. Com a abertura do evento,
+Lien jura encerrar os seus dias na obscuridade
+como subordinada e amante de Duke. Afastando-se
+dele, ela se rebela sem medo com um único
+objetivo: arrancar a cabeça de Duke. O que faz
+arder o coração frio dessa garota criada para ser
+a assassina perfeita é, ironicamente, a visão de
+si mesma com a cabeça de Duke junto ao peito.
+
+[21858] máx. 60 letras
+Ela acreditava sem dúvida que a avó tinha sido uma
+grande feiticeira. Se era verdade, ou se herdara os
+poderes da avó, eram outros assuntos. Mas uma coisa
+era certa: Mignon tinha mesmo poderes incomuns. Hoje,
+porém, Mignon Beart estava bastante preocupada.
+Mignon acredita que os seus poderes mágicos devem ser
+úteis às pessoas do mundo. Com isso em mente, ela se
+dedica ao estudo da magia, mas o esforço parece
+render pouco. “Ah, puxa! ...O caminho para ser
+feiticeira é mesmo longo e íngreme.” Ela dá de
+ombros, decepcionada. Atrás dela surge a voz fria e
+maldosa da irmã mais nova. “...Por que não desiste
+logo, pelo amor de Deus?” A caçula Ninon espia pela
+fresta da porta. “...Bom, você não tem o meu talento,
+maninha.” “Ninon! Como se atreve a falar assim com a
+sua irmã mais velha...?” Mignon se levanta num salto
+diante da falta de respeito, mas tropeça na pilha de
+livros de magia e leva um tombo desajeitado. “Ai, ai,
+ui, ui...!” Ninon joga um envelope diante de Mignon,
+que se levanta esfregando o traseiro. “...Isto deve
+combinar mais com alguém vulgar como você.” “Hã? O
+que é isso...?” “...Um convite para aquele torneio,
+não é? Também está no seu nome.” “Ah! É mesmo. Eu
+tinha me esquecido dessa opção!” Ao pegar o convite
+com o selo repulsivo, Mignon tem um estalo. “A Mignon
+é boa mesmo é na prática! Com certeza o problema era
+esse!” Sem notar o olhar gelado da irmã, Mignon
+decide entrar de novo no “THE KING OF FIGHTERS” para
+aprimorar a sua magia em lutas de verdade.
+
+[21859] máx. 60 letras
+Lim treina com o mestre desde os cinco anos. Fazendo
+as contas, passou a maior parte da vida com o
+taekwondo. Entre os muitos discípulos de Kim, dizem
+que é a mais talentosa e, como nunca a deixaram
+entrar em torneios famosos até então, sem perceber
+ela passou a ser chamada de queridinha de Kim. Mas a
+própria Lim achava que estava longe desse nível.
+Um novo convite chega até Lim, que estreou no "THE
+KING OF FIGHTERS". Ela não consegue esconder a
+ansiedade ao lê-lo. No torneio anterior, apareceu como
+representante de Kim e lutou com todas as forças.
+Enfrentou os lutadores de quem o mestre falava e,
+quando percebeu, tudo tinha acabado. No fim, parecia o
+proverbial sonho de uma noite de verão.
+Mas desta vez vai ser diferente. Agora Lim sabe
+como é o evento. E o corpo dela se lembra do
+poder dos lutadores que vão aparecer. Ao
+contrário do torneio anterior, não vai dar para
+lutar sem pensar. A ansiedade de pisar naquela
+arena, o medo da luta e, mais do que tudo, a
+pressão de lutar com elegância como discípula
+de Kim pesam sobre os ombros delicados de Lim.
+Mas a melhor amiga de Lim põe as coisas no lugar:
+“Você é tão forte assim para lutar se preocupando com
+a reputação do mestre e da academia?” As palavras da
+amiga abriram o caminho que Lim devia trilhar.
+No dia seguinte, Lim partiu em sua jornada.
+Ia lutar por si mesma, e que a academia e
+Kim se danem... ou melhor, “que esperem”.
+
+[21860] máx. 60 letras
+Fazia séculos que ele não ouvia a voz de Benimaru.
+“É o enfeite do torneio, digamos, como o filhote de
+panda que atrai gente para o zoológico.” Benimaru fala
+de uma luta de exibição em um torneio de vários
+estilos no Japão. “É uma luta que eu vou vencer com
+certeza. Se o patrocinador não fosse amigo do meu pai,
+eu nem iria.” Kyo ri junto com o riso sarcástico de
+Benimaru do outro lado da linha. “...Ainda não está
+com vontade de voltar?” Depois de rir mais um pouco, o
+tom da voz de Benimaru muda de leve. “É...” O pôr do
+sol visto da cabine telefônica é grande e dança nos
+olhos de Kyo. “Acho que você também anda com a agenda
+cheia.” Mas Benimaru não morde a isca. Ao contrário de
+um certo estudante que se gaba de ser “o seu discípulo
+número um!”, Benimaru é adulto. “Vamos formar um time
+de novo? Não vou propor isso, não desta vez.” Benimaru
+ri, afetado. Kyo sabe muito bem que ele espera uma
+chance de enfrentá-lo. Claro que Kyo também quer isso.
+“Não vou te fazer esperar muito.” Com essa despedida,
+Kyo desliga o telefone e sai da cabine.
+Ultimamente ele sentia uma presença, como se algo o
+seguisse. Talvez a sensação tenha a ver com o convite.
+“Alguém por aí deve estar aprontando de novo", murmura
+Kyo com ironia, enfiando o envelope branco no bolso.
+Mais um entardecer visto em mais um país... quantas
+vezes já fez isso? Kyo olha preguiçosamente para o
+céu, vendo o sol e a lua trocarem de turno; então,
+de repente, se lembra daquele homem.
+
+[21861] máx. 60 letras
+Kyo Kusanagi vai morrer por estas mãos.
+No fim, a razão de ser de Iori Yagami é uma só.
+Nada deste mundo o distrai: nem dinheiro, nem fama,
+nem álcool, nem mulheres. Por isso, Iori Yagami se
+afastou de tudo o que é vulgar. Pode-se dizer que leva
+uma vida extremamente pura... ou apenas sem graça.
+Mas há uma coisa capaz de mexer com
+o seu coração imóvel e gelado... É
+aquele jovem chamado Kyo Kusanagi.
+Nem o próprio Iori sabe explicar por que odeia
+tanto Kyo Kusanagi. O amor e o rancor de 660
+anos entre os Kusanagi e os Yasakani, o destino
+do sangue de Orochi: nada disso tem a ver com o
+desejo de Iori, que beira a insanidade.
+Ele simplesmente odeia o sujeito. E, porque o
+odeia, quer vê-lo morto. Pelas próprias mãos.
+O que prende Iori Yagami a este mundo talvez
+seja apenas esse pensamento que beira a loucura.
+Yagami agora segura um envelope coberto de sangue.
+Não sabe bem por que está com aquilo. Será que o
+tomou de alguém, ou fez picadinho do palhaço
+irritante que o trouxe? Para Iori, não importa.
+Mas, de um jeito ou de outro, este
+convite pode levá-lo até Kyo Kusanagi.
+
+[21862] máx. 60 letras
+Southtown. Para Terry e Rock, claro, era um
+lugar especial. Era a cidade natal dos dois,
+tingida pelas lembranças de amor, de ódio e de
+muitas batalhas. Foi pura coincidência visitarem
+a cidade juntos. Ou era para ser coincidência.
+Mas, quando Terry e Rock passaram no Pao Pao
+Café depois de muito tempo, o dono, Richard,
+contou um boato sinistro. "Você soube, Terry?"
+“Soube do quê, Richard? Cara, parece que você
+viu um fantasma!” “Foi o que imaginei... ...O
+Billy sumiu da Inglaterra.” “Ele o quê...?”
+Billy Kane, o braço direito de Geese Howard.
+Depois da morte de Geese, o homem que
+trocara o submundo pela Inglaterra tinha
+sumido sem dizer uma palavra à querida irmã.
+Terry e Rock se olham em silêncio, segurando os
+convites para mais um torneio “THE KING OF
+FIGHTERS”. Não ousam dizer, mas os dois sentem que o
+sumiço de Billy tem alguma relação com esse torneio.
+Terry, o homem que matou Geese. E Rock, o
+filho de Geese. Não só os dois, mas agora mais
+um: Billy Kane, até hoje servo leal de Geese.
+Muitos anos se passaram desde a morte de Geese.
+Só agora parece que a batalha para acertar
+todas as velhas contas vai mesmo começar.
+
+[21863] máx. 60 letras
+“O quê? Você não vai entrar...? Como assim?” “É
+isso mesmo.” Andy responde fechando os olhos com
+calma em um canto do dojo de tábuas. “Desta vez eu
+não vou entrar.” Mai, que já tinha feito as malas
+como quem vai sair de férias, fica sem palavras.
+Agora que Andy e Mai assumiram o dojo do falecido
+Hanzo Shiranui, os dois não podem sair do Japão
+juntos. E Mai não tem como não entender o raciocínio
+de Andy. Mas o "THE KING OF FIGHTERS" é o grande
+torneio que acontece no máximo uma vez por ano. “Mas
+a gente não pode entrar junto só desta vez?”,
+implora Mai. Andy, encurralado, ri de nervoso: “E eu
+ainda acho que não consigo vencer o meu irmão.”
+Andy murmura para si mesmo que é hora de refletir
+e recomeçar o treino. A imagem desse jovem que se
+dedica em silêncio às provações necessárias para
+derrotar Terry Bogard, a quem nunca venceu, toca
+Mai. Uma vitória maior do que a de um torneio: a
+luta contra Terry, que provavelmente vai
+participar, tem esse peso para Andy.
+Talvez seja orgulho masculino, incompreensível
+para as mulheres. Por isso Mai não insiste mais.
+“E também... quero que você se cuide muito bem.” Na
+manhã da partida, Mai jamais esquecerá aquele
+pedido meio sem jeito e o beijo carinhoso na testa.
+
+[21864] máx. 60 letras
+“A Mephistopheles foi destruída, mas o caos nesta
+cidade com certeza vai continuar.” Takuma
+Sakazaki solta essa para os dois filhos, com ar
+grave. Ao lado dele, um jornal com notícias das
+brigas entre as gangues de Southtown. “É em
+tempos difíceis como este que o verdadeiro valor
+do nosso karatê Kyokugen é posto à prova.” Cresce
+o número de pessoas que querem aprender a lutar.
+É preciso saber se defender: é para isso que
+existem as artes marciais. E os jornais trazem
+vários anúncios de academias à procura de alunos.
+Ignorando o discurso satisfeito do pai, Ryo e Yuri
+cochicham. “O que ele diz é bonito, mas o pai é meio
+sem noção, não acha, Ryo?” “É. Um cara simples como
+ele odeia propaganda chamativa e boa administração.” A
+força do karatê Kyokugen era bem conhecida em
+Southtown. Mas manter o dojo não era fácil. Avesso à
+ostentação, Takuma não fazia propaganda chamativa como
+as outras academias, então era cada vez mais difícil
+achar alunos e, com treinos tão puxados, os poucos que
+vinham logo desistiam. Enfim, a teimosia de Takuma
+deixava o dojo Kyokugen com o orçamento apertado.
+“Ei, vocês dois, estão me ouvindo?” Takuma franziu a
+testa e encarou Ryo e Yuri. “Já sei. O senhor quer
+dizer que temos que vencer este torneio, né?” “Deixem
+com o seu pai. A força do Kyokugen e destes punhos
+vai vencer com folga.” Ryo e Yuri assentem e fazem
+uma reverência profunda ao pai antes de sair do dojo.
+“THE KING OF FIGHTERS”: a chance de mostrar a
+todos a força do Kyokugen em grande escala.
+Takuma acredita que quem busca a verdadeira força
+só precisa estudar o caminho do Kyokugen. Se como
+lutador Takuma estava certo, como dono de dojo
+era um fracasso. Mas Ryo e Yuri não culpam o pai
+desajeitado e impulsivo. Afinal, um verdadeiro
+lutador não fala com palavras, mas com os punhos.
+
+[21865] máx. 60 letras
+Por causa do desejo de um homem de se tornar um deus,
+a organização secreta “NESTS” desmoronou. Livres da
+ameaça da NESTS, os governos do mundo começaram a
+caçar o que restou dela, para que a tragédia não se
+repetisse. E, enquanto isso... inúmeras organizações
+querendo o lugar da NESTS surgiram pelo mundo.
+Ralf Jones, Clark Still e Leona. Sob o comando do
+mercenário caolho Heidern, os três, que lutaram
+na linha de frente contra a NESTS ao lado da
+Organização Ring, seguem com a missão principal:
+caçar os restos da NESTS pelo mundo e investigar
+os seus imitadores. Para quem sobreviveu a tantos
+campos de batalha debaixo de tiros, esse trabalho
+de inteligência é meio chato, comum. Mas esses
+dias de tédio não durariam muito.
+Chamados à sala de Heidern, os três logo ficam
+sabendo: um cientista que vivia sob vigilância rígida
+em uma instalação da Organização Ring foi sequestrado
+por desconhecidos. Ele já tinha sido supervisor do
+Arsenal nº 3 da NESTS. Era o Prof. Makishima, um dos
+gênios do mundo, que trabalhou em várias armas novas.
+Depois da queda da NESTS, o professor escapou da
+prisão graças a acordos judiciais e deveria usar
+o seu talento não para armas, mas para a paz
+mundial. Pelo assassinato de vários guardas e
+pelo sequestro à força, Heidern concluiu que o
+motivo era aquilo que o professor sabe e que a
+operação era obra de uma organização bem grande.
+Ao mesmo tempo, foi anunciado o “THE KING OF
+FIGHTERS”. Percebendo que uma organização
+misteriosa age nos bastidores, Heidern envia
+os três para descobrir se o evento tem relação
+com o sequestro do professor Makishima.
+
+[21866] máx. 60 letras
+No último dia de uma longa turnê, Athena canta
+“Blue Moon of Scars” em resposta aos gritos sem
+fim pedindo bis. No auge da empolgação, Athena
+volta ao camarim. “Athena, que show incrível!”
+“Obrigada! Conseguimos, né?” “Você estava ótima
+hoje!” Cada pessoa da equipe que passa lhe faz um
+elogio. Os rostos estão cheios de uma satisfação
+sem igual. Um sorriso satisfeito aparece também
+no rosto de Athena refletido no espelho.
+Sozinha no camarim cheio de flores dos fãs, Athena
+recupera o fôlego e nota um pequeno buquê na mesa.
+Entre as cores deslumbrantes, uma rosa negra chama
+a sua atenção. O envelope que veio com o buquê a
+intriga, e Athena estende a mão sem pensar. “!”
+No instante em que toca o envelope, um arrepio como
+picada de agulha corre pelo seu corpo. Ela o deixa
+cair e nota um selo repulsivo: um ceifador alado com
+uma foice. Athena sente o rastro de maldade que sai do
+envelope. É uma sensação de malícia e hostilidade, um
+desprezo como nunca sentiu antes. Com medo, ela pega o
+envelope, segura-o com desconforto e rompe o selo.
+Anunciamos a abertura do THE KING OF FIGHTERS.
+Ao ler essa única frase, Athena sabe que terá de
+anunciar uma pausa no trabalho de idol. A partir
+de amanhã, ela será Athena Asamiya, a Psycho
+Soldier, e começará a passar os dias em batalha.
+
+[21867] máx. 60 letras
+A organização secreta “NESTS” quis destruir
+o mundo inteiro. Mas três elementos hereges
+a levaram à ruína: K’, Maxima e Kula.
+Mas, mesmo depois da queda da NESTS, os dias de
+descanso não chegaram. Os três, criados pelo
+“Projeto de Guerreiros Super-Humanos” da NESTS,
+eram a cristalização de uma tecnologia além da
+ciência atual, e o que possuem é só um fragmento
+do poder que a NESTS tinha. Por isso, tanto os que
+querem apagar a NESTS quanto os que querem suceder
+os seus planos estão de olho em K’ e companhia.
+Durante a fuga, porém, Maxima sentiu uma leve
+anomalia no corpo. Com mais de 80% do corpo feito
+de máquinas, Maxima vive graças à energia do
+“Reator Maxima” embutido nele. E o autodiagnóstico
+do seu cérebro eletrônico avisa que há um problema
+no Reator Maxima, o seu próprio coração.
+“...É só achar o palhaço que mexeu no seu corpo,
+certo?”, murmura K’, seco, em resposta à história
+de Maxima. O professor Makishima esteve envolvido
+em inúmeros projetos de armas no Arsenal nº 3 da
+NESTS e foi o gênio que deu a Maxima o coração que
+manteria o corpo de aço funcionando para sempre.
+Só ele pode consertar o Reator Maxima. Mas, após a
+queda da NESTS, o professor ficou confinado em um
+laboratório secreto no exterior e já tinha sido
+sequestrado por uma organização misteriosa.
+Pouco depois de K' e companhia saírem à procura
+dessa organização para resgatar o Prof. Makishima,
+um convite com um selo sinistro chega aos fugitivos.
+
+[21868] máx. 60 letras
+“E o que exatamente você faz?” Quando lhe perguntam
+isso, Seth dá a resposta de sempre: “Bom, de forma bem
+simples... acho que sou alguém que combate o crime.”
+Seth trabalhava mesmo pela justiça. Mas, às vezes, em
+nome dela, precisava sacrificar uma ou duas vidas.
+O que aproximou Seth de Fate, um poderoso chefe de
+Southtown, foi um objetivo: infiltrar-se na enorme
+organização “Addes”, que supervisionava a nova
+“Mephistopheles”. Seth vazou de propósito para Fate
+informações sobre a “Mephistopheles” e o seu chefe.
+Com isso, Fate percebeu o perigo que a organização e
+Duke representavam e começou a agir para tirar Duke de
+Southtown. O plano original de Seth era se infiltrar
+na “Mephistopheles” e em parte da “Addes” justamente
+quando as coisas esquentassem entre Fate e Duke.
+O que arruinou o plano foi o assassinato
+de Fate antes que ele se concretizasse.
+Não era a primeira vez que Seth sacrificava
+uma vida por uma missão. Mas ele nunca se
+acostumou com o gosto amargo que isso deixava.
+“THE KING OF FIGHTERS”. Seth soltou um suspiro
+profundo ao olhar o convite. Também neste evento, a
+sombra da “Addes” é evidente nos bastidores. Seth
+decide entrar no torneio, jurando que desta vez vai
+agarrar o cão pelo rabo. Mas sabe que os gêmeos
+também vão participar. Alba e Soiree Meira, criados
+em Southtown por Fate como se fossem filhos dele.
+“Profissional não deixa o lado pessoal atrapalhar a
+missão...” Mesmo assim, Seth não se acostuma com os
+gêmeos o vendo como inimigo. Ele vira mais uma dose
+de bourbon e suspira. “...Ter deixado o Fate morrer
+é um pecado que vou pagar para sempre...” E Seth
+ainda não sabe como os gêmeos pretendem acertar as
+contas com ele.
+
+[21869] máx. 60 letras
+Era uma história comum. Nascido e criado na
+favela, um homem que só contava com os próprios
+punhos e com a irmãzinha. No canto de uma cidade
+suja e escura, os dois irmãos dependiam um do
+outro para viver. Para sair daquele fundo de poço,
+ao mesmo tempo maravilhoso e infernal, e devolver
+a saúde à irmã doente, ele só tinha a força bruta.
+Dez anos se passaram desde que Duke entrou no
+submundo, juntando-se à “Addes” para ganhar dinheiro
+rápido. A cicatriz no pescoço era a prova de que ele
+tinha vendido a alma ao diabo. Um humano reforçado do
+Tipo D: quem estava por perto passou a chamar esse
+homem, que deixou de ser humano, apenas de “Duke”.
+Abrindo mão da humanidade, Duke matou a mando dos
+chefes e, em pouco tempo, foi de agente a gerente
+e, por fim, a líder de uma organização irmã. Em
+Southtown, cidade de importância especial no
+submundo da América do Norte, a “Mephistopheles”
+foi criada para dominar tudo. Mas acabou
+destruída pelo esforço de Alba e Soiree Meira.
+Duke, que sofreu uma derrota esmagadora,
+recebeu da “Addes” uma última chance:
+Entrar no “THE KING OF FIGHTERS” e
+eliminar os lutadores participantes.
+Sem nome, com a humanidade sacrificada e, desde o
+dia em que perdeu a única parente, sem mais nada
+a perder, Duke cerrou os punhos como martelos de
+ferro e aceitou em silêncio as ordens dos chefes.
+O homem chamado de “Carrasco do Inferno” tenta
+mais uma vez rastejar para fora da danação.
+
+[21870] máx. 60 letras
+Os moradores daquela região deviam pensar assim: era
+um homem meio ríspido, mas calado, que amava a irmã. E
+era assim mesmo que ele vinha se comportando até hoje,
+percebendo que a vida naquela cidadezinha do interior
+da Inglaterra não era tão chata quanto pensava. O nome
+dele era Billy Kane. Nos EUA, todos o conheciam,
+principalmente no submundo. Era o servo leal de Geese
+Howard, o senhor de Southtown, o Imperador do Mal.
+Depois da morte de Geese, Billy largou o submundo
+e foi viver recluso no interior da Inglaterra com
+a única irmã, Lilly. Só a figura carismática de
+Geese o prendia ao submundo; morto Geese, ele não
+queria sucedê-lo nem governar Southtown no lugar
+dele. Mas, um dia, uma notícia mudou a cabeça de
+Billy. Por pura coincidência, ele soube o que
+estava acontecendo na distante Southtown.
+Várias organizações disputavam o domínio de Southtown
+depois da morte de Geese, e a nova “Mephistopheles”,
+liderada por Duke, despontava no meio do caos. Então
+veio Alba Meira, que derrotou Duke e unificou a cidade
+como o jovem “King”. Ao saber desses sujeitos que
+agiam como se a Southtown de Geese fosse deles, uma
+fúria terrível explodiu do fundo da alma de Billy.
+De quem é Southtown, afinal? É isso que essas
+gangues de araque e os ingratos da cidade precisam
+lembrar: isso e o nome de Geese Howard. Ele recupera
+tudo o que prometeu largar, o passado selvagem e o
+bastão vermelho de três partes, e, sem dizer nada a
+Lilly, atravessa o Atlântico. E desta vez sabe que
+vai encontrar o homem que levou Geese à morte.
+
+[21871] máx. 60 letras
+Um grande alvoroço se forma diante da elegância do
+jogo dela. Mas, para ela, aquilo não tem nada de
+elegante: é só uma partida normal, e irrita que
+façam tanto barulho por uma jogada desse nível.
+“Ei, vocês podem olhar, mas dá para fazer menos
+barulho?” Mesmo no meio da luta, Nagase se vira para
+reclamar. A plateia animada em volta dela congela
+com a resposta gelada. “Ahh... Esta eu já ganhei...”
+Com um bocejo, Nagase se vira para os fãs.
+No monitor, o personagem de Nagase está em apuros, mas
+ela continua tranquila. “Isto não é motivo para tanto
+alvoroço, gente.” As mãos e os olhos de Nagase se
+movem de forma hipnótica enquanto ela resmunga. Nagase
+tem tudo: olhos que captam cada quadro em um instante,
+mãos mais precisas que uma máquina e reflexos muito
+acima dos humanos. “Com tudo isso que eu tenho, não dá
+para perder!” E, quando ia levar uma derrota perfeita,
+a maré vira e ela vence em um instante. A plateia,
+antes repreendida, prende a respiração em coro. “É um
+número de sorte.” Olhando as suas 88 vitórias, Nagase
+se levanta. “Ei, você aí.” “H-Hã, eu?” “Esses créditos
+são todos seus. Joga no meu lugar.” Ela dá um tapinha
+no ombro do rapaz boquiaberto e sai do fliperama.
+Assim que chega à rua, ouve de repente a voz do homem.
+“Já se divertiu?” “É, acho que sim.”
+“Então pode voltar à missão. Isto não é
+um jogo. ...É de verdade.” “Dá no mesmo.”
+Fingindo indiferença, Nagase some de repente da
+esquina, mas ninguém ali nota o seu desaparecimento.
+
+[21872] máx. 60 letras
+Detlev Meyrink, autoridade internacional em engenharia
+de foguetes, está desaparecido. Já se passaram seis
+meses. Apesar da busca desesperada da polícia alemã, o
+paradeiro do doutor continua um mistério.
+O sumiço de Meyrink foi o prelúdio de uma onda
+mundial de sequestros de cientistas famosos.
+Dizia-se que uma grande organização era responsável,
+mas não havia provas e nenhum cientista tinha sido
+recuperado para explicar os motivos.
+Alemanha, Universidade de Heidelberg. Lá estuda
+uma jovem de talento especial. Boa com idiomas,
+ela tem um dom raro para a música clássica e
+uma beleza elegante. Luise Meyrink é a filha
+única do professor Meyrink, desaparecido.
+Seis meses se passaram desde o sumiço. Com a mãe
+doente de tristeza, Luise decide procurar o pai
+por conta própria. Ela deixa a mãe aos cuidados
+do fiel mordomo e sai da mansão em Schwarzwald
+segurando uma coisa: um único envelope.
+O torneio gigante de patrocinador desconhecido,
+“THE KING OF FIGHTERS”. Luise acredita que esse
+envelope vai levá-la até o pai.
+
+[21873] máx. 60 letras
+O maior do mundo, o topo de tudo. E o título
+dado ao vencedor: “O Mais Forte do Mundo”. O
+torneio por trás do qual sempre se diz haver uma
+organização gigante: “THE KING OF FIGHTERS”.
+Uns vêm pela honra de receber o nome de “O Mais Forte
+do Mundo”. Outros, pela quantia enorme do prêmio. E
+outros ainda, com uma dignidade inabalável, para
+enfrentar o velho inimigo com quem não podem dividir
+o mundo. Até hoje, inúmeros lutadores travaram
+batalhas ferozes na arena do “KOF”.
+O último “KOF”, em Southtown, terminou assim:
+com a derrota do patrocinador, o “King” Duke,
+e a destruição da "Mephistopheles", que
+dominava Southtown. Mas aquela batalha não
+passou de um prelúdio para um incêndio maior.
+No dia em que a empolgação do último KOF já é
+lembrança, e a memória nítida das batalhas ferozes
+começa a se apagar, convites de alguém desconhecido
+são entregues a lutadores do mundo inteiro.
+O THE KING OF FIGHTERS vai começar!
+Um ceifador alado com uma foice. O convite com
+esse brasão repulsivo soa o gongo de uma nova
+batalha mortal. O que espera os lutadores: uma
+vitória gloriosa ou uma derrota trágica?
+A temporada de batalhas, que carrega as
+expectativas de um certo alguém, está para começar.
+
