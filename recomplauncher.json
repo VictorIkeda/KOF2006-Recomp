@@ -1,0 +1,293 @@
+{
+  "$schema": "https://recomplauncher.com/schema/recomplauncher.json",
+  "format": 1,
+  "name": "KOF 2006 PS2 Recomp",
+  "repo": "VictorIkeda/KOF2006-Recomp",
+  "inputs": [
+    {
+      "id": "game",
+      "label": "Your disc image (.iso or .chd) of the USA PlayStation 2 release, serial SLUS-21365.",
+      "role": "game",
+      "formats": [
+        {
+          "type": "file",
+          "extensions": ["iso", "chd"]
+        }
+      ],
+      "check": {
+        "ids": ["SLUS-21365"]
+      }
+    }
+  ],
+  "prepare": {
+    "program": ["KOF2006-Recomp.exe"],
+    "args": ["--prepare", "--game={input:game}"],
+    "label": "The game, built from your disc (2 to 30 minutes)",
+    "done": ["{install}/build/native-The-King-of-Fighters-2006/ps2run.exe", "{install}/games/The-King-of-Fighters-2006/app.json"]
+  },
+  "start": {
+    "program": ["KOF2006-Recomp.exe"],
+    "args": ["--play", "--game={input:game}"],
+    "opens": "game"
+  },
+  "saves": ["{install}/games/The-King-of-Fighters-2006/The-King-of-Fighters-2006.ps2", "{install}/games/The-King-of-Fighters-2006/keys.ini", "{install}/launcher.ini"],
+  "folders": {
+    "saves": [
+      { "path": "{install}/games/The-King-of-Fighters-2006" }
+    ],
+    "logs": [
+      { "path": "{install}/games/The-King-of-Fighters-2006/logs" }
+    ]
+  },
+  "config": [
+    {
+      "id": "main",
+      "format": "ini",
+      "file": [
+        { "path": "{install}/launcher.ini" }
+      ]
+    },
+    {
+      "id": "keys",
+      "format": "ini",
+      "file": [
+        { "path": "{install}/games/The-King-of-Fighters-2006/keys.ini" }
+      ]
+    }
+  ],
+  "settings": [
+    {
+      "id": "resolution",
+      "label": "Resolution",
+      "help": "How finely the fighters and stages are drawn. Higher needs a better graphics card.",
+      "group": "Graphics",
+      "in": "keys",
+      "choices": [
+        { "label": "1x (PS2)", "set": { "scale": "1" } },
+        { "label": "2x (720p)", "set": { "scale": "2" } },
+        { "label": "3x (1080p)", "set": { "scale": "3" } },
+        { "label": "4x (1440p)", "set": { "scale": "4" } },
+        { "label": "5x", "set": { "scale": "5" } },
+        { "label": "6x (4K)", "set": { "scale": "6" } },
+        { "label": "7x", "set": { "scale": "7" } },
+        { "label": "8x", "set": { "scale": "8" } }
+      ],
+      "defaults": { "scale": "3" }
+    },
+    {
+      "id": "display",
+      "label": "Display",
+      "help": "Fullscreen or a window. F11 switches at any time.",
+      "group": "Graphics",
+      "choices": [
+        { "label": "Fullscreen", "set": { "tela": "full" } },
+        { "label": "Window 1280x720", "set": { "tela": "1280x720" } },
+        { "label": "Window 1600x900", "set": { "tela": "1600x900" } },
+        { "label": "Window 1920x1080", "set": { "tela": "1920x1080" } },
+        { "label": "Window 2560x1440", "set": { "tela": "2560x1440" } }
+      ],
+      "defaults": { "tela": "full" }
+    },
+    {
+      "id": "fps",
+      "label": "Frame rate",
+      "help": "120 works out a picture between every two of the game's. Experimental: needs Direct3D 12 and a 120 Hz monitor.",
+      "group": "Graphics",
+      "choices": [
+        { "label": "60", "set": { "quadros": "60" } },
+        { "label": "120 (experimental)", "set": { "quadros": "120" } }
+      ],
+      "defaults": { "quadros": "60" }
+    },
+    {
+      "id": "vsync",
+      "label": "V-Sync",
+      "help": "Fast shows no torn picture and doesn't wait for the monitor.",
+      "group": "Graphics",
+      "choices": [
+        { "label": "Fast", "set": { "vsync": "mailbox" } },
+        { "label": "On", "set": { "vsync": "fifo" } },
+        { "label": "Off", "set": { "vsync": "immediate" } }
+      ],
+      "defaults": { "vsync": "mailbox" }
+    },
+    {
+      "id": "texture",
+      "label": "Texture filter",
+      "help": "How textures are smoothed.",
+      "group": "Graphics",
+      "choices": [
+        { "label": "Original", "set": { "filtro": "2" } },
+        { "label": "Smooth 3D only", "set": { "filtro": "3" } },
+        { "label": "All smooth", "set": { "filtro": "1" } },
+        { "label": "Hard pixels", "set": { "filtro": "0" } }
+      ],
+      "defaults": { "filtro": "2" }
+    },
+    {
+      "id": "aniso",
+      "label": "Anisotropic filter",
+      "help": "Keeps floors sharp when seen at an angle.",
+      "group": "Graphics",
+      "choices": [
+        { "label": "Off", "set": { "anisotropico": "0" } },
+        { "label": "2x", "set": { "anisotropico": "2" } },
+        { "label": "4x", "set": { "anisotropico": "4" } },
+        { "label": "8x", "set": { "anisotropico": "8" } },
+        { "label": "16x", "set": { "anisotropico": "16" } }
+      ],
+      "defaults": { "anisotropico": "0" }
+    },
+    {
+      "id": "sharpness",
+      "label": "Sharpness",
+      "help": "Makes the finished picture crisper.",
+      "group": "Graphics",
+      "slider": { "key": "nitidez", "min": 0, "max": 100, "step": 10, "format": "%.0f" },
+      "defaults": { "nitidez": "0" }
+    },
+    {
+      "id": "screen",
+      "label": "Screen effect",
+      "help": "The look of an old television.",
+      "group": "Graphics",
+      "choices": [
+        { "label": "Normal", "set": { "efeito_tela": "0" } },
+        { "label": "Scanlines", "set": { "efeito_tela": "1" } },
+        { "label": "CRT TV", "set": { "efeito_tela": "5" } }
+      ],
+      "defaults": { "efeito_tela": "0" }
+    },
+    {
+      "id": "brightness",
+      "label": "Brightness",
+      "help": "50 is the game's own.",
+      "group": "Graphics",
+      "slider": { "key": "brilho", "min": 10, "max": 90, "step": 5, "format": "%.0f" },
+      "defaults": { "brilho": "50" }
+    },
+    {
+      "id": "contrast",
+      "label": "Contrast",
+      "help": "50 is the game's own.",
+      "group": "Graphics",
+      "slider": { "key": "contraste", "min": 10, "max": 90, "step": 5, "format": "%.0f" },
+      "defaults": { "contraste": "50" }
+    },
+    {
+      "id": "saturation",
+      "label": "Saturation",
+      "help": "50 is the game's own.",
+      "group": "Graphics",
+      "slider": { "key": "saturacao", "min": 10, "max": 90, "step": 5, "format": "%.0f" },
+      "defaults": { "saturacao": "50" }
+    },
+    {
+      "id": "volume",
+      "label": "Volume",
+      "help": "The game's overall volume.",
+      "group": "Audio",
+      "in": "keys",
+      "slider": { "key": "volume", "min": 0, "max": 100, "step": 5, "format": "%.0f" },
+      "defaults": { "volume": "100" }
+    },
+    {
+      "id": "voices",
+      "label": "Voices",
+      "help": "The language the fighters and the announcer speak.",
+      "group": "Audio",
+      "choices": [
+        { "label": "English", "set": { "vozes": "en" } },
+        { "label": "Japanese", "set": { "vozes": "jp" } }
+      ],
+      "defaults": { "vozes": "en" }
+    },
+    {
+      "id": "mute",
+      "label": "Mute in background",
+      "help": "Silent while another window is in front.",
+      "group": "Audio",
+      "in": "keys",
+      "choices": [
+        { "label": "Off", "set": { "mute_in_background": "off" } },
+        { "label": "On", "set": { "mute_in_background": "on" } }
+      ],
+      "defaults": { "mute_in_background": "off" }
+    },
+    {
+      "id": "language",
+      "label": "Language",
+      "help": "Menus, texts and subtitles.",
+      "group": "Game",
+      "choices": [
+        { "label": "English", "set": { "idioma": "en" } },
+        { "label": "Português (Brasil)", "set": { "idioma": "pt" } },
+        { "label": "Español", "set": { "idioma": "es" } }
+      ],
+      "defaults": { "idioma": "en" }
+    },
+    {
+      "id": "icons",
+      "label": "Button icons",
+      "help": "Automatic follows the controller or keyboard you used last.",
+      "group": "Game",
+      "choices": [
+        { "label": "Automatic", "set": { "icones": "auto" } },
+        { "label": "Keyboard", "set": { "icones": "keyboard" } },
+        { "label": "Xbox", "set": { "icones": "xbox" } },
+        { "label": "PlayStation", "set": { "icones": "playstation" } }
+      ],
+      "defaults": { "icones": "auto" }
+    },
+    {
+      "id": "effects",
+      "label": "Effects quality",
+      "help": "How exact lights and transparency are. Higher needs a better graphics card.",
+      "group": "Advanced",
+      "advanced": true,
+      "choices": [
+        { "label": "Automatic", "set": { "efeitos": "" } },
+        { "label": "Fastest", "set": { "efeitos": "0" } },
+        { "label": "Basic", "set": { "efeitos": "1" } },
+        { "label": "Medium", "set": { "efeitos": "2" } },
+        { "label": "High", "set": { "efeitos": "3" } },
+        { "label": "Full", "set": { "efeitos": "4" } },
+        { "label": "Ultra", "set": { "efeitos": "5" } }
+      ],
+      "defaults": { "efeitos": "" }
+    },
+    {
+      "id": "api",
+      "label": "Graphics API",
+      "help": "Change it only if the game doesn't open or flickers.",
+      "group": "Advanced",
+      "advanced": true,
+      "choices": [
+        { "label": "Automatic", "set": { "api": "auto" } },
+        { "label": "Direct3D 12", "set": { "api": "d3d12" } },
+        { "label": "Vulkan", "set": { "api": "vulkan" } },
+        { "label": "Direct3D 11", "set": { "api": "d3d11" } }
+      ],
+      "defaults": { "api": "auto" }
+    }
+  ],
+  "actions": [
+    { "id": "saves", "label": "Saves", "help": "Your save, quick saves and key settings.", "open": "saves" },
+    { "id": "logs", "label": "Logs", "open": "logs" }
+  ],
+  "exit_codes": {
+    "20": "It couldn't find your disc image. Pick it again on the game's page.",
+    "21": "The game isn't built yet. Press Set Up Again on the game's page.",
+    "22": "The game couldn't be opened. Its log is in the Logs folder."
+  },
+  "system": {
+    "windows": { "version": "10.0.18362" },
+    "minimum": {
+      "os": "64-bit Windows 10 (1903 or newer) or 11",
+      "cpu": "A processor with AVX2",
+      "cpu_features": ["avx2"],
+      "gpu": "A graphics card with Direct3D 12, Vulkan or Direct3D 11",
+      "storage": "About 3 GB of free space"
+    }
+  }
+}
