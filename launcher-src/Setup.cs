@@ -16,7 +16,7 @@ using Microsoft.Win32;
 
 static class Kit
 {
-    public const string Version = "0.9 beta", Mark = "versao-recomp.txt", Exe = "KOF2006-Recomp.exe", Remover = "Uninstall.exe", Title = "KOF 2006 Recomp", List = "instalado.txt";
+    public const string Version = "0.9.1 beta", Mark = "versao-recomp.txt", Exe = "KOF2006-Recomp.exe", Remover = "Uninstall.exe", Title = "KOF 2006 Recomp", List = "instalado.txt";
     const string Entry = @"Software\Microsoft\Windows\CurrentVersion\Uninstall\KOF2006-Recomp";
     public static readonly string[] Made = { "build", "generated", "games", "launcher.ini", Mark, List, Remover };   // o que nasce na instalação
 
@@ -84,6 +84,10 @@ static class Kit
     [DllImport("user32.dll")] static extern bool AllowSetForegroundWindow(int process);
     [DllImport("user32.dll")] static extern bool SetForegroundWindow(IntPtr window);
 
+    // Outro launcher abriu este programa (o RecompLauncher define RECOMPLAUNCHER=1): o jogo fica nesta pasta, e quem cuida de atalho,
+    // atualização e desinstalação é ele
+    public static bool Hosted = Environment.GetEnvironmentVariable("RECOMPLAUNCHER") == "1";
+
     public static string Quote(string s) { return "\"" + s.Replace("\\", "\\\\").Replace("\"", "\\\"") + "\""; }
 
     // A ISO mudou de lugar: só o endereço dela troca
@@ -112,11 +116,11 @@ class Builder
     [DllImport("kernel32.dll")] static extern uint SetThreadExecutionState(uint flags);
     readonly string home, root, iso, language, game;
     public volatile string Status = "", Detail = "", Error;   // Error: null enquanto dá certo
-    public volatile bool Done, Cancelled;
+    public volatile bool Done, Cancelled, BadDisc;   // BadDisc: o erro é da imagem escolhida
     public double Part;
     public string Log { get { return Path.Combine(game, "instalar.log"); } }
     readonly object gate = new object();
-    Process child; StreamWriter log; string worst = ""; int step; double from, to; DateTime stepStart; bool wide;
+    Process child; StreamWriter log; string worst = ""; int step; double from, to; DateTime stepStart; bool wide, unpackOnly;
 
     public Builder(string home, string root, string iso, string language)
     {
@@ -158,11 +162,19 @@ class Builder
             Start(bash, "\"" + Slash(Path.Combine(root, "scripts\\setup.sh")) + "\"", tools, x => "O tradutor não pôde ser preparado. O registro tem os detalhes.");
 
             Stage(0.2, 0.97); step = 0; Say("Lendo o disco", "");
-            Start(bash, "\"" + Slash(Path.Combine(root, "scripts\\port.sh")) + "\" " + Finder.Name + " \"" + Slash(iso) + "\" --native-only --pnach \"" + Slash(Path.Combine(root, "recursos\\patch-wide\\SLUS-21365_4EE93170.pnach")) + "\" --pnach-section \"Widescreen 16:9\"", tools,
+            string port = "\"" + Slash(Path.Combine(root, "scripts\\port.sh")) + "\" " + Finder.Name + " \"" + Slash(iso) + "\" --native-only", disc = iso;
+            if (Hosted.Packed(iso))
+            {
+                // um .chd vira games\...\disc.iso, que só então dá para conferir
+                Stage(0.2, 0.3); disc = Path.Combine(game, "disc.iso"); unpackOnly = true; Start(bash, port, tools, x => "A imagem .chd não pôde ser aberta. O registro tem os detalhes."); unpackOnly = false;
+                string bad = Disc.Problem(disc); if (bad != null) { File.Delete(disc); BadDisc = true; throw new Stop(Words.T(bad)); }
+                Stage(0.3, 0.97);
+            }
+            Start(bash, port + " --pnach \"" + Slash(Path.Combine(root, "recursos\\patch-wide\\SLUS-21365_4EE93170.pnach")) + "\" --pnach-section \"Widescreen 16:9\"", tools,
                 worst => worst.IndexOf("No space left", StringComparison.OrdinalIgnoreCase) >= 0 ? "Não há espaço livre suficiente no disco." : "O jogo não pôde ser compilado. O registro tem os detalhes.");
 
             Stage(0.97, 1); Say("Preparando textos e imagens", "");
-            Kit.Make(root, iso);
+            Kit.Make(root, disc);
             // um cartão de memória já preparado, para o jogo não perguntar na primeira vez
             string card = Path.Combine(game, Finder.Name + ".ps2");
             if (!File.Exists(card)) try { Start(Path.Combine(tools, "python\\python.exe"), "-I -X utf8 \"" + Path.Combine(root, "scripts\\mcformat.py") + "\" \"" + card + "\"", tools, x => "mcformat"); } catch (Stop) { Check(); }
@@ -208,6 +220,7 @@ class Builder
         // só as ferramentas da pasta e o próprio Windows
         List<string> names = new List<string>(); foreach (string n in p.EnvironmentVariables.Keys) names.Add(n);
         foreach (string n in names) if (Array.FindIndex(Kept, delegate(string k) { return k.Equals(n, StringComparison.OrdinalIgnoreCase); }) < 0) p.EnvironmentVariables.Remove(n);
+        if (unpackOnly) p.EnvironmentVariables["PS2_PORT_STOP"] = "disc";   // o port.sh para depois de ler o disco
         List<string> path = new List<string>();
         foreach (string d in new string[] { "llvm-mingw\\bin", "cmake\\bin", "ninja", "python", "mingit\\cmd", "mingit\\usr\\bin", "busybox" }) path.Add(Path.Combine(tools, d));
         path.Add(Environment.GetFolderPath(Environment.SpecialFolder.System)); p.EnvironmentVariables["Path"] = string.Join(";", path.ToArray());
@@ -275,11 +288,11 @@ class Builder
             ",\r\n    \"patches\": " + Kit.Quote(rel + "patches.txt") + ",\r\n    \"pnach\": " + Kit.Quote("recursos\\patch-wide\\SLUS-21365_4EE93170.pnach") + ",\r\n    \"sections\": [ \"Widescreen 16:9\" ],\r\n    \"widescreen\": \"" + (wide ? "1" : "") + "\",\r\n    \"version\": " + Kit.Quote("kof-" + Kit.Version) +
             ",\r\n    \"built\": \"" + DateTime.Now.ToString("s") + "\",\r\n    \"took\": \"\",\r\n    \"tex_pack\": \"\"\r\n}\r\n", new UTF8Encoding(false));
         string mine = Path.Combine(root, Kit.Exe);
-        if (File.Exists(mine)) File.Copy(mine, Path.Combine(root, Kit.Remover), true);   // o mesmo programa: com este nome, ele desinstala
+        if (File.Exists(mine) && !Kit.Hosted) File.Copy(mine, Path.Combine(root, Kit.Remover), true);   // o mesmo programa: com este nome, ele desinstala
         Dictionary<string, string> o = new Dictionary<string, string>(); o["idioma"] = language;
         new IniFile(Path.Combine(root, "launcher.ini")).Set(o, "# Opcoes do launcher (as demais ficam no keys.ini de cada versao)");
         File.WriteAllText(Path.Combine(root, Kit.Mark), Kit.Version);
-        try { Kit.Register(root); } catch (Exception e) { Write("registro do Windows: " + e.Message); }
+        if (!Kit.Hosted) try { Kit.Register(root); } catch (Exception e) { Write("registro do Windows: " + e.Message); }
     }
 }
 
@@ -372,13 +385,14 @@ class SetupForm : Form
         folder.Text = Fit(root, 50); go.Enabled = iso != ""; page.Invalidate(true);
     }
 
-    string Wrong()
+    string Wrong() { return Wrong(home, root); }
+    public static string Wrong(string home, string root)
     {
         if (!Environment.Is64BitOperatingSystem) return "O recomp precisa do Windows de 64 bits.";
         try { if (!IsProcessorFeaturePresent(40)) return "O processador deste PC não tem AVX2, que o recomp exige."; } catch { }
         if (root.Length > 70) return "O caminho da pasta é longo demais para as ferramentas. Escolha um mais curto, como C:\\Games\\KOF2006.";
         if (root.IndexOfAny(new char[] { ';', '%', '[', ']' }) >= 0 || root.StartsWith("\\\\")) return "As ferramentas não aceitam essa pasta. Escolha outra, como C:\\Games\\KOF2006.";
-        bool mine = Kit.Installed(root) != "";
+        bool mine = Kit.Installed(root) != "" || Kit.Hosted && Kit.Same(home, root);
         if (!mine && Kit.Within(root, home)) return "Escolha uma pasta fora da pasta do instalador.";
         try
         {
@@ -411,7 +425,7 @@ class SetupForm : Form
         if (work.Done)
         {
             watch.Stop(); line.Part = 1; go.Enabled = false; state.Text = Words.T("Instalação concluída"); detail.Text = "";
-            if (!Kit.LinkedTo(root))
+            if (!Kit.Hosted && !Kit.LinkedTo(root))
                 using (AskForm f = new AskForm(Words.T("INSTALAÇÃO CONCLUÍDA"), Words.T("Deseja criar um atalho na área de trabalho?"), "Criar atalho", "Não criar"))
                     if (f.ShowDialog(this) == DialogResult.Yes) try { Kit.MakeLink(root); } catch (Exception e) { MessageBox.Show(this, e.Message, Text); }
             if (!Kit.Same(home, root)) Kit.Open(root);

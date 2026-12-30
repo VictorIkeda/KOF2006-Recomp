@@ -1,6 +1,8 @@
 # KOF 2006 PS2 Recomp
 
-**v0.9 beta, by GodVictor** | [Português abaixo](#português)
+**v0.9.1 beta, by GodVictor** | [Português abaixo](#português)
+
+<a href="https://recomplauncher.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://recomplauncher.com/assets/press/launcher/badge-light.svg"><img alt="Get it on RecompLauncher" src="https://recomplauncher.com/assets/press/launcher/badge-dark.svg" height="48"></picture></a>
 
 Turns your own disc of *The King of Fighters 2006* (PS2, US version, SLUS-21365) into a native PC game, with a launcher, 16:9 widescreen, a Brazilian Portuguese translation and more options.
 
@@ -16,6 +18,15 @@ Turns your own disc of *The King of Fighters 2006* (PS2, US version, SLUS-21365)
 - Configurable keyboard and mouse, with the right icons on screen for keyboard, Xbox and PlayStation
 - Photo mode with a free camera
 - Shader compilation before playing, to avoid stutters
+
+## RecompLauncher
+
+From v0.9.1, the package works with [RecompLauncher](https://github.com/elripalda/RecompLauncher): pick your `.iso` or `.chd`, it builds the game in its own folder, shows the options and opens the game directly. It uses `recomplauncher.json` and two commands that anyone can run:
+
+```powershell
+.\KOF2006-Recomp.exe --prepare "--game=C:\path\to\game.iso"   # builds in this folder, no window
+.\KOF2006-Recomp.exe --play "--game=C:\path\to\game.iso"      # opens the game
+```
 
 ## Building from the terminal
 
@@ -101,6 +112,15 @@ Transforma o seu disco de *The King of Fighters 2006* (PS2, versão americana, S
 - Teclado e mouse configuráveis, com os ícones certos na tela para teclado, Xbox e PlayStation
 - Modo foto com câmera livre
 - Compilação de shaders antes de jogar, para evitar travadinhas
+
+### RecompLauncher
+
+A partir da v0.9.1, o pacote funciona com o [RecompLauncher](https://github.com/elripalda/RecompLauncher): você escolhe a sua `.iso` ou `.chd`, ele monta o jogo na própria pasta, mostra as opções e abre o jogo direto. Ele usa o `recomplauncher.json` e dois comandos que qualquer pessoa pode rodar:
+
+```powershell
+.\KOF2006-Recomp.exe --prepare "--game=C:\caminho\do\jogo.iso"   # monta nesta pasta, sem janela
+.\KOF2006-Recomp.exe --play "--game=C:\caminho\do\jogo.iso"      # abre o jogo
+```
 
 ### Compilar pelo terminal
 
