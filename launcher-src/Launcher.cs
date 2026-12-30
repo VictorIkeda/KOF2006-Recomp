@@ -226,6 +226,7 @@ static class Words
         { "Quadros por segundo", "Frame rate", "Fotogramas por segundo" },
         { "120 calcula uma imagem entre cada duas do jogo. Experimental: precisa de Direct3D 12 e monitor de 120 Hz ou mais.", "120 works out a picture between every two of the game. Experimental: needs Direct3D 12 and a monitor of 120 Hz or more.", "120 calcula una imagen entre cada dos del juego. Experimental: necesita Direct3D 12 y un monitor de 120 Hz o más." },
         { "120 (experimental)", "120 (experimental)", "120 (experimental)" },
+        { "A imagem .chd não pôde ser aberta. O registro tem os detalhes.", "The .chd image could not be opened. The log has the details.", "No se pudo abrir la imagen .chd. El registro tiene los detalles." },
         { "Preparar shaders", "Prepare shaders", "Preparar shaders" },
         { "Parar", "Stop", "Parar" },
         { "O jogo luta sozinho, sem janela e sem som, em todos os cenários para compilar os shaders antes de você jogar.", "The game fights by itself, with no window and no sound, on every stage, to compile the shaders before you play.", "El juego lucha solo, sin ventana ni sonido, en todos los escenarios para compilar los shaders antes de jugar." },
@@ -738,7 +739,8 @@ class LauncherForm : Form
         if (v.Problem != null) { MessageBox.Show(this, v.Problem, Text, MessageBoxButtons.OK, MessageBoxIcon.Information); return; }
         if (!Save()) return;
         bool pc = renderer.Value == "pcsx2";
-        ProcessStartInfo p = new ProcessStartInfo(v.Exe, v.Arguments + (!alone && screen.Value == "full" ? " --fullscreen" : ""));
+        bool full = screen.Value == "full" || Environment.GetEnvironmentVariable("RECOMPLAUNCHER_MODE") == "bigpicture";
+        ProcessStartInfo p = new ProcessStartInfo(v.Exe, v.Arguments + (!alone && full ? " --fullscreen" : ""));
         p.WorkingDirectory = v.WorkDir; p.UseShellExecute = false; p.CreateNoWindow = true;
         Env(p, "PS2_GS", ""); Env(p, "PS2_SCALE", "");   // senão ganhariam do keys.ini
         Env(p, "PS2_WINDOW_TITLE", "The King of Fighters 2006");
@@ -769,7 +771,7 @@ class LauncherForm : Form
         try { game = Process.Start(p); }
         catch (Exception e) { MessageBox.Show(this, "O jogo não abriu:\n" + e.Message, Text, MessageBoxButtons.OK, MessageBoxIcon.Error); return; }
         started = DateTime.Now;
-        sized = screen.Value == "full" || screen.Value == "auto";
+        sized = full || screen.Value == "auto";
         warming = alone; stopped = false;
         if (alone) { warm.Text = Words.T("Parar"); play.Enabled = false; play.Arrow = false; play.Text = Words.T("COMPILANDO"); line.Part = 0.01; hints[3].Text = ""; ShaderState(); Say("Compilando shaders: abrindo o jogo..."); watch.Start(); return; }
         warm.Enabled = false;
@@ -809,6 +811,32 @@ class LauncherForm : Form
         Say(done ? "Shaders prontos. Bom jogo!" : stopped ? "Compilação interrompida. O que já foi feito continua valendo." : "O preparo parou com erro. Veja a Pasta de logs.");
     }
 
+    // Sem esta janela: grava as opções da primeira vez, para outro launcher poder mostrá-las
+    public void FirstOptions() { if (Current != null && own.Get("pronto_" + Current.Id, "") == "") Save(); }
+
+    // Sem esta janela: o jogo direto. Devolve o código com que ele fechou, ou -1 se não abriu.
+    public int PlayNow()
+    {
+        Start(false); watch.Stop();
+        if (game == null) return -1;
+        while (!game.WaitForExit(200))
+            if (!sized) try { game.Refresh(); if (game.MainWindowHandle != IntPtr.Zero) { sized = true; Resize_(game.MainWindowHandle, screen.Value); } } catch { sized = true; }
+        int code = game.ExitCode; game.Dispose(); game = null;
+        KeepFresh(); return code;
+    }
+
+    // As opções gravadas antes da primeira vez, que o jogo tirou ao completar o keys.ini
+    void KeepFresh()
+    {
+        GameVersion v = Current;
+        if (fresh == null || v == null || !File.Exists(v.KeysPath)) return;
+        IniFile k = new IniFile(v.KeysPath);
+        Dictionary<string, string> lost = new Dictionary<string, string>();
+        foreach (KeyValuePair<string, string> kv in fresh) if (kv.Key == "look" || k.Get(kv.Key, null) == null) lost[kv.Key] = kv.Value;
+        try { k.Set(lost, ""); } catch { }
+        fresh = null;
+    }
+
     void Watch()
     {
         if (warming) { WatchWarm(); return; }
@@ -823,15 +851,7 @@ class LauncherForm : Form
         game.Dispose(); game = null;
         play.Text = Words.T("JOGAR"); play.Arrow = true; play.Enabled = true; warm.Enabled = true;
         WindowState = FormWindowState.Normal; Activate();
-        GameVersion v = Current;
-        if (fresh != null && v != null && File.Exists(v.KeysPath))
-        {
-            IniFile k = new IniFile(v.KeysPath);
-            Dictionary<string, string> lost = new Dictionary<string, string>();
-            foreach (KeyValuePair<string, string> kv in fresh) if (kv.Key == "look" || k.Get(kv.Key, null) == null) lost[kv.Key] = kv.Value;
-            try { k.Set(lost, ""); } catch { }
-            fresh = null;
-        }
+        KeepFresh();
         LoadValues();   // o menu F1 pode ter mudado algo
         Say(code != 0 ? "O jogo terminou com erro (código " + code + "). Veja a Pasta de logs em Configurações." : fast ? "O jogo fechou logo ao abrir. Se não foi você, veja a Pasta de logs." : "");
     }
@@ -883,10 +903,13 @@ static class Program
         Theme.F = Math.Min(Theme.F, Math.Min(a.Width / 1210f, a.Height / 830f));
         string home = AppDomain.CurrentDomain.BaseDirectory.TrimEnd('\\', '/');
         if (Path.GetFileName(Application.ExecutablePath).Equals(Kit.Remover, StringComparison.OrdinalIgnoreCase)) return RemoverForm.Run(home, args);
+        if (args.Length > 0 && (args[0] == "--prepare" || args[0] == "--play")) return Hosted.Run(home, args);
         if (Kit.Has(home))
         {
             // Dentro da pasta instalada é o launcher. No pacote baixado é o instalador.
-            bool inside = Kit.Installed(home) != "", ready = false; string old = "", root = inside ? home : Kit.Folder;
+            bool inside = Kit.Installed(home) != "", ready = false; string old = "", root;
+            if (Kit.Hosted) inside = true;   // dentro de outro launcher, instala nesta pasta mesmo
+            root = inside ? home : Kit.Folder;
             if (root == "") root = Path.Combine(Path.GetPathRoot(Environment.GetFolderPath(Environment.SpecialFolder.System)), "Games\\KOF2006");
             foreach (GameVersion v in Finder.All(root)) if (v.Id == "nativa" && Kit.Same(v.Root, root)) { ready = v.Problem == null || v.NoDisc; old = v.Source; }
             if (!inside || !ready || Kit.Installed(home) != Kit.Version)
